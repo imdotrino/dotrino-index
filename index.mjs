@@ -507,6 +507,13 @@ function analyze (name, catalog) {
               html.match(/<meta[^>]+property=["']og:url["'][^>]+content=["']https?:\/\/([^/"']+)/i)
     if (m && m[1].endsWith('dotrino.com')) cname = m[1]
   }
+  // LA FORJA (2026-12-05, CONVENCIONES §11): las apps ya no llevan CNAME. El subdominio lo
+  // dice `dotrino.site` (package.json o dotrino.json); `home` es dotrino.com.
+  if (!cname) {
+    let site = pkg?.dotrino?.site
+    if (!site) { try { site = JSON.parse(read(join(dir, 'dotrino.json')) || '{}').site } catch {} }
+    if (site) cname = site === 'home' ? 'dotrino.com' : `${site}.dotrino.com`
+  }
   // UN WORKER tampoco tiene CNAME: su dominio está en las rutas de `wrangler.toml`. Sin
   // esto no se le preguntaba qué commit sirve, y un Worker desplegado hace meses pasaba
   // por al día. Solo las rutas vivas: una comentada es un dominio que no está en uso.
@@ -624,6 +631,9 @@ function analyze (name, catalog) {
   const publicLanding = has(dir, 'landing/robots.txt') &&
     !/Disallow:\s*\/\s*$/m.test(read(join(dir, 'landing/robots.txt')) || '')
   const internal = !publicLanding && (/noindex/.test(text) || /Disallow:\s*\/\s*$/m.test(robots))
+  // La forja (CONVENCIONES §11): el bloque `dotrino` del package.json, o dotrino.json.
+  const forgeSite = Boolean(pkg?.dotrino?.site) ||
+    (() => { try { return Boolean(JSON.parse(read(join(dir, 'dotrino.json')) || '{}').site) } catch { return false } })()
   const conv = {
     // §9.2: la documentación de uso vive en el wiki; sin el clon de dotrino-wiki al
     // lado, se da por cumplida (no se acusa a ciegas).
@@ -677,7 +687,9 @@ function analyze (name, catalog) {
     // workflow, que lo estampa con `sed` al desplegar. Ese último caso no se veía
     // —`frontText` no entra en `.github/`— y daba por incumplidoras a cuatro
     // apps vanilla que SÍ lo sirven (comprobado en sus dominios).
-    commitMeta: /<meta\s+name=["']commit["']/.test(text) || /rev-parse|commitMeta/.test(text) ||
+    // Desde 2026-12-05 la forja (dotrino-forge) la pone si el build no la trae: un repo con
+    // `dotrino.site` (package.json o dotrino.json) la sirve aunque no la escriba él.
+    commitMeta: forgeSite || /<meta\s+name=["']commit["']/.test(text) || /rev-parse|commitMeta/.test(text) ||
       /name=\\?["']commit\\?["']/.test(workflowsText(dir)),
     // §7: una app INTERNA cumple con `noindex` + robots `Disallow: /` y NO debe
     // llevar sitemap ni OG. Exigírselos era acusarla de incumplir por cumplir.
@@ -685,7 +697,9 @@ function analyze (name, catalog) {
     og: has(dir, 'public/og.jpg', 'og.jpg', 'web/public/og.jpg', 'web/og.jpg', 'landing/og.jpg'),
     // Cualquier workflow sirve: qrshare lo llama `deploy-pages.yml`. Exigir el
     // nombre exacto `deploy.yml` lo reportaba sin deploy teniéndolo.
-    deploy: has(dir, '.nojekyll') ||
+    // §11: desde 2026-12-05 despliega la forja, y lo que lo declara es `dotrino.site`. El
+    // workflow o el `.nojekyll` de GitHub Pages quedan para lo que no se ha pasado.
+    deploy: forgeSite || has(dir, '.nojekyll') ||
             (() => { try { return readdirSync(join(dir, '.github/workflows')).some(f => /\.ya?ml$/.test(f)) } catch { return false } })(),
     catalog: Boolean(catalog[name])
   }
@@ -1094,7 +1108,7 @@ const LABEL = {
   npmrc: '.npmrc (§1.1)', topbar: '<dotrino-topbar> (§5)', theme: 'tema @dotrino/theme (§5)', profile: 'perfil (§6.1)',
   support: 'support (§6)', pwa: 'manifest PWA (§3)', sw: 'service worker (§3)',
   commitMeta: 'meta commit (§3)', seo: 'robots+sitemap (§7)', og: 'og.jpg (§10)',
-  deploy: 'deploy (§11.3)', catalog: 'en el catálogo (§11.4)',
+  deploy: 'deploy (§11)', catalog: 'en el catálogo (§11.4)',
   wiki: 'documentación en el wiki (§9.2)',
   updateNotice: 'sin aviso de versión nueva (§15)',
   oidc: 'publicar desde CI con confianza (CUMPLIMIENTO §2)'

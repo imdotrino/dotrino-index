@@ -41,7 +41,7 @@ export interface PackageJson {
   bin?: string | Record<string, string>
   dependencies?: Record<string, string>
   devDependencies?: Record<string, string>
-  dotrino?: { kind?: string, platforms?: string[], versionFrom?: string }
+  dotrino?: { kind?: string, platforms?: string[], versionFrom?: string, site?: string, dist?: string, build?: string, env?: Record<string, string> }
 }
 
 /** Una entrada de la lista de rotas del registro, por paquete. */
