@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T07:24:21-0500",
+  "generatedAt": "2026-12-07T07:32:30-0500",
   "date": "2026-12-07",
   "by": "seyacat",
-  "commit": "5af73a4",
+  "commit": "e142dfa",
   "live": true,
   "redDays": 30,
   "auditThreshold": {
@@ -5440,9 +5440,9 @@
       "platforms": null,
       "subdomain": "id.dotrino.com",
       "package": "@dotrino/identity",
-      "version": "0.143.1",
-      "commit": "a2f5280",
-      "date": "2026-12-06",
+      "version": "0.144.0",
+      "commit": "e6113c2",
+      "date": "2026-12-07",
       "catalog": null,
       "deps": [
         "@dotrino/opaque",
@@ -5457,8 +5457,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-05",
-          "days": 1,
-          "commits": 13,
+          "days": 2,
+          "commits": 14,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -5487,8 +5487,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 32,
-          "commits": 21,
+          "days": 33,
+          "commits": 22,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5508,7 +5508,15 @@
         }
       ],
       "broken": [],
-      "npmPending": [],
+      "npmPending": [
+        {
+          "package": "@dotrino/identity",
+          "path": "dotrino-identity",
+          "local": "0.144.0",
+          "npm": "0.143.1",
+          "direction": "unpublished"
+        }
+      ],
       "live": {
         "http": 200,
         "unpublished": 0
@@ -5555,7 +5563,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 9
     },
     {
       "repo": "dotrino-index",
@@ -5566,8 +5574,8 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "5af73a4",
-      "date": "2026-12-05",
+      "commit": "e142dfa",
+      "date": "2026-12-07",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -5579,8 +5587,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-05",
-          "days": 30,
-          "commits": 19,
+          "days": 32,
+          "commits": 20,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5588,9 +5596,9 @@
         "frontPage": {
           "applies": false,
           "exists": true,
-          "date": "2026-11-20",
-          "days": 15,
-          "commits": 2,
+          "date": "2026-12-07",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -5609,8 +5617,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 22,
+          "days": 33,
+          "commits": 23,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5622,7 +5630,7 @@
       "npmPending": [],
       "live": {
         "http": 200,
-        "unpublished": 3
+        "unpublished": 1
       },
       "audit": {
         "by": "seyacat",

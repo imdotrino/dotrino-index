@@ -550,9 +550,19 @@ function analyze (name, catalog) {
     : (kind === 'app' || kind === 'landing' ? 'vanilla' : '—')
 
   // Git
-  const remote = git(dir, 'remote', 'get-url', 'origin')
+  // El remoto que cuenta es la FORJA (s3://…dotrino-git/<repo>): es lo que despliega y
+  // publica (CONVENCIONES §11). GitHub es una copia opcional (dueño, 2026-12-07): un repo
+  // solo en la forja está sincronizado; uno solo en GitHub, no.
+  const pushUrls = [
+    ...(git(dir, 'remote', 'get-url', '--push', '--all', 'origin') || '').split('\n'),
+    git(dir, 'remote', 'get-url', 'forge') || ''
+  ]
+  const remote = pushUrls.find(u => /^s3:\/\/[^/]*dotrino-git\//.test(u)) || null
   const branch = git(dir, 'rev-parse', '--abbrev-ref', 'HEAD')
-  const unpushed = Number(git(dir, 'rev-list', '--count', `origin/${branch}..HEAD`) ?? 0) || 0
+  // Contra qué se cuenta lo sin pushear: `origin/<rama>` si existe (empuja a la forja y a
+  // GitHub a la vez), y si no `forge/<rama>`.
+  const tracking = [`origin/${branch}`, `forge/${branch}`].find(r => git(dir, 'rev-parse', '--verify', '-q', r))
+  const unpushed = tracking ? Number(git(dir, 'rev-list', '--count', `${tracking}..HEAD`) ?? 0) || 0 : 0
   // Cuando el sitio vive en un subdirectorio (`web/`), comparar el commit que
   // sirve el dominio contra el HEAD del repo da un desfase FALSO: un commit que
   // toca solo el daemon no redespliega la web. Hay que comparar contra el último
@@ -1209,9 +1219,10 @@ function report (pieces, pillars, onNpm) {
   const unsynced = pieces.filter(p => p.git.unpushed > 0 || p.git.dirty > 0 || !p.git.remote)
   L.push('## Sin sincronizar con el remoto', '')
   L.push('> `CLAUDE.md`: *"Una tarea no está terminada si el código quedó solo en el árbol de trabajo."*', '')
+  L.push('> El remoto que cuenta es la forja (`s3://…dotrino-git/<repo>`). GitHub es opcional.', '')
   if (!unsynced.length) L.push('Nada pendiente: todo commiteado y pusheado.', '')
   else {
-    L.push('| Repo | Sin commitear | Sin pushear | Remoto |', '|---|---:|---:|---|')
+    L.push('| Repo | Sin commitear | Sin pushear | Forja |', '|---|---:|---:|---|')
     for (const p of unsynced.sort((a, b) => b.git.unpushed - a.git.unpushed)) {
       L.push(`| \`${p.repo}\` | ${p.git.dirty || '—'} | ${p.git.unpushed || '—'} | ${p.git.remote ? 'sí' : '**NO TIENE**'} |`)
     }
