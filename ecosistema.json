@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T18:54:19-0500",
+  "generatedAt": "2026-12-07T20:13:32-0500",
   "date": "2026-12-07",
   "by": "seyacat",
-  "commit": "e9feafd",
+  "commit": "1005816",
   "live": false,
   "redDays": 30,
   "auditThreshold": {
@@ -126,7 +126,7 @@
     "@dotrino/webrtc": "0.1.1",
     "cards": "0.1.0",
     "@dotrino/cards": "0.1.1",
-    "songbook": "0.1.21"
+    "songbook": "0.1.23"
   },
   "onNpm": {
     "critters": "0.0.25",
@@ -515,6 +515,43 @@
       ]
     },
     {
+      "pillar": "@dotrino/proxy-client",
+      "version": "0.56.0",
+      "onNpm": true,
+      "repos": [
+        "dotrino-bots",
+        "dotrino-chat",
+        "dotrino-chess",
+        "dotrino-content",
+        "dotrino-critters",
+        "dotrino-cuarenta",
+        "dotrino-diamonds",
+        "dotrino-eco",
+        "dotrino-expenses",
+        "dotrino-gridgame",
+        "dotrino-home",
+        "dotrino-ia",
+        "dotrino-identity",
+        "dotrino-messenger",
+        "dotrino-notifications",
+        "dotrino-padel-contador",
+        "dotrino-passmanager",
+        "dotrino-profile",
+        "dotrino-profile-app",
+        "dotrino-pronostico-mundialista",
+        "dotrino-proxy",
+        "dotrino-remote-agent",
+        "dotrino-remote-desktop",
+        "dotrino-sealers",
+        "dotrino-social-bot",
+        "dotrino-songbook",
+        "dotrino-temp",
+        "dotrino-terminal",
+        "dotrino-trueque",
+        "dotrino-vault"
+      ]
+    },
+    {
       "pillar": "@dotrino/install",
       "version": "0.3.5",
       "onNpm": true,
@@ -548,42 +585,6 @@
         "dotrino-trivia",
         "dotrino-trueque",
         "dotrino-wallet"
-      ]
-    },
-    {
-      "pillar": "@dotrino/proxy-client",
-      "version": "0.56.0",
-      "onNpm": true,
-      "repos": [
-        "dotrino-bots",
-        "dotrino-chat",
-        "dotrino-chess",
-        "dotrino-content",
-        "dotrino-critters",
-        "dotrino-cuarenta",
-        "dotrino-diamonds",
-        "dotrino-eco",
-        "dotrino-expenses",
-        "dotrino-gridgame",
-        "dotrino-home",
-        "dotrino-ia",
-        "dotrino-identity",
-        "dotrino-messenger",
-        "dotrino-notifications",
-        "dotrino-padel-contador",
-        "dotrino-passmanager",
-        "dotrino-profile",
-        "dotrino-profile-app",
-        "dotrino-pronostico-mundialista",
-        "dotrino-proxy",
-        "dotrino-remote-agent",
-        "dotrino-remote-desktop",
-        "dotrino-sealers",
-        "dotrino-social-bot",
-        "dotrino-temp",
-        "dotrino-terminal",
-        "dotrino-trueque",
-        "dotrino-vault"
       ]
     },
     {
@@ -700,6 +701,23 @@
       ]
     },
     {
+      "pillar": "@dotrino/qr",
+      "version": "0.3.3",
+      "onNpm": true,
+      "repos": [
+        "dotrino-here",
+        "dotrino-messenger",
+        "dotrino-profile",
+        "dotrino-profile-app",
+        "dotrino-pronostico-mundialista",
+        "dotrino-qrgenerator",
+        "dotrino-qrreader",
+        "dotrino-share",
+        "dotrino-songbook",
+        "dotrino-wallet"
+      ]
+    },
+    {
       "pillar": "@dotrino/vault",
       "version": "0.126.0",
       "onNpm": true,
@@ -713,22 +731,6 @@
         "dotrino-sealers",
         "dotrino-social-bot",
         "dotrino-vault"
-      ]
-    },
-    {
-      "pillar": "@dotrino/qr",
-      "version": "0.3.3",
-      "onNpm": true,
-      "repos": [
-        "dotrino-here",
-        "dotrino-messenger",
-        "dotrino-profile",
-        "dotrino-profile-app",
-        "dotrino-pronostico-mundialista",
-        "dotrino-qrgenerator",
-        "dotrino-qrreader",
-        "dotrino-share",
-        "dotrino-wallet"
       ]
     },
     {
@@ -5560,7 +5562,7 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "e9feafd",
+      "commit": "1005816",
       "date": "2026-12-07",
       "catalog": null,
       "deps": [],
@@ -5574,7 +5576,7 @@
           "exists": true,
           "date": "2026-11-05",
           "days": 32,
-          "commits": 22,
+          "commits": 23,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5604,7 +5606,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 33,
-          "commits": 25,
+          "commits": 26,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -8553,7 +8555,7 @@
       "subdomain": null,
       "package": "@dotrino/proxy-client",
       "version": "0.56.0",
-      "commit": "6751548",
+      "commit": "6e479b1",
       "date": "2026-12-07",
       "catalog": null,
       "deps": [
@@ -8570,7 +8572,7 @@
           "exists": true,
           "date": "2026-12-07",
           "days": 0,
-          "commits": 1,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8600,7 +8602,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 33,
-          "commits": 19,
+          "commits": 20,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9918,7 +9920,7 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.103",
-      "commit": "6c32ce0",
+      "commit": "b8d875c",
       "date": "2026-12-07",
       "catalog": null,
       "deps": [
@@ -9935,7 +9937,7 @@
           "exists": true,
           "date": "2026-10-09",
           "days": 59,
-          "commits": 380,
+          "commits": 382,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -9965,7 +9967,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 33,
-          "commits": 146,
+          "commits": 148,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10564,20 +10566,20 @@
       "internal": false,
       "stack": "vite+vue",
       "platforms": {
-        "pwa": "0.1.21",
+        "pwa": "0.1.23",
         "ios": {
-          "version": "0.1.20",
+          "version": "0.1.22",
           "state": "behind"
         },
         "android": {
-          "version": "0.1.20",
+          "version": "0.1.22",
           "state": "behind"
         }
       },
       "subdomain": "songbook.dotrino.com",
       "package": "songbook",
-      "version": "0.1.21",
-      "commit": "60f8e9a",
+      "version": "0.1.23",
+      "commit": "bda7a70",
       "date": "2026-12-07",
       "catalog": {
         "name": "Cancionero",
@@ -10591,6 +10593,8 @@
         "@dotrino/identity",
         "@dotrino/install",
         "@dotrino/nav",
+        "@dotrino/proxy-client",
+        "@dotrino/qr",
         "@dotrino/reputation",
         "@dotrino/store",
         "@dotrino/theme",
@@ -10607,7 +10611,7 @@
           "exists": true,
           "date": "2026-12-07",
           "days": 0,
-          "commits": 13,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10617,7 +10621,7 @@
           "exists": true,
           "date": "2026-12-07",
           "days": 0,
-          "commits": 13,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10646,11 +10650,6 @@
       "missing": [],
       "drifts": [
         {
-          "dep": "@dotrino/identity",
-          "requested": "0.140.2",
-          "published": "0.144.1"
-        },
-        {
           "dep": "@dotrino/store",
           "requested": "0.14.3",
           "published": "0.15.0"
@@ -10660,7 +10659,7 @@
       "npmPending": [],
       "live": null,
       "audit": null,
-      "reds": 3
+      "reds": 2
     },
     {
       "repo": "dotrino-sso",
