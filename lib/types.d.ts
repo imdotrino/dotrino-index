@@ -96,6 +96,8 @@ export interface Conv {
   wiki: boolean
   npmrc: boolean
   oidc: boolean
+  /** CLAUDE.md, regla dura 2026-12-08: la escalera de transporte completa en Node. */
+  ladder: boolean
   updateNotice: boolean
   topbar: boolean
   theme: boolean

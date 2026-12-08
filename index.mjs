@@ -711,7 +711,25 @@ function analyze (name, catalog) {
     // workflow o el `.nojekyll` de GitHub Pages quedan para lo que no se ha pasado.
     deploy: forgeSite || has(dir, '.nojekyll') ||
             (() => { try { return readdirSync(join(dir, '.github/workflows')).some(f => /\.ya?ml$/.test(f)) } catch { return false } })(),
-    catalog: Boolean(catalog[name])
+    catalog: Boolean(catalog[name]),
+    // LA ESCALERA DE TRANSPORTE COMPLETA (CLAUDE.md, regla dura del dueño 2026-12-08). Una pieza
+    // Node que habla por `@dotrino/proxy-client` necesita WebRTC en Node (`@dotrino/webrtc`, o
+    // werift) —sin él no hay escalón 2 ni 4—. Lo trae hecho quien usa `@dotrino/remote-agent` (≥ 0.51.0) o la bóveda.
+    // Caso que lo puso aquí: el agente de la terminal sin werift mandaba todo por internet.
+    ladder: (() => {
+      const pkgs = [pkg, ...['agent', 'server', 'lib'].map((sub) => /** @type {PackageJson|null} */ (readJson(join(dir, sub, 'package.json'))))].filter(Boolean)
+      const all = Object.assign({}, ...pkgs.map((x) => ({ ...x?.dependencies, ...x?.optionalDependencies, ...x?.peerDependencies })))
+      if (!all['@dotrino/proxy-client'] && !all['@dotrino/remote-agent']) return true
+      const webrtc = ['@dotrino/webrtc', 'werift', '@dotrino/remote-agent', '@dotrino/vaultd'].some((d) => all[d])
+      // `bluetooth`/`lan` no se miran aquí: el texto que se lee mezcla la UI del navegador (que no
+      // puede ni anunciar ni mDNS) con el código Node, y se acusaría en falso. Se mira lo que sí se
+      // puede afirmar desde el disco: que haya WebRTC para Node.
+      // Y NADIE LO APAGA A MANO (dueño: «incluyendo aplicaciones, todo»): un `enableWebRTC: false`
+      // quita los escalones 2 y 4 también en el navegador, que sí los trae.
+      const off = /enableWebRTC:\s*false/.test(text)
+      const node = kind === 'service' || Boolean(pkg?.bin) || has(dir, 'server/package.json', 'server/index.js', 'server/server.js', 'agent/package.json')
+      return (!node || webrtc) && !off
+    })()
   }
 
   // Un repo puede publicar MÁS de un paquete: `dotrino-vault/` es `@dotrino/vaultd`
@@ -1068,7 +1086,10 @@ const applies = (p) => [
   // que con el wiki: un `package.json` sin `private: true` no significa que se publique
   // —hay servicios que solo no lo pusieron— y dar eso por publicado señalaba a 54 repos,
   // apps incluidas. Un indicador que grita en falso no lo mira nadie.
-  ...(p.published ? /** @type {ConvKey[]} */ (['oidc']) : [])
+  ...(p.published ? /** @type {ConvKey[]} */ (['oidc']) : []),
+  // La escalera completa: a TODO lo que habla por el transporte (la comprobación da por
+  // cumplido lo que no usa `@dotrino/proxy-client`).
+  'ladder'
 ].filter((k, i, a) => a.indexOf(k) === i).filter(k =>
   !(p.internal && (k === 'og' || k === 'catalog')) &&
   !(k === 'catalog' && (p.repo === CATALOG_REPO || !HAS_CATALOG)) &&
@@ -1121,7 +1142,8 @@ const LABEL = {
   deploy: 'deploy (§11)', catalog: 'en el catálogo (§11.4)',
   wiki: 'documentación en el wiki (§9.2)',
   updateNotice: 'sin aviso de versión nueva (§15)',
-  oidc: 'publicar desde CI con confianza (CUMPLIMIENTO §2)'
+  oidc: 'publicar desde CI con confianza (CUMPLIMIENTO §2)',
+  ladder: 'escalera de transporte incompleta (CLAUDE.md, 2026-12-08)'
 }
 
 
