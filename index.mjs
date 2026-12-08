@@ -726,9 +726,17 @@ function analyze (name, catalog) {
       // puede afirmar desde el disco: que haya WebRTC para Node.
       // Y NADIE LO APAGA A MANO (dueño: «incluyendo aplicaciones, todo»): un `enableWebRTC: false`
       // quita los escalones 2 y 4 también en el navegador, que sí los trae.
-      const off = /enableWebRTC:\s*false/.test(text)
+      // La extensión del navegador no entra en `text` (frontText lee src/, web/ y landing/): se
+      // suma aquí, que la de contraseñas apagaba WebRTC y no se veía.
+      const extText = [join(dir, 'extension/src')].map((d) => { try { return readdirSync(d).filter((f) => f.endsWith('.js')).map((f) => read(join(d, f)) || '').join('\n') } catch { return '' } }).join('\n')
+      const off = /enableWebRTC:\s*false/.test(text + extText)
       const node = kind === 'service' || Boolean(pkg?.bin) || has(dir, 'server/package.json', 'server/index.js', 'server/server.js', 'agent/package.json')
-      return (!node || webrtc) && !off
+      // WebRTC para Node solo se le pide a quien CREA un cliente (o lo crea a través de
+      // remote-agent o la bóveda, que ya lo traen): el proxio depende del pilar solo para avisar
+      // de versión nueva y no habla por él.
+      const creates = /new WebSocketProxyClient\(|getWebSocketProxyClient\(/.test(text) ||
+        ['bin', 'server', 'agent', 'lib/src'].some((sub) => { try { return readdirSync(join(dir, sub)).some((f) => f.endsWith('.js') && /new WebSocketProxyClient\(|getWebSocketProxyClient\(/.test(read(join(dir, sub, f)) || '')) } catch { return false } })
+      return (!node || !creates || webrtc) && !off
     })()
   }
 
