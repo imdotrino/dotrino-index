@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T21:31:17-0500",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-09T09:15:02-0500",
+  "date": "2026-12-09",
   "by": "seyacat",
-  "commit": "8686da0",
+  "commit": "8dbd80f",
   "live": false,
   "redDays": 30,
   "auditThreshold": {
@@ -56,12 +56,12 @@
     "dotrino-ia": "0.2.0",
     "@dotrino/ia-agent": "0.9.2",
     "@dotrino/iatosvg": "0.1.0",
-    "@dotrino/identity": "0.144.1",
+    "@dotrino/identity": "0.145.1",
     "dotrino-index": null,
     "@dotrino/inspector": "0.2.4",
     "@dotrino/install": "0.3.5",
     "@dotrino/lobby": "0.10.5",
-    "dotrino-messenger": "0.12.3",
+    "dotrino-messenger": "0.13.0",
     "dotrino-messenger-extension": "0.0.0",
     "@dotrino/models": "0.1.2",
     "dotrino-mundial": "0.1.0",
@@ -84,31 +84,31 @@
     "dotrino-profile-page": "0.1.0",
     "pronostico-mundialista": "0.1.0",
     "websocket-proxy": "1.12.0",
-    "@dotrino/proxy-client": "0.57.0",
+    "@dotrino/proxy-client": "0.58.0",
     "@dotrino/qr": "0.3.3",
     "dotrino-qrgenerator": "0.1.0",
     "dotrino-qrreader": "0.1.0",
     "dotrino-qrshare": "0.2.0",
     "dotrino-recorder": "0.1.0",
-    "@dotrino/remote-agent": "0.49.0",
+    "@dotrino/remote-agent": "0.51.1",
     "dotrino-remote-desktop": "0.18.0",
     "@dotrino/remote-desktop-agent": "0.11.0",
     "@dotrino/reputation": "0.12.6",
     "dotrino-reputation-app": "0.1.0",
     "@dotrino/roadmap": "0.4.103",
-    "@dotrino/sealers": "0.12.0",
+    "@dotrino/sealers": "0.13.0",
     "@dotrino/share": "0.3.2",
     "dotrino-shortener": "0.2.0",
     "dotrino-signer": "0.1.0",
     "dotrino-social-bot": "0.5.0",
     "@dotrino/sso-client": "0.1.0",
-    "@dotrino/store": "0.15.0",
+    "@dotrino/store": "0.15.1",
     "sudoku": "0.1.0",
     "@dotrino/support": "0.10.2",
     "@dotrino/telegram-bot": "0.3.2",
     "dotrino-temp": "0.3.1",
     "dotrino-terminal": "0.17.0",
-    "@dotrino/terminal-agent": "0.62.0",
+    "@dotrino/terminal-agent": "0.64.0",
     "test": "0.2.0",
     "@dotrino/theme": "0.1.2",
     "@dotrino/topbar": "0.19.2",
@@ -118,9 +118,9 @@
     "@dotrino/tutorial": "0.2.2",
     "com.dotrino.unity": "0.4.0",
     "@dotrino/update": "0.17.0",
-    "@dotrino/vaultd": "0.203.0",
-    "@dotrino/env": "0.126.0",
-    "@dotrino/vault": "0.126.0",
+    "@dotrino/vaultd": "0.205.1",
+    "@dotrino/env": "0.128.1",
+    "@dotrino/vault": "0.128.1",
     "@dotrino/verifier": "0.3.2",
     "wallet": "0.2.0",
     "@dotrino/webrtc": "0.1.1",
@@ -237,7 +237,7 @@
   "consumers": [
     {
       "pillar": "@dotrino/identity",
-      "version": "0.144.1",
+      "version": "0.145.1",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -298,7 +298,7 @@
     },
     {
       "pillar": "@dotrino/store",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "onNpm": true,
       "repos": [
         "dotrino-ar",
@@ -516,7 +516,7 @@
     },
     {
       "pillar": "@dotrino/proxy-client",
-      "version": "0.57.0",
+      "version": "0.58.0",
       "onNpm": true,
       "repos": [
         "dotrino-bots",
@@ -649,7 +649,7 @@
     },
     {
       "pillar": "@dotrino/remote-agent",
-      "version": "0.49.0",
+      "version": "0.51.1",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -719,7 +719,7 @@
     },
     {
       "pillar": "@dotrino/vault",
-      "version": "0.126.0",
+      "version": "0.128.1",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -923,7 +923,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -973,7 +973,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.135.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/pay",
@@ -983,7 +983,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.32.1",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/update",
@@ -993,7 +993,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.116.0",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -1040,7 +1040,7 @@
         "@dotrino/verifier"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1090,7 +1090,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.121.8",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/update",
@@ -1143,7 +1143,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1243,7 +1243,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1315,7 +1315,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1419,7 +1419,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1474,7 +1474,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.126.2",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -1489,7 +1489,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -1499,7 +1499,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -1550,7 +1550,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1636,7 +1636,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1686,7 +1686,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -1701,7 +1701,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -1761,8 +1761,8 @@
       "subdomain": null,
       "package": "@dotrino/bots",
       "version": "0.2.0",
-      "commit": "fb2b5a1",
-      "date": "2026-11-17",
+      "commit": "b5389f2",
+      "date": "2026-12-08",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -1772,7 +1772,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1780,8 +1780,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-07-16",
-          "days": 112,
-          "commits": 18,
+          "days": 145,
+          "commits": 19,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -1810,11 +1810,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 1,
-          "commits": 1,
+          "days": 34,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -1822,7 +1822,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.117.2",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/lobby",
@@ -1831,8 +1831,8 @@
         },
         {
           "dep": "@dotrino/proxy-client",
-          "requested": "0.36.1",
-          "published": "0.57.0"
+          "requested": "0.57.0",
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -1869,7 +1869,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 9
     },
     {
       "repo": "dotrino-cards",
@@ -1904,7 +1904,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -1954,7 +1954,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.140.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/nav",
@@ -1964,7 +1964,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.14.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/topbar",
@@ -2017,7 +2017,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2067,7 +2067,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/nav",
@@ -2082,7 +2082,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2092,7 +2092,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -2176,7 +2176,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2226,7 +2226,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/lobby",
@@ -2246,7 +2246,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2261,7 +2261,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -2331,7 +2331,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2403,7 +2403,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2516,7 +2516,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2566,17 +2566,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/update",
@@ -2586,7 +2586,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -2631,7 +2631,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2728,7 +2728,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2778,7 +2778,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -2798,7 +2798,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2808,7 +2808,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -2898,7 +2898,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -2948,7 +2948,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -2973,7 +2973,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2988,7 +2988,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -3065,7 +3065,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3147,7 +3147,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3257,7 +3257,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3307,7 +3307,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -3327,7 +3327,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3337,7 +3337,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -3402,7 +3402,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3510,7 +3510,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3565,7 +3565,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -3590,12 +3590,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3605,7 +3605,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -3683,7 +3683,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3750,8 +3750,8 @@
       "subdomain": "expenses.dotrino.com",
       "package": "expenses",
       "version": "0.1.0",
-      "commit": "fe17b5e",
-      "date": "2026-12-06",
+      "commit": "fa0503f",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Expenses",
         "url": "https://expenses.dotrino.com/",
@@ -3774,7 +3774,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3782,8 +3782,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-22",
-          "days": 44,
-          "commits": 7,
+          "days": 47,
+          "commits": 8,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -3792,8 +3792,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-05",
-          "days": 30,
-          "commits": 3,
+          "days": 33,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -3802,7 +3802,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-22",
-          "days": 45,
+          "days": 47,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -3812,8 +3812,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 2,
+          "days": 34,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -3834,7 +3834,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -3849,12 +3849,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3864,7 +3864,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.4",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -3933,7 +3933,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -3983,7 +3983,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/update",
@@ -3993,7 +3993,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -4043,7 +4043,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4130,7 +4130,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4180,7 +4180,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -4200,7 +4200,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -4271,7 +4271,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4321,7 +4321,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4331,7 +4331,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -4377,7 +4377,7 @@
         "@dotrino/reputation"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4427,7 +4427,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.119.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4484,12 +4484,12 @@
       "subdomain": null,
       "package": null,
       "version": null,
-      "commit": "60b8301",
-      "date": "2026-12-06",
+      "commit": "df74b26",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4497,8 +4497,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-05",
-          "days": 1,
-          "commits": 4,
+          "days": 4,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -4556,7 +4556,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4666,7 +4666,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4716,7 +4716,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/nav",
@@ -4731,7 +4731,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4741,7 +4741,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.14.1",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -4812,7 +4812,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4906,7 +4906,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -4956,7 +4956,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/qr",
@@ -4971,7 +4971,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -5066,8 +5066,8 @@
       "subdomain": "dotrino.com",
       "package": "frontend",
       "version": "0.0.0",
-      "commit": "7dc63d3",
-      "date": "2026-12-06",
+      "commit": "61ada85",
+      "date": "2026-12-08",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -5082,7 +5082,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5090,8 +5090,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-17",
-          "days": 49,
-          "commits": 23,
+          "days": 52,
+          "commits": 24,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5100,8 +5100,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-20",
-          "days": 46,
-          "commits": 19,
+          "days": 49,
+          "commits": 20,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5120,8 +5120,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 9,
+          "days": 34,
+          "commits": 10,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5132,7 +5132,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -5152,7 +5152,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5162,7 +5162,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -5195,8 +5195,8 @@
       "subdomain": "ia.dotrino.com",
       "package": "dotrino-ia",
       "version": "0.2.0",
-      "commit": "6bf9908",
-      "date": "2026-12-06",
+      "commit": "8c759cf",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Dotrino IA",
         "url": "https://ia.dotrino.com/",
@@ -5216,7 +5216,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5224,8 +5224,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-07",
-          "days": 59,
-          "commits": 19,
+          "days": 62,
+          "commits": 20,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5234,8 +5234,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-15",
-          "days": 51,
-          "commits": 15,
+          "days": 54,
+          "commits": 16,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5244,7 +5244,7 @@
           "applies": false,
           "exists": true,
           "date": "2026-10-07",
-          "days": 60,
+          "days": 62,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -5254,8 +5254,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 1,
+          "days": 34,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5266,7 +5266,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -5281,12 +5281,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5296,7 +5296,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -5364,7 +5364,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5444,16 +5444,16 @@
       "platforms": null,
       "subdomain": "id.dotrino.com",
       "package": "@dotrino/identity",
-      "version": "0.144.1",
-      "commit": "d3e8626",
-      "date": "2026-12-07",
+      "version": "0.145.1",
+      "commit": "d0785e3",
+      "date": "2026-12-08",
       "catalog": null,
       "deps": [
         "@dotrino/opaque",
         "@dotrino/proxy-client"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5461,8 +5461,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-05",
-          "days": 2,
-          "commits": 15,
+          "days": 3,
+          "commits": 17,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -5491,8 +5491,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 23,
+          "days": 34,
+          "commits": 25,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5507,8 +5507,8 @@
         },
         {
           "dep": "@dotrino/proxy-client",
-          "requested": "0.56.0",
-          "published": "0.57.0"
+          "requested": "0.57.0",
+          "published": "0.58.0"
         }
       ],
       "broken": [],
@@ -5567,12 +5567,12 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "8686da0",
-      "date": "2026-12-07",
+      "commit": "8dbd80f",
+      "date": "2026-12-08",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5580,8 +5580,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-05",
-          "days": 32,
-          "commits": 24,
+          "days": 33,
+          "commits": 27,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5590,8 +5590,8 @@
           "applies": false,
           "exists": true,
           "date": "2026-12-07",
-          "days": 0,
-          "commits": 0,
+          "days": 1,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -5610,8 +5610,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 27,
+          "days": 34,
+          "commits": 30,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5723,7 +5723,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5815,7 +5815,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -5916,7 +5916,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6023,7 +6023,7 @@
       "internal": false,
       "stack": "vite+vue",
       "platforms": {
-        "pwa": "0.12.3",
+        "pwa": "0.13.0",
         "ios": {
           "version": "0.5.2",
           "state": "behind"
@@ -6035,9 +6035,9 @@
       },
       "subdomain": "messenger.dotrino.com",
       "package": "dotrino-messenger",
-      "version": "0.12.3",
-      "commit": "a320e61",
-      "date": "2026-12-07",
+      "version": "0.13.0",
+      "commit": "14e3079",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Dotrino Messenger",
         "url": "https://messenger.dotrino.com/",
@@ -6062,7 +6062,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6070,8 +6070,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-04",
-          "days": 3,
-          "commits": 26,
+          "days": 4,
+          "commits": 27,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6079,9 +6079,9 @@
         "frontPage": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-06",
-          "days": 1,
-          "commits": 4,
+          "date": "2026-12-08",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6090,7 +6090,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-09-30",
-          "days": 68,
+          "days": 69,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -6100,8 +6100,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 29,
+          "days": 34,
+          "commits": 30,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -6113,6 +6113,11 @@
           "dep": "@dotrino/compat",
           "requested": "0.4.0",
           "published": "0.5.1"
+        },
+        {
+          "dep": "@dotrino/identity",
+          "requested": "0.144.1",
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -6191,7 +6196,7 @@
           }
         ]
       },
-      "reds": 15
+      "reds": 16
     },
     {
       "repo": "dotrino-messenger-extension",
@@ -6207,7 +6212,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6302,7 +6307,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6377,7 +6382,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6470,7 +6475,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6520,7 +6525,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -6535,7 +6540,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -6630,7 +6635,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6680,7 +6685,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -6695,7 +6700,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -6768,7 +6773,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6818,7 +6823,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.114.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         }
       ],
       "broken": [],
@@ -6856,12 +6861,12 @@
       "subdomain": null,
       "package": null,
       "version": null,
-      "commit": "80a27a7",
-      "date": "2026-12-07",
+      "commit": "f3747c7",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -6869,8 +6874,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-07",
-          "days": 0,
-          "commits": 0,
+          "days": 2,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6899,8 +6904,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 23,
+          "days": 35,
+          "commits": 27,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -6941,7 +6946,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7068,7 +7073,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7118,7 +7123,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.138.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/nav",
@@ -7128,7 +7133,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.14.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -7168,7 +7173,7 @@
         "@dotrino/proxy-client"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7218,7 +7223,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.36.1",
-          "published": "0.57.0"
+          "published": "0.58.0"
         }
       ],
       "broken": [],
@@ -7285,7 +7290,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7335,7 +7340,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -7360,7 +7365,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -7432,7 +7437,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7547,7 +7552,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7597,7 +7602,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -7617,7 +7622,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -7632,7 +7637,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -7695,8 +7700,8 @@
       "subdomain": "pass.dotrino.com",
       "package": "dotrino-passmanager",
       "version": "0.9.0",
-      "commit": "e37ec07",
-      "date": "2026-12-06",
+      "commit": "292d25b",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Contraseñas",
         "url": "https://pass.dotrino.com/",
@@ -7712,7 +7717,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7720,18 +7725,18 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-08",
-          "days": 28,
-          "commits": 27,
+          "days": 30,
+          "commits": 29,
           "sinceStart": false,
           "unchecked": null,
-          "red": false
+          "red": true
         },
         "frontPage": {
           "applies": true,
           "exists": true,
           "date": "2026-11-11",
-          "days": 25,
-          "commits": 21,
+          "days": 27,
+          "commits": 23,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -7740,7 +7745,7 @@
           "applies": false,
           "exists": true,
           "date": "2026-11-11",
-          "days": 25,
+          "days": 27,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -7750,8 +7755,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 32,
-          "commits": 33,
+          "days": 34,
+          "commits": 35,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -7762,17 +7767,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.137.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.47.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/store",
           "requested": "0.14.2",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/update",
@@ -7782,7 +7787,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.121.2",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -7802,7 +7807,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 8
     },
     {
       "repo": "dotrino-pay",
@@ -7818,7 +7823,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -7912,7 +7917,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8016,7 +8021,7 @@
         "@dotrino/proxy-client"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8071,7 +8076,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "^0.44.1",
-          "published": "0.57.0"
+          "published": "0.58.0"
         }
       ],
       "broken": [],
@@ -8143,7 +8148,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8193,7 +8198,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/profile",
@@ -8203,7 +8208,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/qr",
@@ -8218,7 +8223,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/topbar",
@@ -8280,7 +8285,7 @@
         "@dotrino/tutorial"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8330,7 +8335,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -8355,7 +8360,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/qr",
@@ -8375,7 +8380,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -8445,7 +8450,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8495,12 +8500,12 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.120.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.36.2",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/update",
@@ -8510,7 +8515,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.90.3",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -8554,16 +8559,16 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/proxy-client",
-      "version": "0.57.0",
-      "commit": "fdf2c0f",
-      "date": "2026-12-07",
+      "version": "0.58.0",
+      "commit": "c22b683",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
         "@dotrino/webrtc"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8571,8 +8576,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-07",
-          "days": 0,
-          "commits": 0,
+          "days": 2,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8601,8 +8606,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 21,
+          "days": 35,
+          "commits": 23,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -8613,7 +8618,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.117.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/webrtc",
@@ -8682,7 +8687,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8784,7 +8789,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8834,7 +8839,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -8854,7 +8859,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -8934,7 +8939,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -8984,7 +8989,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -9004,7 +9009,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -9082,7 +9087,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9188,7 +9193,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9243,7 +9248,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.135.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -9263,7 +9268,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.14.1",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -9300,9 +9305,9 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/remote-agent",
-      "version": "0.49.0",
-      "commit": "b96a66a",
-      "date": "2026-12-07",
+      "version": "0.51.1",
+      "commit": "22df91e",
+      "date": "2026-12-08",
       "catalog": null,
       "deps": [
         "@dotrino/compat",
@@ -9312,14 +9317,14 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "days": 0,
           "commits": 1,
           "sinceStart": false,
@@ -9350,8 +9355,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 27,
+          "days": 34,
+          "commits": 30,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9366,13 +9371,13 @@
         },
         {
           "dep": "@dotrino/identity",
-          "requested": "0.144.0",
-          "published": "0.144.1"
+          "requested": "0.145.0",
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
-          "requested": "0.56.0",
-          "published": "0.57.0"
+          "requested": "0.57.0",
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/update",
@@ -9382,7 +9387,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -9437,8 +9442,8 @@
       "subdomain": "remote-desktop.dotrino.com",
       "package": "dotrino-remote-desktop",
       "version": "0.18.0",
-      "commit": "8a4e65d",
-      "date": "2026-12-06",
+      "commit": "54fd718",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Escritorio remoto",
         "url": "https://remote-desktop.dotrino.com/",
@@ -9458,7 +9463,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9466,8 +9471,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-17",
-          "days": 19,
-          "commits": 5,
+          "days": 21,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9476,8 +9481,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-17",
-          "days": 19,
-          "commits": 15,
+          "days": 21,
+          "commits": 16,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9486,7 +9491,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-16",
-          "days": 20,
+          "days": 22,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -9496,8 +9501,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-16",
-          "days": 20,
-          "commits": 40,
+          "days": 22,
+          "commits": 41,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9508,22 +9513,22 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/store",
           "requested": "0.14.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/topbar",
@@ -9558,7 +9563,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9608,7 +9613,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.109.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         }
       ],
       "broken": [],
@@ -9689,7 +9694,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9739,7 +9744,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -9764,7 +9769,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -9829,7 +9834,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9925,15 +9930,15 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.103",
-      "commit": "145be9c",
-      "date": "2026-12-07",
+      "commit": "d72dca7",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/update",
         "@dotrino/compat"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -9941,8 +9946,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-09",
-          "days": 59,
-          "commits": 390,
+          "days": 61,
+          "commits": 397,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -9971,8 +9976,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 156,
+          "days": 35,
+          "commits": 163,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10032,9 +10037,9 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/sealers",
-      "version": "0.12.0",
-      "commit": "559a1f1",
-      "date": "2026-12-06",
+      "version": "0.13.0",
+      "commit": "f18478f",
+      "date": "2026-12-08",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -10044,7 +10049,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10052,11 +10057,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-08",
-          "days": 27,
-          "commits": 20,
+          "days": 61,
+          "commits": 21,
           "sinceStart": false,
           "unchecked": null,
-          "red": false
+          "red": true
         },
         "frontPage": {
           "applies": false,
@@ -10082,11 +10087,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 0,
-          "commits": 1,
+          "days": 34,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -10094,17 +10099,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/update",
@@ -10114,7 +10119,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -10141,7 +10146,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 9
     },
     {
       "repo": "dotrino-share",
@@ -10159,7 +10164,7 @@
         "@dotrino/qr"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10259,7 +10264,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10348,7 +10353,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10456,7 +10461,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10516,17 +10521,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/update",
@@ -10536,7 +10541,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.126.0"
+          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -10584,8 +10589,8 @@
       "subdomain": "songbook.dotrino.com",
       "package": "songbook",
       "version": "0.1.25",
-      "commit": "6a4e229",
-      "date": "2026-12-07",
+      "commit": "7a37d61",
+      "date": "2026-12-09",
       "catalog": {
         "name": "Cancionero",
         "url": "https://songbook.dotrino.com/",
@@ -10607,7 +10612,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10615,8 +10620,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-07",
-          "days": 0,
-          "commits": 3,
+          "days": 2,
+          "commits": 7,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10625,8 +10630,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-07",
-          "days": 0,
-          "commits": 2,
+          "days": 2,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10635,7 +10640,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-05",
-          "days": 2,
+          "days": 4,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -10655,21 +10660,26 @@
       "missing": [],
       "drifts": [
         {
+          "dep": "@dotrino/identity",
+          "requested": "0.144.1",
+          "published": "0.145.1"
+        },
+        {
           "dep": "@dotrino/proxy-client",
           "requested": "0.56.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/store",
           "requested": "0.14.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         }
       ],
       "broken": [],
       "npmPending": [],
       "live": null,
       "audit": null,
-      "reds": 3
+      "reds": 4
     },
     {
       "repo": "dotrino-sso",
@@ -10693,7 +10703,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10743,7 +10753,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.121.7",
-          "published": "0.144.1"
+          "published": "0.145.1"
         }
       ],
       "broken": [],
@@ -10780,24 +10790,24 @@
       "platforms": null,
       "subdomain": "store.dotrino.com",
       "package": "@dotrino/store",
-      "version": "0.15.0",
-      "commit": "0c2b29b",
-      "date": "2026-12-05",
+      "version": "0.15.1",
+      "commit": "6c2da99",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-05",
+          "date": "2026-12-09",
           "days": 0,
-          "commits": 2,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10826,8 +10836,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 3,
+          "days": 35,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10838,7 +10848,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.119.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         }
       ],
       "broken": [],
@@ -10909,7 +10919,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -10994,7 +11004,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11044,7 +11054,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -11069,7 +11079,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -11139,7 +11149,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11242,7 +11252,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11355,7 +11365,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11405,17 +11415,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/store",
           "requested": "0.14.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/topbar",
@@ -11453,8 +11463,8 @@
       "subdomain": "terminal.dotrino.com",
       "package": "dotrino-terminal",
       "version": "0.17.0",
-      "commit": "e468ffd",
-      "date": "2026-12-07",
+      "commit": "9c7e110",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Dotrino Terminal",
         "url": "https://terminal.dotrino.com/",
@@ -11476,7 +11486,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11484,8 +11494,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-05",
-          "days": 1,
-          "commits": 11,
+          "days": 3,
+          "commits": 15,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11494,8 +11504,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-15",
-          "days": 52,
-          "commits": 121,
+          "days": 54,
+          "commits": 125,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11504,7 +11514,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-01",
-          "days": 36,
+          "days": 37,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -11514,8 +11524,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 32,
-          "commits": 22,
+          "days": 34,
+          "commits": 23,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -11526,7 +11536,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -11546,12 +11556,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -11561,7 +11571,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.4",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -11621,8 +11631,8 @@
       "subdomain": "test.dotrino.com",
       "package": "test",
       "version": "0.2.0",
-      "commit": "17591e2",
-      "date": "2026-12-06",
+      "commit": "38bff44",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -11632,26 +11642,26 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-19",
-          "days": 48,
-          "commits": 14,
+          "date": "2026-12-09",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": true,
           "exists": true,
           "date": "2026-10-15",
-          "days": 52,
-          "commits": 29,
+          "days": 55,
+          "commits": 30,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11670,8 +11680,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 32,
-          "commits": 8,
+          "days": 35,
+          "commits": 9,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -11682,7 +11692,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.114.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -11692,7 +11702,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -11729,7 +11739,7 @@
           }
         ]
       },
-      "reds": 10
+      "reds": 9
     },
     {
       "repo": "dotrino-theme",
@@ -11745,7 +11755,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11836,7 +11846,7 @@
         "@dotrino/theme"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -11952,7 +11962,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12002,7 +12012,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -12022,7 +12032,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -12140,7 +12150,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12195,7 +12205,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -12215,7 +12225,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.57.0"
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -12225,7 +12235,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -12296,7 +12306,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12404,7 +12414,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12498,7 +12508,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12570,7 +12580,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12700,9 +12710,9 @@
       "platforms": null,
       "subdomain": "vault.dotrino.com",
       "package": "@dotrino/vaultd",
-      "version": "0.203.0",
-      "commit": "1d13b8b",
-      "date": "2026-12-07",
+      "version": "0.205.1",
+      "commit": "449103a",
+      "date": "2026-12-08",
       "catalog": {
         "name": "Dotrino Vault",
         "url": "https://vault.dotrino.com/",
@@ -12723,7 +12733,7 @@
         "@dotrino/remote-agent"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12731,8 +12741,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-06",
-          "days": 1,
-          "commits": 15,
+          "days": 2,
+          "commits": 22,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12741,8 +12751,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-27",
-          "days": 41,
-          "commits": 80,
+          "days": 42,
+          "commits": 87,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -12751,7 +12761,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-17",
-          "days": 51,
+          "days": 52,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -12761,8 +12771,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 33,
-          "commits": 40,
+          "days": 34,
+          "commits": 47,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -12778,7 +12788,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.144.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/opaque",
@@ -12792,8 +12802,8 @@
         },
         {
           "dep": "@dotrino/proxy-client",
-          "requested": "^0.47.0",
-          "published": "0.57.0"
+          "requested": "^0.57.0",
+          "published": "0.58.0"
         },
         {
           "dep": "@dotrino/roadmap",
@@ -12803,12 +12813,12 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.13.0",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.49.0"
+          "published": "0.51.1"
         }
       ],
       "broken": [],
@@ -12860,7 +12870,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -12910,7 +12920,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.109.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         }
       ],
       "broken": [],
@@ -12977,7 +12987,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -13027,7 +13037,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.144.1"
+          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -13057,7 +13067,7 @@
         {
           "dep": "@dotrino/store",
           "requested": "0.12.3",
-          "published": "0.15.0"
+          "published": "0.15.1"
         },
         {
           "dep": "@dotrino/theme",
@@ -13122,7 +13132,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
@@ -13194,7 +13204,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "by": "seyacat"
       },
       "freshness": {
