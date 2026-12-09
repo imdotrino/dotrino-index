@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T10:39:53-0500",
+  "generatedAt": "2026-12-09T16:05:33-0500",
   "date": "2026-12-09",
   "by": "seyacat",
-  "commit": "699127b",
+  "commit": "07595a2",
   "live": false,
   "redDays": 30,
   "auditThreshold": {
@@ -56,12 +56,12 @@
     "dotrino-ia": "0.2.0",
     "@dotrino/ia-agent": "0.9.2",
     "@dotrino/iatosvg": "0.1.0",
-    "@dotrino/identity": "0.145.1",
+    "@dotrino/identity": "0.146.0",
     "dotrino-index": null,
     "@dotrino/inspector": "0.2.4",
     "@dotrino/install": "0.3.5",
     "@dotrino/lobby": "0.10.5",
-    "dotrino-messenger": "0.13.0",
+    "dotrino-messenger": "0.14.0",
     "dotrino-messenger-extension": "0.0.0",
     "@dotrino/models": "0.1.2",
     "dotrino-mundial": "0.1.0",
@@ -83,14 +83,14 @@
     "@dotrino/profile": "0.22.2",
     "dotrino-profile-page": "0.1.0",
     "pronostico-mundialista": "0.1.0",
-    "websocket-proxy": "1.12.0",
-    "@dotrino/proxy-client": "0.58.0",
+    "websocket-proxy": "1.13.0",
+    "@dotrino/proxy-client": "0.59.0",
     "@dotrino/qr": "0.3.3",
     "dotrino-qrgenerator": "0.1.0",
     "dotrino-qrreader": "0.1.0",
     "dotrino-qrshare": "0.2.0",
     "dotrino-recorder": "0.1.0",
-    "@dotrino/remote-agent": "0.51.1",
+    "@dotrino/remote-agent": "0.53.1",
     "dotrino-remote-desktop": "0.18.0",
     "@dotrino/remote-desktop-agent": "0.11.0",
     "@dotrino/reputation": "0.12.6",
@@ -108,7 +108,7 @@
     "@dotrino/telegram-bot": "0.3.2",
     "dotrino-temp": "0.3.1",
     "dotrino-terminal": "0.17.0",
-    "@dotrino/terminal-agent": "0.64.1",
+    "@dotrino/terminal-agent": "0.66.0",
     "test": "0.2.0",
     "@dotrino/theme": "0.1.2",
     "@dotrino/topbar": "0.19.2",
@@ -119,8 +119,8 @@
     "com.dotrino.unity": "0.4.0",
     "@dotrino/update": "0.17.0",
     "@dotrino/vaultd": "0.205.1",
-    "@dotrino/env": "0.128.1",
-    "@dotrino/vault": "0.128.1",
+    "@dotrino/env": "0.129.0",
+    "@dotrino/vault": "0.129.0",
     "@dotrino/verifier": "0.3.2",
     "wallet": "0.2.0",
     "@dotrino/webrtc": "0.1.1",
@@ -237,7 +237,7 @@
   "consumers": [
     {
       "pillar": "@dotrino/identity",
-      "version": "0.145.1",
+      "version": "0.146.0",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -329,6 +329,7 @@
         "dotrino-qrgenerator",
         "dotrino-qrreader",
         "dotrino-recorder",
+        "dotrino-remote-agent",
         "dotrino-remote-desktop",
         "dotrino-reputation-app",
         "dotrino-songbook",
@@ -516,7 +517,7 @@
     },
     {
       "pillar": "@dotrino/proxy-client",
-      "version": "0.58.0",
+      "version": "0.59.0",
       "onNpm": true,
       "repos": [
         "dotrino-bots",
@@ -649,7 +650,7 @@
     },
     {
       "pillar": "@dotrino/remote-agent",
-      "version": "0.51.1",
+      "version": "0.53.1",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -719,7 +720,7 @@
     },
     {
       "pillar": "@dotrino/vault",
-      "version": "0.128.1",
+      "version": "0.129.0",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -973,7 +974,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.135.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/pay",
@@ -983,7 +984,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.32.1",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/update",
@@ -993,7 +994,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.116.0",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -1090,7 +1091,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.121.8",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/update",
@@ -1474,7 +1475,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.126.2",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -1489,7 +1490,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -1686,7 +1687,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -1822,7 +1823,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.117.2",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/lobby",
@@ -1832,7 +1833,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.57.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -1954,7 +1955,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.140.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/nav",
@@ -2067,7 +2068,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/nav",
@@ -2082,7 +2083,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2226,7 +2227,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/lobby",
@@ -2246,7 +2247,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2566,17 +2567,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/update",
@@ -2586,7 +2587,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -2778,7 +2779,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -2798,7 +2799,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2948,7 +2949,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -2973,7 +2974,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3307,7 +3308,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -3327,7 +3328,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3565,7 +3566,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -3590,12 +3591,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3834,7 +3835,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -3849,12 +3850,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3983,7 +3984,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/update",
@@ -3993,7 +3994,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -4180,7 +4181,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -4321,7 +4322,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4427,7 +4428,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.119.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4716,7 +4717,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/nav",
@@ -4731,7 +4732,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4956,7 +4957,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/qr",
@@ -5132,7 +5133,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -5152,7 +5153,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5266,7 +5267,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -5281,12 +5282,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5444,9 +5445,9 @@
       "platforms": null,
       "subdomain": "id.dotrino.com",
       "package": "@dotrino/identity",
-      "version": "0.145.1",
-      "commit": "d0785e3",
-      "date": "2026-12-08",
+      "version": "0.146.0",
+      "commit": "2550202",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/opaque",
@@ -5461,8 +5462,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-05",
-          "days": 3,
-          "commits": 17,
+          "days": 4,
+          "commits": 18,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -5491,8 +5492,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 34,
-          "commits": 25,
+          "days": 35,
+          "commits": 26,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5504,11 +5505,6 @@
           "dep": "@dotrino/opaque",
           "requested": "0.1.0",
           "published": "0.1.1"
-        },
-        {
-          "dep": "@dotrino/proxy-client",
-          "requested": "0.57.0",
-          "published": "0.58.0"
         }
       ],
       "broken": [],
@@ -5556,7 +5552,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 7
     },
     {
       "repo": "dotrino-index",
@@ -5567,7 +5563,7 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "699127b",
+      "commit": "07595a2",
       "date": "2026-12-09",
       "catalog": null,
       "deps": [],
@@ -5581,7 +5577,7 @@
           "exists": true,
           "date": "2026-11-05",
           "days": 34,
-          "commits": 28,
+          "commits": 29,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5611,7 +5607,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 35,
-          "commits": 31,
+          "commits": 32,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -6023,7 +6019,7 @@
       "internal": false,
       "stack": "vite+vue",
       "platforms": {
-        "pwa": "0.13.0",
+        "pwa": "0.14.0",
         "ios": {
           "version": "0.5.2",
           "state": "behind"
@@ -6035,8 +6031,8 @@
       },
       "subdomain": "messenger.dotrino.com",
       "package": "dotrino-messenger",
-      "version": "0.13.0",
-      "commit": "515c199",
+      "version": "0.14.0",
+      "commit": "5f8ea03",
       "date": "2026-12-09",
       "catalog": {
         "name": "Dotrino Messenger",
@@ -6071,7 +6067,7 @@
           "exists": true,
           "date": "2026-12-04",
           "days": 5,
-          "commits": 30,
+          "commits": 31,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6081,7 +6077,7 @@
           "exists": true,
           "date": "2026-12-08",
           "days": 1,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6113,11 +6109,6 @@
           "dep": "@dotrino/compat",
           "requested": "0.4.0",
           "published": "0.5.1"
-        },
-        {
-          "dep": "@dotrino/identity",
-          "requested": "0.144.1",
-          "published": "0.145.1"
         },
         {
           "dep": "@dotrino/install",
@@ -6196,7 +6187,7 @@
           }
         ]
       },
-      "reds": 16
+      "reds": 15
     },
     {
       "repo": "dotrino-messenger-extension",
@@ -6525,7 +6516,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -6685,7 +6676,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -6823,7 +6814,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.114.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         }
       ],
       "broken": [],
@@ -7123,7 +7114,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.138.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/nav",
@@ -7223,7 +7214,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.36.1",
-          "published": "0.58.0"
+          "published": "0.59.0"
         }
       ],
       "broken": [],
@@ -7340,7 +7331,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -7602,7 +7593,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -7622,7 +7613,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -7767,12 +7758,12 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.137.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.47.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/store",
@@ -7787,7 +7778,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.121.2",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -8076,7 +8067,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "^0.44.1",
-          "published": "0.58.0"
+          "published": "0.59.0"
         }
       ],
       "broken": [],
@@ -8198,7 +8189,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/profile",
@@ -8208,7 +8199,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/qr",
@@ -8335,7 +8326,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -8360,7 +8351,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/qr",
@@ -8439,9 +8430,9 @@
       "platforms": null,
       "subdomain": null,
       "package": "websocket-proxy",
-      "version": "1.12.0",
-      "commit": "0289975",
-      "date": "2026-12-06",
+      "version": "1.13.0",
+      "commit": "a318ea3",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -8458,8 +8449,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-06",
-          "days": 0,
-          "commits": 0,
+          "days": 3,
+          "commits": 1,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8488,8 +8479,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 32,
-          "commits": 2,
+          "days": 35,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -8500,12 +8491,12 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.120.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.36.2",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/update",
@@ -8515,7 +8506,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.90.3",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -8559,8 +8550,8 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/proxy-client",
-      "version": "0.58.0",
-      "commit": "c22b683",
+      "version": "0.59.0",
+      "commit": "7c3e689",
       "date": "2026-12-09",
       "catalog": null,
       "deps": [
@@ -8575,9 +8566,9 @@
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-07",
-          "days": 2,
-          "commits": 2,
+          "date": "2026-12-09",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8607,7 +8598,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 35,
-          "commits": 23,
+          "commits": 24,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -8618,7 +8609,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.117.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/webrtc",
@@ -8839,7 +8830,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -8989,7 +8980,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -9248,7 +9239,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.135.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -9305,14 +9296,15 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/remote-agent",
-      "version": "0.51.1",
-      "commit": "22df91e",
-      "date": "2026-12-08",
+      "version": "0.53.1",
+      "commit": "afe7f15",
+      "date": "2026-12-09",
       "catalog": null,
       "deps": [
         "@dotrino/compat",
         "@dotrino/identity",
         "@dotrino/proxy-client",
+        "@dotrino/store",
         "@dotrino/update",
         "@dotrino/vault"
       ],
@@ -9324,7 +9316,7 @@
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "days": 0,
           "commits": 1,
           "sinceStart": false,
@@ -9355,8 +9347,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 34,
-          "commits": 30,
+          "days": 35,
+          "commits": 33,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9372,22 +9364,12 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.145.0",
-          "published": "0.145.1"
-        },
-        {
-          "dep": "@dotrino/proxy-client",
-          "requested": "0.57.0",
-          "published": "0.58.0"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.2",
           "published": "0.17.0"
-        },
-        {
-          "dep": "@dotrino/vault",
-          "requested": "0.124.0",
-          "published": "0.128.1"
         }
       ],
       "broken": [],
@@ -9421,7 +9403,7 @@
           }
         ]
       },
-      "reds": 9
+      "reds": 7
     },
     {
       "repo": "dotrino-remote-desktop",
@@ -9513,17 +9495,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/store",
@@ -9613,7 +9595,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.109.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         }
       ],
       "broken": [],
@@ -9744,7 +9726,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -9930,7 +9912,7 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.103",
-      "commit": "b2ce457",
+      "commit": "7187b11",
       "date": "2026-12-09",
       "catalog": null,
       "deps": [
@@ -9947,7 +9929,7 @@
           "exists": true,
           "date": "2026-10-09",
           "days": 61,
-          "commits": 400,
+          "commits": 402,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -9977,7 +9959,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 35,
-          "commits": 166,
+          "commits": 168,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10099,17 +10081,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/update",
@@ -10119,7 +10101,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -10521,17 +10503,17 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/update",
@@ -10541,7 +10523,7 @@
         {
           "dep": "@dotrino/vault",
           "requested": "0.124.0",
-          "published": "0.128.1"
+          "published": "0.129.0"
         }
       ],
       "broken": [],
@@ -10662,12 +10644,12 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.144.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.56.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/store",
@@ -10753,7 +10735,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.121.7",
-          "published": "0.145.1"
+          "published": "0.146.0"
         }
       ],
       "broken": [],
@@ -10848,7 +10830,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.119.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         }
       ],
       "broken": [],
@@ -11054,7 +11036,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -11415,12 +11397,12 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/store",
@@ -11463,7 +11445,7 @@
       "subdomain": "terminal.dotrino.com",
       "package": "dotrino-terminal",
       "version": "0.17.0",
-      "commit": "9fbfe89",
+      "commit": "e749f6c",
       "date": "2026-12-09",
       "catalog": {
         "name": "Dotrino Terminal",
@@ -11495,7 +11477,7 @@
           "exists": true,
           "date": "2026-12-05",
           "days": 4,
-          "commits": 18,
+          "commits": 20,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11505,7 +11487,7 @@
           "exists": true,
           "date": "2026-10-15",
           "days": 55,
-          "commits": 128,
+          "commits": 130,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11525,7 +11507,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 35,
-          "commits": 25,
+          "commits": 26,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -11536,7 +11518,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -11556,12 +11538,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -11631,7 +11613,7 @@
       "subdomain": "test.dotrino.com",
       "package": "test",
       "version": "0.2.0",
-      "commit": "38bff44",
+      "commit": "c77e575",
       "date": "2026-12-09",
       "catalog": null,
       "deps": [
@@ -11661,7 +11643,7 @@
           "exists": true,
           "date": "2026-10-15",
           "days": 55,
-          "commits": 30,
+          "commits": 31,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11681,7 +11663,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 35,
-          "commits": 9,
+          "commits": 10,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -11692,7 +11674,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.114.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -12012,7 +11994,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -12205,7 +12187,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.143.1",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
@@ -12225,7 +12207,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -12711,8 +12693,8 @@
       "subdomain": "vault.dotrino.com",
       "package": "@dotrino/vaultd",
       "version": "0.205.1",
-      "commit": "449103a",
-      "date": "2026-12-08",
+      "commit": "9dd5435",
+      "date": "2026-12-09",
       "catalog": {
         "name": "Dotrino Vault",
         "url": "https://vault.dotrino.com/",
@@ -12741,8 +12723,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-06",
-          "days": 2,
-          "commits": 22,
+          "days": 3,
+          "commits": 26,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12751,8 +12733,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-27",
-          "days": 42,
-          "commits": 87,
+          "days": 43,
+          "commits": 91,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -12761,7 +12743,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-17",
-          "days": 52,
+          "days": 53,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -12771,8 +12753,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 34,
-          "commits": 47,
+          "days": 35,
+          "commits": 49,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -12788,7 +12770,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.144.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/opaque",
@@ -12803,7 +12785,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "^0.57.0",
-          "published": "0.58.0"
+          "published": "0.59.0"
         },
         {
           "dep": "@dotrino/roadmap",
@@ -12818,19 +12800,10 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.51.1"
+          "published": "0.53.1"
         }
       ],
-      "broken": [
-        {
-          "unit": "dotrino-vault/lib",
-          "dep": "@dotrino/store",
-          "version": "0.15.0",
-          "requested": "0.15.0",
-          "fix": "sube a @dotrino/store 0.15.1",
-          "unknown": false
-        }
-      ],
+      "broken": [],
       "npmPending": [],
       "live": null,
       "audit": {
@@ -12861,7 +12834,7 @@
           }
         ]
       },
-      "reds": 15
+      "reds": 14
     },
     {
       "repo": "dotrino-verifier",
@@ -12929,7 +12902,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.109.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         }
       ],
       "broken": [],
@@ -13046,7 +13019,7 @@
         {
           "dep": "@dotrino/identity",
           "requested": "0.116.0",
-          "published": "0.145.1"
+          "published": "0.146.0"
         },
         {
           "dep": "@dotrino/install",
