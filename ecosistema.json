@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T07:24:23-0500",
+  "generatedAt": "2026-12-10T08:21:07-0500",
   "date": "2026-12-10",
   "by": "seyacat",
-  "commit": "f9f1816",
+  "commit": "719addf",
   "live": false,
   "redDays": 30,
   "auditThreshold": {
@@ -61,7 +61,7 @@
     "@dotrino/inspector": "0.2.4",
     "@dotrino/install": "0.3.5",
     "@dotrino/lobby": "0.10.5",
-    "dotrino-messenger": "0.14.0",
+    "dotrino-messenger": "0.15.0",
     "dotrino-messenger-extension": "0.0.0",
     "@dotrino/models": "0.1.2",
     "dotrino-mundial": "0.1.0",
@@ -5568,8 +5568,8 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "f9f1816",
-      "date": "2026-12-09",
+      "commit": "719addf",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -5581,8 +5581,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-05",
-          "days": 34,
-          "commits": 32,
+          "days": 35,
+          "commits": 33,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5590,7 +5590,7 @@
         "frontPage": {
           "applies": false,
           "exists": true,
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "days": 0,
           "commits": 0,
           "sinceStart": false,
@@ -5611,8 +5611,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 35,
-          "commits": 35,
+          "days": 36,
+          "commits": 36,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -6024,20 +6024,20 @@
       "internal": false,
       "stack": "vite+vue",
       "platforms": {
-        "pwa": "0.14.0",
+        "pwa": "0.15.0",
         "ios": {
-          "version": "0.5.2",
-          "state": "behind"
+          "version": "0.15.0",
+          "state": "on-par"
         },
         "android": {
-          "version": "0.5.2",
-          "state": "behind"
+          "version": "0.15.0",
+          "state": "on-par"
         }
       },
       "subdomain": "messenger.dotrino.com",
       "package": "dotrino-messenger",
-      "version": "0.14.0",
-      "commit": "59ae35b",
+      "version": "0.15.0",
+      "commit": "2630e87",
       "date": "2026-12-10",
       "catalog": {
         "name": "Dotrino Messenger",
@@ -6072,7 +6072,7 @@
           "exists": true,
           "date": "2026-12-04",
           "days": 6,
-          "commits": 32,
+          "commits": 34,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6080,9 +6080,9 @@
         "frontPage": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-08",
-          "days": 2,
-          "commits": 5,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 1,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6102,7 +6102,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 34,
+          "commits": 36,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9937,7 +9937,7 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.103",
-      "commit": "2eaee38",
+      "commit": "c12d68e",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -9954,7 +9954,7 @@
           "exists": true,
           "date": "2026-10-09",
           "days": 62,
-          "commits": 409,
+          "commits": 410,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -9984,7 +9984,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 175,
+          "commits": 176,
           "sinceStart": false,
           "unchecked": [],
           "red": true
