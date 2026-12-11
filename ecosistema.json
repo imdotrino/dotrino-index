@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T22:03:07-0500",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T18:48:37-0500",
+  "date": "2026-12-11",
   "by": "seyacat",
-  "commit": "e891f0c",
-  "live": true,
+  "commit": "3a72314",
+  "live": false,
   "redDays": 30,
   "auditThreshold": {
     "commits": 10,
@@ -20,7 +20,7 @@
     "duplicate": "código o funcionalidad duplicada en el repo (regla principal)"
   },
   "hidden": 1,
-  "measuredNow": 105,
+  "measuredNow": 106,
   "inherited": 0,
   "pillars": {
     "@dotrino/accounts-server": "0.8.0",
@@ -61,9 +61,9 @@
     "@dotrino/inspector": "0.2.4",
     "@dotrino/install": "0.3.5",
     "@dotrino/lobby": "0.10.5",
-    "dotrino-messenger": "0.15.0",
+    "dotrino-messenger": "0.19.0",
     "dotrino-messenger-extension": "0.0.0",
-    "@dotrino/models": "0.1.0",
+    "@dotrino/models": "0.1.2",
     "dotrino-mundial": "0.1.0",
     "myip": "0.1.0",
     "@dotrino/names": "0.1.0",
@@ -83,14 +83,14 @@
     "@dotrino/profile": "0.22.2",
     "dotrino-profile-page": "0.1.0",
     "pronostico-mundialista": "0.1.0",
-    "websocket-proxy": "1.13.0",
-    "@dotrino/proxy-client": "0.64.0",
+    "websocket-proxy": "1.14.1",
+    "@dotrino/proxy-client": "0.68.1",
     "@dotrino/qr": "0.3.3",
     "dotrino-qrgenerator": "0.1.0",
     "dotrino-qrreader": "0.1.0",
     "dotrino-qrshare": "0.2.0",
     "dotrino-recorder": "0.1.0",
-    "@dotrino/remote-agent": "0.54.0",
+    "@dotrino/remote-agent": "0.56.0",
     "dotrino-remote-desktop": "0.18.0",
     "@dotrino/remote-desktop-agent": "0.11.0",
     "@dotrino/reputation": "0.12.6",
@@ -108,7 +108,7 @@
     "@dotrino/telegram-bot": "0.3.2",
     "dotrino-temp": "0.3.1",
     "dotrino-terminal": "0.17.0",
-    "@dotrino/terminal-agent": "0.67.5",
+    "@dotrino/terminal-agent": "0.70.0",
     "test": "0.2.0",
     "@dotrino/theme": "0.1.2",
     "@dotrino/topbar": "0.19.2",
@@ -117,7 +117,7 @@
     "@dotrino/tunnel": "0.5.5",
     "@dotrino/tutorial": "0.2.2",
     "com.dotrino.unity": "0.4.0",
-    "@dotrino/update": "0.17.0",
+    "@dotrino/update": "0.18.0",
     "@dotrino/vaultd": "0.207.0",
     "@dotrino/env": "0.131.0",
     "@dotrino/vault": "0.131.0",
@@ -127,7 +127,8 @@
     "cards": "0.1.0",
     "@dotrino/cards": "0.1.1",
     "songbook": "0.1.25",
-    "@dotrino/decisions": "0.1.0"
+    "@dotrino/decisions": "0.1.0",
+    "@dotrino/whatsapp": "0.1.0"
   },
   "onNpm": {
     "critters": null,
@@ -295,7 +296,8 @@
         "dotrino-trueque",
         "dotrino-vault",
         "dotrino-verifier",
-        "dotrino-wallet"
+        "dotrino-wallet",
+        "dotrino-whatsapp"
       ]
     },
     {
@@ -519,7 +521,7 @@
     },
     {
       "pillar": "@dotrino/proxy-client",
-      "version": "0.64.0",
+      "version": "0.68.1",
       "onNpm": true,
       "repos": [
         "dotrino-bots",
@@ -551,7 +553,8 @@
         "dotrino-temp",
         "dotrino-terminal",
         "dotrino-trueque",
-        "dotrino-vault"
+        "dotrino-vault",
+        "dotrino-whatsapp"
       ]
     },
     {
@@ -626,7 +629,7 @@
     },
     {
       "pillar": "@dotrino/update",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -647,12 +650,13 @@
         "dotrino-signer",
         "dotrino-social-bot",
         "dotrino-telegram-claude-bot",
-        "dotrino-vault"
+        "dotrino-vault",
+        "dotrino-whatsapp"
       ]
     },
     {
       "pillar": "@dotrino/remote-agent",
-      "version": "0.54.0",
+      "version": "0.56.0",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -666,7 +670,25 @@
         "dotrino-sealers",
         "dotrino-social-bot",
         "dotrino-terminal",
-        "dotrino-vault"
+        "dotrino-vault",
+        "dotrino-whatsapp"
+      ]
+    },
+    {
+      "pillar": "@dotrino/vault",
+      "version": "0.131.0",
+      "onNpm": true,
+      "repos": [
+        "dotrino-accounts",
+        "dotrino-content",
+        "dotrino-expenses-agent",
+        "dotrino-passmanager",
+        "dotrino-proxy",
+        "dotrino-remote-agent",
+        "dotrino-sealers",
+        "dotrino-social-bot",
+        "dotrino-vault",
+        "dotrino-whatsapp"
       ]
     },
     {
@@ -718,22 +740,6 @@
         "dotrino-share",
         "dotrino-songbook",
         "dotrino-wallet"
-      ]
-    },
-    {
-      "pillar": "@dotrino/vault",
-      "version": "0.131.0",
-      "onNpm": true,
-      "repos": [
-        "dotrino-accounts",
-        "dotrino-content",
-        "dotrino-expenses-agent",
-        "dotrino-passmanager",
-        "dotrino-proxy",
-        "dotrino-remote-agent",
-        "dotrino-sealers",
-        "dotrino-social-bot",
-        "dotrino-vault"
       ]
     },
     {
@@ -824,6 +830,15 @@
       ]
     },
     {
+      "pillar": "@dotrino/ai",
+      "version": "0.1.2",
+      "onNpm": true,
+      "repos": [
+        "dotrino-expenses",
+        "dotrino-whatsapp"
+      ]
+    },
+    {
       "pillar": "@dotrino/opaque",
       "version": "0.1.1",
       "onNpm": true,
@@ -854,14 +869,6 @@
       "onNpm": true,
       "repos": [
         "dotrino-cards"
-      ]
-    },
-    {
-      "pillar": "@dotrino/ai",
-      "version": "0.1.2",
-      "onNpm": true,
-      "repos": [
-        "dotrino-expenses"
       ]
     },
     {
@@ -903,6 +910,14 @@
       "repos": [
         "dotrino-vault"
       ]
+    },
+    {
+      "pillar": "@dotrino/env",
+      "version": "0.131.0",
+      "onNpm": true,
+      "repos": [
+        "dotrino-whatsapp"
+      ]
     }
   ],
   "pieces": [
@@ -926,7 +941,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -986,12 +1001,12 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.32.1",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -1043,7 +1058,7 @@
         "@dotrino/verifier"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1098,7 +1113,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/verifier",
@@ -1146,7 +1161,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1246,7 +1261,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1295,10 +1310,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -1321,7 +1333,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1425,7 +1437,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1495,7 +1507,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -1525,10 +1537,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -1559,7 +1568,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1645,7 +1654,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1730,10 +1739,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -1784,7 +1790,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1844,7 +1850,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.57.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -1854,7 +1860,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
@@ -1916,7 +1922,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -1995,10 +2001,7 @@
         }
       ],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": null,
       "reds": 6
     },
@@ -2032,7 +2035,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -2097,7 +2100,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2127,10 +2130,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -2194,7 +2194,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -2264,7 +2264,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2304,10 +2304,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -2352,7 +2349,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -2424,7 +2421,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -2520,7 +2517,7 @@
       "subdomain": "content.dotrino.com",
       "package": "@dotrino/content",
       "version": "0.8.0",
-      "commit": "433c72e",
+      "commit": "cd4bfe0",
       "date": "2026-12-10",
       "catalog": {
         "name": "Content",
@@ -2537,26 +2534,26 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-01",
-          "days": 39,
-          "commits": 16,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": true,
           "exists": true,
           "date": "2026-11-08",
           "days": 32,
-          "commits": 12,
+          "commits": 13,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -2576,7 +2573,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -2592,17 +2589,17 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -2612,10 +2609,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -2637,7 +2631,7 @@
           }
         ]
       },
-      "reds": 10
+      "reds": 9
     },
     {
       "repo": "dotrino-context",
@@ -2648,23 +2642,23 @@
       "subdomain": null,
       "package": "@dotrino/context",
       "version": "0.1.6",
-      "commit": "eb1723e",
+      "commit": "3aa97aa",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-18",
+          "date": "2026-12-10",
           "days": 0,
-          "commits": 5,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -2693,8 +2687,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-18",
-          "days": 0,
-          "commits": 5,
+          "days": 22,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": [],
           "red": false
@@ -2705,7 +2699,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
@@ -2752,7 +2746,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -2822,7 +2816,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2857,10 +2851,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -2925,7 +2916,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3000,7 +2991,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3040,10 +3031,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -3090,12 +3078,12 @@
       "subdomain": null,
       "package": "@dotrino/decisions",
       "version": "0.1.0",
-      "commit": "05854a5",
+      "commit": "5ccebf9",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3104,8 +3092,8 @@
           "exists": true,
           "date": "2026-12-10",
           "days": 0,
-          "commits": 18,
-          "sinceStart": true,
+          "commits": 0,
+          "sinceStart": false,
           "unchecked": null,
           "red": false
         },
@@ -3114,7 +3102,7 @@
           "exists": true,
           "date": "2026-12-10",
           "days": 0,
-          "commits": 2,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -3183,7 +3171,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3265,7 +3253,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3315,7 +3303,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
@@ -3375,7 +3363,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3445,7 +3433,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3475,10 +3463,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -3523,7 +3508,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3631,7 +3616,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3711,12 +3696,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3746,10 +3731,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -3807,7 +3789,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3856,10 +3838,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -3901,7 +3880,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -3976,12 +3955,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4011,10 +3990,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -4054,7 +4030,7 @@
       "subdomain": null,
       "package": "@dotrino/expenses-agent",
       "version": "0.3.0",
-      "commit": "38a420a",
+      "commit": "f6a44c9",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -4063,17 +4039,17 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-22",
-          "days": 14,
-          "commits": 15,
-          "sinceStart": true,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
+          "sinceStart": false,
           "unchecked": null,
           "red": false
         },
@@ -4101,11 +4077,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 1,
-          "commits": 2,
+          "days": 36,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -4113,12 +4089,12 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -4157,7 +4133,7 @@
           }
         ]
       },
-      "reds": 6
+      "reds": 7
     },
     {
       "repo": "dotrino-explainer",
@@ -4173,7 +4149,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -4260,7 +4236,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -4350,10 +4326,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -4404,7 +4377,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -4484,10 +4457,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -4513,7 +4483,7 @@
         "@dotrino/reputation"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -4620,12 +4590,12 @@
       "subdomain": null,
       "package": null,
       "version": null,
-      "commit": "dce22ff",
-      "date": "2026-12-10",
+      "commit": "2cdef01",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -4633,8 +4603,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-10",
-          "days": 0,
-          "commits": 0,
+          "days": 1,
+          "commits": 1,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -4687,24 +4657,24 @@
       "subdomain": null,
       "package": "@dotrino/geo",
       "version": "0.9.8",
-      "commit": "8b8d373",
+      "commit": "5fb1d7e",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-07-16",
-          "days": 147,
-          "commits": 32,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": false,
@@ -4731,7 +4701,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -4770,7 +4740,7 @@
           }
         ]
       },
-      "reds": 5
+      "reds": 4
     },
     {
       "repo": "dotrino-gridgame",
@@ -4802,7 +4772,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -4867,7 +4837,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4897,10 +4867,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -4951,7 +4918,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -5000,10 +4967,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5048,7 +5012,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -5133,10 +5097,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5227,7 +5188,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -5297,7 +5258,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5322,10 +5283,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5343,7 +5301,7 @@
       "subdomain": "ia.dotrino.com",
       "package": "dotrino-ia",
       "version": "0.2.0",
-      "commit": "1069a94",
+      "commit": "9167620",
       "date": "2026-12-10",
       "catalog": {
         "name": "Dotrino IA",
@@ -5364,7 +5322,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -5372,8 +5330,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-07",
-          "days": 62,
-          "commits": 22,
+          "days": 64,
+          "commits": 23,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5382,8 +5340,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-15",
-          "days": 54,
-          "commits": 18,
+          "days": 56,
+          "commits": 19,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5402,8 +5360,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 34,
-          "commits": 2,
+          "days": 36,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5429,12 +5387,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5459,10 +5417,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5502,7 +5457,7 @@
       "subdomain": "iatosvg.dotrino.com",
       "package": "@dotrino/iatosvg",
       "version": "0.1.0",
-      "commit": "bc50be2",
+      "commit": "2df754d",
       "date": "2026-12-10",
       "catalog": {
         "name": "iatosvg",
@@ -5515,26 +5470,26 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-14",
-          "days": 57,
-          "commits": 7,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": true,
           "exists": true,
           "date": "2026-10-14",
           "days": 57,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5554,7 +5509,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 2,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5565,15 +5520,12 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5588,7 +5540,7 @@
           }
         ]
       },
-      "reds": 6
+      "reds": 5
     },
     {
       "repo": "dotrino-identity",
@@ -5599,24 +5551,24 @@
       "subdomain": "id.dotrino.com",
       "package": "@dotrino/identity",
       "version": "0.146.2",
-      "commit": "7f6b57d",
-      "date": "2026-12-10",
+      "commit": "3346871",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/opaque",
         "@dotrino/proxy-client"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-05",
-          "days": 5,
-          "commits": 23,
+          "date": "2026-12-10",
+          "days": 1,
+          "commits": 1,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -5645,8 +5597,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 28,
+          "days": 37,
+          "commits": 30,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5657,15 +5609,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.62.4",
-          "published": "0.64.0"
+          "published": "0.68.1"
         }
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5719,12 +5668,12 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "e891f0c",
+      "commit": "3a72314",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -5733,7 +5682,7 @@
           "exists": true,
           "date": "2026-11-05",
           "days": 35,
-          "commits": 35,
+          "commits": 36,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5763,7 +5712,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 38,
+          "commits": 39,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5773,10 +5722,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 1
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -5854,7 +5800,7 @@
           }
         ]
       },
-      "reds": 13
+      "reds": 12
     },
     {
       "repo": "dotrino-inspector",
@@ -5865,7 +5811,7 @@
       "subdomain": "inspector.dotrino.com",
       "package": "@dotrino/inspector",
       "version": "0.2.4",
-      "commit": "a891dd1",
+      "commit": "9dd3023",
       "date": "2026-12-10",
       "catalog": {
         "name": "Inspector",
@@ -5878,26 +5824,26 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-08-25",
-          "days": 107,
-          "commits": 19,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 8,
+          "commits": 9,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5907,6 +5853,98 @@
           "exists": true,
           "date": "2026-08-25",
           "days": 107,
+          "commits": null,
+          "sinceStart": false,
+          "unchecked": null,
+          "red": true
+        },
+        "audit": {
+          "applies": true,
+          "exists": true,
+          "date": "2026-11-04",
+          "days": 36,
+          "commits": 4,
+          "sinceStart": false,
+          "unchecked": [],
+          "red": true
+        }
+      },
+      "missing": [],
+      "drifts": [
+        {
+          "dep": "@dotrino/update",
+          "requested": "0.12.1",
+          "published": "0.18.0"
+        }
+      ],
+      "broken": [],
+      "npmPending": [],
+      "live": null,
+      "audit": {
+        "by": "seyacat",
+        "model": "sonnet",
+        "notes": "No tengo Bash, así que no pude listar el repo con git. Abrí 8 archivos (package.json, i18n.js, server.js, bin, recipes.js parcial, web/index.html y varios Grep sobre web/src). No leí el cuerpo completo de App.vue, Finding.vue, state.js ni los módulos de scan/. La búsqueda de voseo en todo el repo no dio coincidencias. Los mensajes de error y los logs que vi están en inglés, y la CLI imprime su copy en español con tuteo. El token de lanzamiento va en la URL (`?t=`) pero es un servidor en 127.0.0.",
+        "findings": [
+          {
+            "rule": "typed",
+            "file": "package.json",
+            "line": 9,
+            "why": "El repo tiene JavaScript propio (src/, bin/, web/src/) y no hay tsconfig/jsconfig con checkJs, ni `// @ts-check` en ningún archivo, ni script que corra `tsc --noEmit`, ni un workflow de CI que lo ejecute. Además, solo src/recipes.js tiene JSDoc (sin `@param` ni `@returns`), así que las funciones exportadas en src/ no declaran tipos.",
+            "fix": "Añade un jsconfig.json con checkJs y strict, un script `typecheck` con `tsc --noEmit`, ejecútalo en CI y completa el JSDoc de lo exportado."
+          }
+        ]
+      },
+      "reds": 5
+    },
+    {
+      "repo": "dotrino-install",
+      "kind": "landing",
+      "internal": false,
+      "stack": "vanilla",
+      "platforms": null,
+      "subdomain": "install.dotrino.com",
+      "package": "@dotrino/install",
+      "version": "0.3.5",
+      "commit": "1d19248",
+      "date": "2026-12-10",
+      "catalog": {
+        "name": "Instalar",
+        "url": "https://install.dotrino.com/",
+        "cat": "developers",
+        "sub": null,
+        "wip": false
+      },
+      "deps": [],
+      "measured": {
+        "date": "2026-12-11",
+        "by": "seyacat"
+      },
+      "freshness": {
+        "readme": {
+          "applies": true,
+          "exists": true,
+          "date": "2026-10-24",
+          "days": 47,
+          "commits": 8,
+          "sinceStart": false,
+          "unchecked": null,
+          "red": true
+        },
+        "frontPage": {
+          "applies": true,
+          "exists": true,
+          "date": "2026-11-08",
+          "days": 32,
+          "commits": 5,
+          "sinceStart": false,
+          "unchecked": null,
+          "red": true
+        },
+        "catalog": {
+          "applies": true,
+          "exists": true,
+          "date": "2026-07-27",
+          "days": 136,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -5924,108 +5962,10 @@
         }
       },
       "missing": [],
-      "drifts": [
-        {
-          "dep": "@dotrino/update",
-          "requested": "0.12.1",
-          "published": "0.17.0"
-        }
-      ],
-      "broken": [],
-      "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
-      "audit": {
-        "by": "seyacat",
-        "model": "sonnet",
-        "notes": "No tengo Bash, así que no pude listar el repo con git. Abrí 8 archivos (package.json, i18n.js, server.js, bin, recipes.js parcial, web/index.html y varios Grep sobre web/src). No leí el cuerpo completo de App.vue, Finding.vue, state.js ni los módulos de scan/. La búsqueda de voseo en todo el repo no dio coincidencias. Los mensajes de error y los logs que vi están en inglés, y la CLI imprime su copy en español con tuteo. El token de lanzamiento va en la URL (`?t=`) pero es un servidor en 127.0.0.",
-        "findings": [
-          {
-            "rule": "typed",
-            "file": "package.json",
-            "line": 9,
-            "why": "El repo tiene JavaScript propio (src/, bin/, web/src/) y no hay tsconfig/jsconfig con checkJs, ni `// @ts-check` en ningún archivo, ni script que corra `tsc --noEmit`, ni un workflow de CI que lo ejecute. Además, solo src/recipes.js tiene JSDoc (sin `@param` ni `@returns`), así que las funciones exportadas en src/ no declaran tipos.",
-            "fix": "Añade un jsconfig.json con checkJs y strict, un script `typecheck` con `tsc --noEmit`, ejecútalo en CI y completa el JSDoc de lo exportado."
-          }
-        ]
-      },
-      "reds": 6
-    },
-    {
-      "repo": "dotrino-install",
-      "kind": "landing",
-      "internal": false,
-      "stack": "vanilla",
-      "platforms": null,
-      "subdomain": "install.dotrino.com",
-      "package": "@dotrino/install",
-      "version": "0.3.5",
-      "commit": "30f2e23",
-      "date": "2026-12-10",
-      "catalog": {
-        "name": "Instalar",
-        "url": "https://install.dotrino.com/",
-        "cat": "developers",
-        "sub": null,
-        "wip": false
-      },
-      "deps": [],
-      "measured": {
-        "date": "2026-12-10",
-        "by": "seyacat"
-      },
-      "freshness": {
-        "readme": {
-          "applies": true,
-          "exists": true,
-          "date": "2026-10-24",
-          "days": 15,
-          "commits": 7,
-          "sinceStart": false,
-          "unchecked": null,
-          "red": false
-        },
-        "frontPage": {
-          "applies": true,
-          "exists": true,
-          "date": "2026-11-08",
-          "days": 0,
-          "commits": 4,
-          "sinceStart": false,
-          "unchecked": null,
-          "red": false
-        },
-        "catalog": {
-          "applies": true,
-          "exists": true,
-          "date": "2026-07-27",
-          "days": 136,
-          "commits": null,
-          "sinceStart": false,
-          "unchecked": null,
-          "red": true
-        },
-        "audit": {
-          "applies": true,
-          "exists": true,
-          "date": "2026-11-04",
-          "days": 4,
-          "commits": 2,
-          "sinceStart": false,
-          "unchecked": [],
-          "red": false
-        }
-      },
-      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -6061,7 +6001,7 @@
           }
         ]
       },
-      "reds": 5
+      "reds": 8
     },
     {
       "repo": "dotrino-lobby",
@@ -6072,21 +6012,21 @@
       "subdomain": null,
       "package": "@dotrino/lobby",
       "version": "0.10.5",
-      "commit": "efc538b",
+      "commit": "6d97cf5",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-17",
-          "days": 19,
-          "commits": 6,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6115,11 +6055,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 1,
-          "commits": 1,
+          "days": 36,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -6176,7 +6116,7 @@
           }
         ]
       },
-      "reds": 6
+      "reds": 7
     },
     {
       "repo": "dotrino-messenger",
@@ -6184,21 +6124,21 @@
       "internal": false,
       "stack": "vite+vue",
       "platforms": {
-        "pwa": "0.15.0",
+        "pwa": "0.19.0",
         "ios": {
-          "version": "0.15.0",
+          "version": "0.19.0",
           "state": "on-par"
         },
         "android": {
-          "version": "0.15.0",
+          "version": "0.19.0",
           "state": "on-par"
         }
       },
       "subdomain": "messenger.dotrino.com",
       "package": "dotrino-messenger",
-      "version": "0.15.0",
-      "commit": "40b271e",
-      "date": "2026-12-10",
+      "version": "0.19.0",
+      "commit": "dc69e0b",
+      "date": "2026-12-11",
       "catalog": {
         "name": "Dotrino Messenger",
         "url": "https://messenger.dotrino.com/",
@@ -6223,7 +6163,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -6231,8 +6171,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-04",
-          "days": 6,
-          "commits": 37,
+          "days": 7,
+          "commits": 47,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6240,9 +6180,9 @@
         "frontPage": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "days": 0,
-          "commits": 4,
+          "commits": 1,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -6251,7 +6191,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-09-30",
-          "days": 71,
+          "days": 72,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -6261,8 +6201,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 38,
+          "days": 37,
+          "commits": 48,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -6294,11 +6234,6 @@
           "dep": "@dotrino/notifications",
           "requested": "0.6.0",
           "published": "0.7.3"
-        },
-        {
-          "dep": "@dotrino/proxy-client",
-          "requested": "0.59.0",
-          "published": "0.64.0"
         },
         {
           "dep": "@dotrino/qr",
@@ -6333,10 +6268,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -6365,7 +6297,7 @@
           }
         ]
       },
-      "reds": 17
+      "reds": 16
     },
     {
       "repo": "dotrino-messenger-extension",
@@ -6381,7 +6313,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -6476,7 +6408,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -6525,10 +6457,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -6554,7 +6483,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -6609,7 +6538,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
@@ -6647,7 +6576,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -6727,10 +6656,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -6810,7 +6736,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -6895,10 +6821,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -6951,7 +6874,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7006,10 +6929,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 3
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -7031,7 +6951,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 7
     },
     {
       "repo": "dotrino-native",
@@ -7042,12 +6962,12 @@
       "subdomain": null,
       "package": null,
       "version": null,
-      "commit": "0ca8971",
-      "date": "2026-12-10",
+      "commit": "ec12956",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7055,8 +6975,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-10",
-          "days": 0,
-          "commits": 1,
+          "days": 1,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -7085,8 +7005,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 34,
+          "days": 37,
+          "commits": 37,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -7127,7 +7047,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7254,7 +7174,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7329,10 +7249,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -7350,23 +7267,23 @@
       "subdomain": null,
       "package": "@dotrino/notifications",
       "version": "0.7.3",
-      "commit": "d932281",
+      "commit": "91b6ec2",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
         "@dotrino/proxy-client"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-17",
-          "days": 18,
-          "commits": 9,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -7395,11 +7312,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 0,
-          "commits": 1,
+          "days": 36,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -7407,7 +7324,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.36.1",
-          "published": "0.64.0"
+          "published": "0.68.1"
         }
       ],
       "broken": [],
@@ -7441,7 +7358,7 @@
           }
         ]
       },
-      "reds": 4
+      "reds": 5
     },
     {
       "repo": "dotrino-offroad",
@@ -7474,7 +7391,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7569,10 +7486,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -7624,7 +7538,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7739,7 +7653,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7809,7 +7723,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -7844,10 +7758,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -7890,7 +7801,7 @@
       "subdomain": "pass.dotrino.com",
       "package": "dotrino-passmanager",
       "version": "0.9.0",
-      "commit": "fffa423",
+      "commit": "36b1d76",
       "date": "2026-12-10",
       "catalog": {
         "name": "Contraseñas",
@@ -7907,7 +7818,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -7916,7 +7827,7 @@
           "exists": true,
           "date": "2026-11-08",
           "days": 32,
-          "commits": 38,
+          "commits": 39,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -7926,7 +7837,7 @@
           "exists": true,
           "date": "2026-11-11",
           "days": 29,
-          "commits": 32,
+          "commits": 33,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -7946,7 +7857,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 43,
+          "commits": 44,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -7962,7 +7873,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.47.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/store",
@@ -7972,7 +7883,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -7982,10 +7893,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -8016,7 +7924,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -8110,7 +8018,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -8214,7 +8122,7 @@
         "@dotrino/proxy-client"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -8269,7 +8177,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "^0.44.1",
-          "published": "0.64.0"
+          "published": "0.68.1"
         }
       ],
       "broken": [],
@@ -8341,7 +8249,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -8401,7 +8309,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/qr",
@@ -8426,10 +8334,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -8481,7 +8386,7 @@
         "@dotrino/tutorial"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -8556,7 +8461,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/qr",
@@ -8596,10 +8501,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -8638,9 +8540,9 @@
       "platforms": null,
       "subdomain": null,
       "package": "websocket-proxy",
-      "version": "1.13.0",
-      "commit": "a2174a4",
-      "date": "2026-12-10",
+      "version": "1.14.1",
+      "commit": "32ab2a5",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -8649,7 +8551,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -8657,8 +8559,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-06",
-          "days": 3,
-          "commits": 2,
+          "days": 5,
+          "commits": 5,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8687,8 +8589,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 35,
-          "commits": 3,
+          "days": 37,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -8704,12 +8606,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.36.2",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -8758,23 +8660,23 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/proxy-client",
-      "version": "0.64.0",
-      "commit": "3fb308f",
-      "date": "2026-12-10",
+      "version": "0.68.1",
+      "commit": "4060d87",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
         "@dotrino/webrtc"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "days": 0,
           "commits": 4,
           "sinceStart": false,
@@ -8805,8 +8707,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 43,
+          "days": 37,
+          "commits": 54,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -8881,21 +8783,21 @@
       "subdomain": null,
       "package": "@dotrino/qr",
       "version": "0.3.3",
-      "commit": "349c085",
+      "commit": "95f7028",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-16",
-          "days": 19,
-          "commits": 7,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8924,11 +8826,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 0,
-          "commits": 1,
+          "days": 36,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -8957,7 +8859,7 @@
           }
         ]
       },
-      "reds": 2
+      "reds": 3
     },
     {
       "repo": "dotrino-qrgenerator",
@@ -8988,7 +8890,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -9078,10 +8980,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -9141,7 +9040,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -9231,10 +9130,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -9292,7 +9188,7 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -9341,10 +9237,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -9401,7 +9294,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -9496,10 +9389,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -9516,9 +9406,9 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/remote-agent",
-      "version": "0.54.0",
-      "commit": "8a6b66b",
-      "date": "2026-12-10",
+      "version": "0.56.0",
+      "commit": "d4b3093",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/compat",
@@ -9529,16 +9419,16 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "days": 0,
-          "commits": 4,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9567,8 +9457,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 35,
-          "commits": 35,
+          "days": 37,
+          "commits": 37,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9588,13 +9478,13 @@
         },
         {
           "dep": "@dotrino/proxy-client",
-          "requested": "0.59.0",
-          "published": "0.64.0"
+          "requested": "0.66.0",
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.2",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -9654,7 +9544,7 @@
       "subdomain": "remote-desktop.dotrino.com",
       "package": "dotrino-remote-desktop",
       "version": "0.18.0",
-      "commit": "db41803",
+      "commit": "a66ec88",
       "date": "2026-12-10",
       "catalog": {
         "name": "Escritorio remoto",
@@ -9675,7 +9565,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -9684,7 +9574,7 @@
           "exists": true,
           "date": "2026-11-17",
           "days": 23,
-          "commits": 14,
+          "commits": 15,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9694,7 +9584,7 @@
           "exists": true,
           "date": "2026-11-17",
           "days": 23,
-          "commits": 24,
+          "commits": 25,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9714,7 +9604,7 @@
           "exists": true,
           "date": "2026-11-16",
           "days": 24,
-          "commits": 48,
+          "commits": 49,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9730,12 +9620,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/store",
@@ -9750,10 +9640,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -9771,26 +9658,26 @@
       "subdomain": null,
       "package": "@dotrino/reputation",
       "version": "0.12.6",
-      "commit": "cf97866",
+      "commit": "5222ae2",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-07-16",
-          "days": 147,
-          "commits": 25,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": false,
@@ -9817,7 +9704,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 2,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9876,7 +9763,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 7
     },
     {
       "repo": "dotrino-reputation-app",
@@ -9909,7 +9796,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10004,10 +9891,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -10052,7 +9936,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10148,27 +10032,27 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.104",
-      "commit": "abe90c5",
-      "date": "2026-12-10",
+      "commit": "7f9a38e",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/update",
         "@dotrino/compat"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-09",
-          "days": 62,
-          "commits": 424,
+          "date": "2026-12-10",
+          "days": 1,
+          "commits": 7,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": false,
@@ -10194,8 +10078,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 187,
+          "days": 37,
+          "commits": 195,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10206,7 +10090,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/compat",
@@ -10245,7 +10129,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 6
     },
     {
       "repo": "dotrino-sealers",
@@ -10256,7 +10140,7 @@
       "subdomain": null,
       "package": "@dotrino/sealers",
       "version": "0.13.0",
-      "commit": "b2eecd4",
+      "commit": "58fa7af",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -10267,19 +10151,19 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-08",
-          "days": 61,
-          "commits": 25,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": false,
@@ -10305,8 +10189,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 34,
-          "commits": 4,
+          "days": 36,
+          "commits": 5,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10322,17 +10206,17 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -10364,7 +10248,7 @@
           }
         ]
       },
-      "reds": 9
+      "reds": 8
     },
     {
       "repo": "dotrino-share",
@@ -10382,7 +10266,7 @@
         "@dotrino/qr"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10482,7 +10366,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10531,10 +10415,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 1
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -10556,7 +10437,7 @@
           }
         ]
       },
-      "reds": 3
+      "reds": 2
     },
     {
       "repo": "dotrino-signer",
@@ -10574,7 +10455,7 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10624,7 +10505,7 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
@@ -10682,7 +10563,7 @@
         "@dotrino/vault"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10747,17 +10628,17 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/vault",
@@ -10833,7 +10714,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10888,7 +10769,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.56.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/store",
@@ -10898,10 +10779,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": null,
       "reds": 4
     },
@@ -10914,7 +10792,7 @@
       "subdomain": "sso.dotrino.com",
       "package": "@dotrino/sso-client",
       "version": "0.1.0",
-      "commit": "d47567f",
+      "commit": "f975c54",
       "date": "2026-12-10",
       "catalog": {
         "name": "Entrar con Dotrino",
@@ -10927,7 +10805,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -10936,7 +10814,7 @@
           "exists": true,
           "date": "2026-09-17",
           "days": 84,
-          "commits": 15,
+          "commits": 16,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -10944,12 +10822,12 @@
         "frontPage": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-08",
-          "days": 32,
-          "commits": 2,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "catalog": {
           "applies": true,
@@ -10966,7 +10844,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10982,10 +10860,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": null
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11007,7 +10882,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 6
     },
     {
       "repo": "dotrino-store",
@@ -11025,7 +10900,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -11080,10 +10955,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11144,22 +11016,22 @@
       "subdomain": null,
       "package": null,
       "version": null,
-      "commit": "597dc57",
-      "date": "2026-12-05",
+      "commit": "f7e2092",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-12",
-          "days": 23,
-          "commits": 2,
-          "sinceStart": true,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
+          "sinceStart": false,
           "unchecked": null,
           "red": false
         },
@@ -11234,7 +11106,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -11334,10 +11206,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11377,21 +11246,21 @@
       "subdomain": null,
       "package": "@dotrino/support",
       "version": "0.10.2",
-      "commit": "dc3ecde",
+      "commit": "a851e65",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-18",
-          "days": 21,
-          "commits": 5,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11420,11 +11289,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 4,
-          "commits": 2,
+          "days": 36,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -11460,7 +11329,7 @@
           }
         ]
       },
-      "reds": 3
+      "reds": 4
     },
     {
       "repo": "dotrino-telegram-claude-bot",
@@ -11471,7 +11340,7 @@
       "subdomain": "telegram-bot.dotrino.com",
       "package": "@dotrino/telegram-bot",
       "version": "0.3.2",
-      "commit": "6ea618c",
+      "commit": "5349874",
       "date": "2026-12-10",
       "catalog": {
         "name": "Telegram Bot",
@@ -11485,16 +11354,16 @@
         "@dotrino/update"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-26",
-          "days": 13,
-          "commits": 9,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11502,9 +11371,9 @@
         "frontPage": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-08",
+          "date": "2026-12-10",
           "days": 0,
-          "commits": 7,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11523,11 +11392,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 4,
-          "commits": 2,
+          "days": 36,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -11540,15 +11409,12 @@
         {
           "dep": "@dotrino/update",
           "requested": "0.12.1",
-          "published": "0.17.0"
+          "published": "0.18.0"
         }
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11570,7 +11436,7 @@
           }
         ]
       },
-      "reds": 5
+      "reds": 6
     },
     {
       "repo": "dotrino-temp",
@@ -11601,7 +11467,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -11656,7 +11522,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/store",
@@ -11671,10 +11537,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11702,8 +11565,8 @@
       "subdomain": "terminal.dotrino.com",
       "package": "dotrino-terminal",
       "version": "0.17.0",
-      "commit": "7ff398c",
-      "date": "2026-12-10",
+      "commit": "c9b7ae5",
+      "date": "2026-12-11",
       "catalog": {
         "name": "Dotrino Terminal",
         "url": "https://terminal.dotrino.com/",
@@ -11725,16 +11588,16 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-05",
-          "days": 5,
-          "commits": 30,
+          "date": "2026-12-10",
+          "days": 1,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11743,8 +11606,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-15",
-          "days": 56,
-          "commits": 140,
+          "days": 57,
+          "commits": 144,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11753,7 +11616,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-01",
-          "days": 39,
+          "days": 40,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -11763,8 +11626,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 31,
+          "days": 37,
+          "commits": 33,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -11795,12 +11658,12 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -11830,10 +11693,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11873,8 +11733,8 @@
       "subdomain": "test.dotrino.com",
       "package": "test",
       "version": "0.2.0",
-      "commit": "d1b672c",
-      "date": "2026-12-10",
+      "commit": "1e370ed",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -11884,7 +11744,7 @@
         "@dotrino/topbar"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -11892,8 +11752,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-09",
-          "days": 0,
-          "commits": 1,
+          "days": 2,
+          "commits": 3,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11902,8 +11762,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-15",
-          "days": 55,
-          "commits": 33,
+          "days": 57,
+          "commits": 35,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11922,8 +11782,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 35,
-          "commits": 11,
+          "days": 37,
+          "commits": 13,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -11959,10 +11819,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -11995,21 +11852,21 @@
       "subdomain": null,
       "package": "@dotrino/theme",
       "version": "0.1.2",
-      "commit": "492359a",
+      "commit": "3484749",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-14",
-          "days": 29,
-          "commits": 6,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12038,11 +11895,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 8,
-          "commits": 3,
+          "days": 36,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -12071,7 +11928,7 @@
           }
         ]
       },
-      "reds": 2
+      "reds": 3
     },
     {
       "repo": "dotrino-topbar",
@@ -12082,7 +11939,7 @@
       "subdomain": null,
       "package": "@dotrino/topbar",
       "version": "0.19.2",
-      "commit": "9086ede",
+      "commit": "075f3bb",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -12091,16 +11948,16 @@
         "@dotrino/theme"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-05",
+          "date": "2026-12-10",
           "days": 0,
-          "commits": 4,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12129,8 +11986,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 4,
+          "days": 36,
+          "commits": 5,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -12207,7 +12064,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -12297,10 +12154,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -12398,7 +12252,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -12473,7 +12327,7 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "0.54.0",
-          "published": "0.64.0"
+          "published": "0.68.1"
         },
         {
           "dep": "@dotrino/reputation",
@@ -12503,10 +12357,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -12546,7 +12397,7 @@
       "subdomain": "r.dotrino.com",
       "package": null,
       "version": null,
-      "commit": "ecfb34b",
+      "commit": "b185b88",
       "date": "2026-12-10",
       "catalog": {
         "name": "Dotrino Tunnel",
@@ -12557,29 +12408,29 @@
       },
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-04",
-          "days": 36,
-          "commits": 15,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": true,
           "exists": true,
-          "date": "2026-11-04",
-          "days": 36,
-          "commits": 9,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "catalog": {
           "applies": false,
@@ -12596,7 +12447,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -12606,10 +12457,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 2
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -12652,7 +12500,7 @@
           }
         ]
       },
-      "reds": 9
+      "reds": 6
     },
     {
       "repo": "dotrino-tutorial",
@@ -12663,24 +12511,24 @@
       "subdomain": null,
       "package": "@dotrino/tutorial",
       "version": "0.2.2",
-      "commit": "de7990c",
+      "commit": "cce5cd4",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-07-16",
-          "days": 111,
-          "commits": 8,
+          "date": "2026-12-10",
+          "days": 0,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "frontPage": {
           "applies": false,
@@ -12706,11 +12554,11 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 0,
-          "commits": 1,
+          "days": 36,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": [],
-          "red": false
+          "red": true
         }
       },
       "missing": [],
@@ -12762,7 +12610,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -12828,22 +12676,22 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/update",
-      "version": "0.17.0",
-      "commit": "d4c1f3e",
-      "date": "2026-12-10",
+      "version": "0.18.0",
+      "commit": "8d01315",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
         "readme": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-05",
+          "date": "2026-12-11",
           "days": 0,
-          "commits": 2,
+          "commits": 0,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12872,8 +12720,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 31,
-          "commits": 18,
+          "days": 37,
+          "commits": 20,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -12965,8 +12813,8 @@
       "subdomain": "vault.dotrino.com",
       "package": "@dotrino/vaultd",
       "version": "0.207.0",
-      "commit": "6120e5f",
-      "date": "2026-12-10",
+      "commit": "d78f0dc",
+      "date": "2026-12-11",
       "catalog": {
         "name": "Dotrino Vault",
         "url": "https://vault.dotrino.com/",
@@ -12987,7 +12835,7 @@
         "@dotrino/remote-agent"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -12995,8 +12843,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-10",
-          "days": 0,
-          "commits": 5,
+          "days": 1,
+          "commits": 7,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -13005,8 +12853,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-27",
-          "days": 44,
-          "commits": 101,
+          "days": 45,
+          "commits": 103,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -13015,7 +12863,7 @@
           "applies": true,
           "exists": true,
           "date": "2026-10-17",
-          "days": 54,
+          "days": 55,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -13025,8 +12873,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 56,
+          "days": 37,
+          "commits": 58,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -13042,20 +12890,22 @@
         {
           "dep": "@dotrino/proxy-client",
           "requested": "^0.62.4",
-          "published": "0.64.0"
+          "published": "0.68.1"
+        },
+        {
+          "dep": "@dotrino/update",
+          "requested": "0.17.0",
+          "published": "0.18.0"
         },
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.54.0"
+          "published": "0.56.0"
         }
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -13084,7 +12934,7 @@
           }
         ]
       },
-      "reds": 9
+      "reds": 10
     },
     {
       "repo": "dotrino-verifier",
@@ -13102,7 +12952,7 @@
         "@dotrino/identity"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -13219,7 +13069,7 @@
         "@dotrino/prerender"
       ],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -13319,10 +13169,7 @@
       ],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
@@ -13367,7 +13214,7 @@
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -13426,6 +13273,86 @@
       "reds": 0
     },
     {
+      "repo": "dotrino-whatsapp",
+      "kind": "package",
+      "internal": false,
+      "stack": "—",
+      "platforms": null,
+      "subdomain": null,
+      "package": "@dotrino/whatsapp",
+      "version": "0.1.0",
+      "commit": "4098445",
+      "date": "2026-12-11",
+      "catalog": null,
+      "deps": [
+        "@dotrino/ai",
+        "@dotrino/env",
+        "@dotrino/identity",
+        "@dotrino/proxy-client",
+        "@dotrino/remote-agent",
+        "@dotrino/update",
+        "@dotrino/vault"
+      ],
+      "measured": {
+        "date": "2026-12-11",
+        "by": "seyacat"
+      },
+      "freshness": {
+        "readme": {
+          "applies": true,
+          "exists": true,
+          "date": "2026-12-11",
+          "days": 0,
+          "commits": 1,
+          "sinceStart": true,
+          "unchecked": null,
+          "red": false
+        },
+        "frontPage": {
+          "applies": false,
+          "exists": false,
+          "date": null,
+          "days": null,
+          "commits": null,
+          "sinceStart": false,
+          "unchecked": null,
+          "red": false
+        },
+        "catalog": {
+          "applies": false,
+          "exists": false,
+          "date": null,
+          "days": null,
+          "commits": null,
+          "sinceStart": false,
+          "unchecked": null,
+          "red": false
+        },
+        "audit": {
+          "applies": true,
+          "exists": false,
+          "date": null,
+          "days": null,
+          "commits": null,
+          "sinceStart": false,
+          "unchecked": [],
+          "red": true
+        }
+      },
+      "missing": [
+        {
+          "k": "wiki",
+          "label": "documentación en el wiki (§9.2)"
+        }
+      ],
+      "drifts": [],
+      "broken": [],
+      "npmPending": [],
+      "live": null,
+      "audit": null,
+      "reds": 2
+    },
+    {
       "repo": "dotrino-wiki",
       "kind": "other",
       "internal": false,
@@ -13434,12 +13361,12 @@
       "subdomain": "wiki.dotrino.com",
       "package": null,
       "version": null,
-      "commit": "9785317",
-      "date": "2026-12-09",
+      "commit": "bed4ed4",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "by": "seyacat"
       },
       "freshness": {
@@ -13447,8 +13374,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-08-23",
-          "days": 108,
-          "commits": 190,
+          "days": 109,
+          "commits": 191,
           "sinceStart": true,
           "unchecked": null,
           "red": true
@@ -13477,8 +13404,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 35,
-          "commits": 25,
+          "days": 36,
+          "commits": 26,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -13488,10 +13415,7 @@
       "drifts": [],
       "broken": [],
       "npmPending": [],
-      "live": {
-        "http": 200,
-        "unpublished": 0
-      },
+      "live": null,
       "audit": {
         "by": "seyacat",
         "model": "sonnet",
