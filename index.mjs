@@ -649,22 +649,11 @@ function analyze (name, catalog) {
     // lado, se da por cumplida (no se acusa a ciegas).
     wiki: REPOS_IN_WIKI ? REPOS_IN_WIKI.has(name) : true,
     npmrc: has(dir, '.npmrc'),
-    // CUMPLIMIENTO §2: un paquete se publica DESDE CI, con publicación de confianza.
-    //
-    // Hasta el 2026-09-02 los 22 paquetes se publicaban a mano desde el portátil del
-    // dueño: quien los instalaba no tenía forma de comprobar de qué commit salían. Con
-    // `id-token: write` + `npm publish` en un workflow, npm cambia un credencial efímero
-    // por la identidad de la ejecución y firma la procedencia solo — sin ningún token
-    // guardado (`imdotrino` es una cuenta de usuario, así que no hay secretos de
-    // organización y con tokens habría que repetir el mismo en los 22 repos).
-    //
-    // Se mira el WORKFLOW, no el registro: que un paquete tenga procedencia en npm
-    // depende de si su última versión salió de aquí, y eso no se puede leer del disco.
-    // Lo que sí se puede afirmar es si el camino está montado.
-    oidc: (() => {
-      const w = workflowsText(dir)
-      return /npm\s+publish/.test(w) && /id-token:\s*write/.test(w)
-    })(),
+    // CUMPLIMIENTO §2 y CONVENCIONES §11.3: un paquete se publica DESDE la forja (pruebas, SBOM,
+    // firma KMS, espejo dotrino-deps). Desde el 2026-12-10 npm no se usa, y lo que se puede
+    // afirmar leyendo el disco es si el repo empuja a la forja (`origin` con `dotrino-git`):
+    // sin eso un tag no llega a ningún sitio que publique.
+    oidc: /dotrino-git/.test(read(join(dir, '.git', 'config')) || ''),
     // §15: enterarse de que hay versión nueva. Lo que duele no es instalar —son tres
     // comandos— sino no saber que hace falta: el 2026-09-19 el replicador de Cepi llevaba
     // QUINCE DÍAS quince versiones atrás y ninguna pantalla lo decía. Se mira si la pieza
@@ -1150,7 +1139,7 @@ const LABEL = {
   deploy: 'deploy (§11)', catalog: 'en el catálogo (§11.4)',
   wiki: 'documentación en el wiki (§9.2)',
   updateNotice: 'sin aviso de versión nueva (§15)',
-  oidc: 'publicar desde CI con confianza (CUMPLIMIENTO §2)',
+  oidc: 'publicar desde la forja (CONVENCIONES §11.3)',
   ladder: 'escalera de transporte incompleta (CLAUDE.md, 2026-12-08)'
 }
 

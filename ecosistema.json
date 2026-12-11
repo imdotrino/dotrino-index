@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T21:05:03-0500",
+  "generatedAt": "2026-12-10T22:03:07-0500",
   "date": "2026-12-10",
   "by": "seyacat",
-  "commit": "35190a7",
+  "commit": "e891f0c",
   "live": true,
   "redDays": 30,
   "auditThreshold": {
@@ -1191,12 +1191,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -1229,7 +1224,7 @@
           }
         ]
       },
-      "reds": 4
+      "reds": 3
     },
     {
       "repo": "dotrino-android-launcher",
@@ -2474,12 +2469,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -2519,7 +2509,7 @@
           }
         ]
       },
-      "reds": 5
+      "reds": 4
     },
     {
       "repo": "dotrino-content",
@@ -2592,12 +2582,7 @@
           "red": true
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [
         {
           "dep": "@dotrino/identity",
@@ -2652,7 +2637,7 @@
           }
         ]
       },
-      "reds": 11
+      "reds": 10
     },
     {
       "repo": "dotrino-context",
@@ -2715,12 +2700,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [
         {
           "dep": "@dotrino/update",
@@ -2737,7 +2717,7 @@
         "notes": "No encontré incumplimientos. Solo leí 4 archivos completos (package.json, tsconfig.json, release.yml, bin/dotrino-context.js); el resto lo recorrí con Grep y el JSON cuenta los 4 abiertos más lo que estimo como 8. Las 8 reglas se miraron así: no hay red (solo un socket Unix local en `src/socket.js`, sin `fetch`, `WebSocket` ni `http://`), por lo que `sealed`, `encrypted` y `pillars` no aplican. La copy de la CLI va en tuteo neutro, es/en, y los logs y errores están en inglés. `typed` cumple: `ts",
         "findings": []
       },
-      "reds": 2
+      "reds": 1
     },
     {
       "repo": "dotrino-critters",
@@ -4128,12 +4108,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [
         {
           "dep": "@dotrino/remote-agent",
@@ -4182,7 +4157,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 6
     },
     {
       "repo": "dotrino-explainer",
@@ -4762,12 +4737,7 @@
           "red": true
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -4800,7 +4770,7 @@
           }
         ]
       },
-      "reds": 6
+      "reds": 5
     },
     {
       "repo": "dotrino-gridgame",
@@ -5682,12 +5652,7 @@
           "red": true
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [
         {
           "dep": "@dotrino/proxy-client",
@@ -5743,7 +5708,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 7
     },
     {
       "repo": "dotrino-index",
@@ -5754,7 +5719,7 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "35190a7",
+      "commit": "e891f0c",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [],
@@ -5768,7 +5733,7 @@
           "exists": true,
           "date": "2026-11-05",
           "days": 35,
-          "commits": 34,
+          "commits": 35,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5798,7 +5763,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 37,
+          "commits": 38,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -5958,12 +5923,7 @@
           "red": true
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [
         {
           "dep": "@dotrino/update",
@@ -5991,7 +5951,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 6
     },
     {
       "repo": "dotrino-install",
@@ -6058,12 +6018,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -6106,7 +6061,7 @@
           }
         ]
       },
-      "reds": 6
+      "reds": 5
     },
     {
       "repo": "dotrino-lobby",
@@ -6167,12 +6122,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -6226,7 +6176,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 6
     },
     {
       "repo": "dotrino-messenger",
@@ -6653,10 +6603,6 @@
         {
           "k": "wiki",
           "label": "documentación en el wiki (§9.2)"
-        },
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
         }
       ],
       "drifts": [
@@ -6678,7 +6624,7 @@
       ],
       "live": null,
       "audit": null,
-      "reds": 5
+      "reds": 4
     },
     {
       "repo": "dotrino-mundial",
@@ -7226,12 +7172,7 @@
           "red": true
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -7271,7 +7212,7 @@
           }
         ]
       },
-      "reds": 7
+      "reds": 6
     },
     {
       "repo": "dotrino-notes",
@@ -7461,12 +7402,7 @@
           "red": false
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [
         {
           "dep": "@dotrino/proxy-client",
@@ -7505,7 +7441,7 @@
           }
         ]
       },
-      "reds": 5
+      "reds": 4
     },
     {
       "repo": "dotrino-offroad",
@@ -7733,12 +7669,7 @@
           "red": true
         }
       },
-      "missing": [
-        {
-          "k": "oidc",
-          "label": "publicar desde CI con confianza (CUMPLIMIENTO §2)"
-        }
-      ],
+      "missing": [],
       "drifts": [],
       "broken": [],
       "npmPending": [],
@@ -7764,7 +7695,7 @@
           }
         ]
       },
-      "reds": 4
+      "reds": 3
     },
     {
       "repo": "dotrino-padel-contador",
@@ -8080,8 +8011,8 @@
       "subdomain": null,
       "package": "@dotrino/pay",
       "version": "0.2.1",
-      "commit": "65e209c",
-      "date": "2026-12-05",
+      "commit": "70e1cb6",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -8094,7 +8025,7 @@
           "exists": true,
           "date": "2026-10-18",
           "days": 17,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": true,
           "unchecked": null,
           "red": false
@@ -8174,8 +8105,8 @@
       "subdomain": null,
       "package": "@dotrino/prerender",
       "version": "0.1.1",
-      "commit": "832e06f",
-      "date": "2026-12-05",
+      "commit": "53446dc",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -8188,7 +8119,7 @@
           "exists": true,
           "date": "2026-10-13",
           "days": 22,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": true,
           "unchecked": null,
           "red": false
@@ -8275,7 +8206,7 @@
       "subdomain": null,
       "package": "@dotrino/profile",
       "version": "0.22.2",
-      "commit": "ef40edd",
+      "commit": "320681d",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -8292,7 +8223,7 @@
           "exists": true,
           "date": "2026-12-04",
           "days": 0,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8828,7 +8759,7 @@
       "subdomain": null,
       "package": "@dotrino/proxy-client",
       "version": "0.64.0",
-      "commit": "e16aad1",
+      "commit": "3fb308f",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -8845,7 +8776,7 @@
           "exists": true,
           "date": "2026-12-10",
           "days": 0,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -8950,8 +8881,8 @@
       "subdomain": null,
       "package": "@dotrino/qr",
       "version": "0.3.3",
-      "commit": "ea972b1",
-      "date": "2026-12-05",
+      "commit": "349c085",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -8964,7 +8895,7 @@
           "exists": true,
           "date": "2026-10-16",
           "days": 19,
-          "commits": 6,
+          "commits": 7,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9586,7 +9517,7 @@
       "subdomain": null,
       "package": "@dotrino/remote-agent",
       "version": "0.54.0",
-      "commit": "88d9ca8",
+      "commit": "8a6b66b",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -9607,7 +9538,7 @@
           "exists": true,
           "date": "2026-12-09",
           "days": 0,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9723,7 +9654,7 @@
       "subdomain": "remote-desktop.dotrino.com",
       "package": "dotrino-remote-desktop",
       "version": "0.18.0",
-      "commit": "9643c88",
+      "commit": "db41803",
       "date": "2026-12-10",
       "catalog": {
         "name": "Escritorio remoto",
@@ -9753,7 +9684,7 @@
           "exists": true,
           "date": "2026-11-17",
           "days": 23,
-          "commits": 13,
+          "commits": 14,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9763,7 +9694,7 @@
           "exists": true,
           "date": "2026-11-17",
           "days": 23,
-          "commits": 23,
+          "commits": 24,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -9840,7 +9771,7 @@
       "subdomain": null,
       "package": "@dotrino/reputation",
       "version": "0.12.6",
-      "commit": "d8879a8",
+      "commit": "cf97866",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -9856,7 +9787,7 @@
           "exists": true,
           "date": "2026-07-16",
           "days": 147,
-          "commits": 24,
+          "commits": 25,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -10217,7 +10148,7 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.104",
-      "commit": "ead3aea",
+      "commit": "abe90c5",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -10234,7 +10165,7 @@
           "exists": true,
           "date": "2026-10-09",
           "days": 62,
-          "commits": 423,
+          "commits": 424,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -10325,7 +10256,7 @@
       "subdomain": null,
       "package": "@dotrino/sealers",
       "version": "0.13.0",
-      "commit": "5d1b97e",
+      "commit": "b2eecd4",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -10345,7 +10276,7 @@
           "exists": true,
           "date": "2026-10-08",
           "days": 61,
-          "commits": 24,
+          "commits": 25,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -10444,7 +10375,7 @@
       "subdomain": null,
       "package": "@dotrino/share",
       "version": "0.3.2",
-      "commit": "8a7d07b",
+      "commit": "f5b27e0",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -10460,7 +10391,7 @@
           "exists": true,
           "date": "2026-07-16",
           "days": 111,
-          "commits": 8,
+          "commits": 9,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -11087,7 +11018,7 @@
       "subdomain": "store.dotrino.com",
       "package": "@dotrino/store",
       "version": "0.15.1",
-      "commit": "62e99b3",
+      "commit": "630aa54",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -11103,7 +11034,7 @@
           "exists": true,
           "date": "2026-12-09",
           "days": 0,
-          "commits": 1,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11446,8 +11377,8 @@
       "subdomain": null,
       "package": "@dotrino/support",
       "version": "0.10.2",
-      "commit": "b0c3c7c",
-      "date": "2026-12-05",
+      "commit": "dc3ecde",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -11460,7 +11391,7 @@
           "exists": true,
           "date": "2026-10-18",
           "days": 21,
-          "commits": 4,
+          "commits": 5,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11540,7 +11471,7 @@
       "subdomain": "telegram-bot.dotrino.com",
       "package": "@dotrino/telegram-bot",
       "version": "0.3.2",
-      "commit": "2bd0e11",
+      "commit": "6ea618c",
       "date": "2026-12-10",
       "catalog": {
         "name": "Telegram Bot",
@@ -11563,7 +11494,7 @@
           "exists": true,
           "date": "2026-10-26",
           "days": 13,
-          "commits": 8,
+          "commits": 9,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11573,7 +11504,7 @@
           "exists": true,
           "date": "2026-11-08",
           "days": 0,
-          "commits": 6,
+          "commits": 7,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11771,7 +11702,7 @@
       "subdomain": "terminal.dotrino.com",
       "package": "dotrino-terminal",
       "version": "0.17.0",
-      "commit": "40d8702",
+      "commit": "7ff398c",
       "date": "2026-12-10",
       "catalog": {
         "name": "Dotrino Terminal",
@@ -11803,7 +11734,7 @@
           "exists": true,
           "date": "2026-12-05",
           "days": 5,
-          "commits": 29,
+          "commits": 30,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -11813,7 +11744,7 @@
           "exists": true,
           "date": "2026-10-15",
           "days": 56,
-          "commits": 139,
+          "commits": 140,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -12064,8 +11995,8 @@
       "subdomain": null,
       "package": "@dotrino/theme",
       "version": "0.1.2",
-      "commit": "967a316",
-      "date": "2026-12-05",
+      "commit": "492359a",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -12078,7 +12009,7 @@
           "exists": true,
           "date": "2026-10-14",
           "days": 29,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12151,7 +12082,7 @@
       "subdomain": null,
       "package": "@dotrino/topbar",
       "version": "0.19.2",
-      "commit": "27e531d",
+      "commit": "9086ede",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -12169,7 +12100,7 @@
           "exists": true,
           "date": "2026-12-05",
           "days": 0,
-          "commits": 3,
+          "commits": 4,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -12615,7 +12546,7 @@
       "subdomain": "r.dotrino.com",
       "package": null,
       "version": null,
-      "commit": "4b7f93f",
+      "commit": "ecfb34b",
       "date": "2026-12-10",
       "catalog": {
         "name": "Dotrino Tunnel",
@@ -12635,7 +12566,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 14,
+          "commits": 15,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -12645,7 +12576,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 36,
-          "commits": 8,
+          "commits": 9,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -12732,8 +12663,8 @@
       "subdomain": null,
       "package": "@dotrino/tutorial",
       "version": "0.2.2",
-      "commit": "4370a6d",
-      "date": "2026-12-05",
+      "commit": "de7990c",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -12746,7 +12677,7 @@
           "exists": true,
           "date": "2026-07-16",
           "days": 111,
-          "commits": 7,
+          "commits": 8,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -12898,8 +12829,8 @@
       "subdomain": null,
       "package": "@dotrino/update",
       "version": "0.17.0",
-      "commit": "22c8b4c",
-      "date": "2026-12-05",
+      "commit": "d4c1f3e",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -12912,7 +12843,7 @@
           "exists": true,
           "date": "2026-12-05",
           "days": 0,
-          "commits": 1,
+          "commits": 2,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -13034,7 +12965,7 @@
       "subdomain": "vault.dotrino.com",
       "package": "@dotrino/vaultd",
       "version": "0.207.0",
-      "commit": "c585c5f",
+      "commit": "6120e5f",
       "date": "2026-12-10",
       "catalog": {
         "name": "Dotrino Vault",
@@ -13065,7 +12996,7 @@
           "exists": true,
           "date": "2026-12-10",
           "days": 0,
-          "commits": 4,
+          "commits": 5,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -13075,7 +13006,7 @@
           "exists": true,
           "date": "2026-10-27",
           "days": 44,
-          "commits": 100,
+          "commits": 101,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -13164,7 +13095,7 @@
       "subdomain": null,
       "package": "@dotrino/verifier",
       "version": "0.3.2",
-      "commit": "b624fc2",
+      "commit": "33ebf09",
       "date": "2026-12-10",
       "catalog": null,
       "deps": [
@@ -13180,7 +13111,7 @@
           "exists": true,
           "date": "2026-10-17",
           "days": 18,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -13431,8 +13362,8 @@
       "subdomain": null,
       "package": "@dotrino/webrtc",
       "version": "0.1.1",
-      "commit": "f7b31d3",
-      "date": "2026-12-05",
+      "commit": "78e3422",
+      "date": "2026-12-10",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -13445,7 +13376,7 @@
           "exists": true,
           "date": "2026-10-09",
           "days": 8,
-          "commits": 5,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": null,
           "red": false
