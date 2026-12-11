@@ -3,7 +3,7 @@
  * Índice de ESTADO del ecosistema Dotrino.
  *
  *   node dotrino-index/index.mjs          # rápido, sin red (git + archivos)
- *   node dotrino-index/index.mjs --vivo   # + versiones de npm y qué commit sirve cada dominio
+ *   node dotrino-index/index.mjs --vivo   # + versiones del espejo y qué commit sirve cada dominio
  *   node dotrino-index/index.mjs --web    # + la página de index.dotrino.com
  *   node dotrino-index/index.mjs --web --podar   # …y olvida lo que ya no está
  *
@@ -1158,7 +1158,8 @@ const LABEL = {
 // ─── red (opcional) ────────────────────────────────────────────────────────
 
 /**
- * La versión `latest` de cada paquete en npm, o `null` si no está (o no se pudo preguntar).
+ * La versión `latest` de cada paquete en el espejo de la forja (dotrino-deps), o `null` si no
+ * está (o no se pudo preguntar). npm ya no se usa (dueño, 2026-12-10).
  * @param {string[]} names
  * @returns {Promise<Record<string, string|null|undefined>>}
  */
@@ -1167,8 +1168,8 @@ async function npmVersions (names) {
   const out = {}
   await Promise.all(names.map(async (n) => {
     try {
-      const r = await fetch(`https://registry.npmjs.org/${n.replace('/', '%2f')}/latest`)
-      out[n] = r.ok ? /** @type {{ version?: string }} */ (await r.json()).version : null
+      const r = await fetch(`https://dotrino-deps.s3.amazonaws.com/npm/${n}`)
+      out[n] = r.ok ? /** @type {{ 'dist-tags'?: { latest?: string } }} */ (await r.json())['dist-tags']?.latest ?? null : null
     } catch { out[n] = null }
   }))
   return out
@@ -1260,18 +1261,18 @@ function report (pieces, pillars, onNpm) {
   }
 
   // 1a. EL REPO CONTRA NPM. Lo que está en `main` y no en el registro no le ha llegado a nadie.
-  L.push('## Versión del repo ≠ versión en npm', '')
-  L.push('> Un arreglo que está en `main` y no en npm no le ha llegado a nadie: quien instala recibe la versión vieja.', '')
+  L.push('## Versión del repo ≠ versión publicada (espejo de la forja)', '')
+  L.push('> Un arreglo que está en `main` y no en el espejo no le ha llegado a nadie: quien instala recibe la versión vieja.', '')
   if (!LIVE) L.push('**No se midió**: hace falta `--vivo` para preguntarle a npm. Esto NO significa que todo esté publicado.', '')
   else {
     const pend = pieces.flatMap(p => p.npmPending || [])
-    if (!pend.length) L.push('Todo lo que se publica está en npm con la versión del repo.', '')
+    if (!pend.length) L.push('Todo lo que se publica está en el espejo con la versión del repo.', '')
     else {
-      L.push('| Paquete | Dónde | En el repo | En npm | Qué pasa |', '|---|---|---|---|---|')
+      L.push('| Paquete | Dónde | En el repo | En el espejo | Qué pasa |', '|---|---|---|---|---|')
       for (const u of pend.sort((a, b) => a.package.localeCompare(b.package))) {
         L.push(`| \`${u.package}\` | \`${u.path}\` | ${u.local} | ${u.npm} | ${u.direction === 'unpublished'
           ? '**sin publicar**: falta el tag `v' + u.local + '` (o el workflow falló)'
-          : 'el repo va **por detrás** de npm: falta `git pull`, o se publicó sin commitear'} |`)
+          : 'el repo va **por detrás** del espejo: falta `git pull`, o se publicó sin commitear'} |`)
       }
       L.push('')
     }
@@ -1531,11 +1532,11 @@ function report (pieces, pillars, onNpm) {
   /** @type {Record<string, string[]>} */
   const consumers = {}
   for (const p of pieces) for (const dep of Object.keys(p.dotrinoDeps)) (consumers[dep] ||= []).push(p.repo)
-  L.push(LIVE ? '> "Publicado" = versión real del registro de npm.'
+  L.push(LIVE ? '> "Publicado" = versión real del espejo de la forja.'
     : '> Sin `--vivo`, "Publicado" es la versión del `package.json` local, no la de npm.', '')
   L.push('| Pilar | Publicado | Consumidores |', '|---|---|---:|')
   for (const [dep, repos] of Object.entries(consumers).sort((a, b) => b[1].length - a[1].length)) {
-    const npm = LIVE ? (onNpm[dep] ? '' : ' **(no está en npm)**') : ''
+    const npm = LIVE ? (onNpm[dep] ? '' : ' **(no está en el espejo)**') : ''
     L.push(`| ${dep} | ${pillars[dep] || '—'}${npm} | ${repos.length} |`)
   }
   L.push('')
@@ -1804,7 +1805,7 @@ const brokenUseCount = pieces.reduce((n, p) => n + (p.broken?.length || 0), 0)
 console.log(`${pieces.length} piezas · ${violations} incumplimientos · ` +
   (BROKEN ? `${brokenUseCount} usos de versiones rotas · ` : 'versiones rotas SIN COMPROBAR (falta dotrino-roadmap) · ') +
   `${pieces.filter(p => p.git.unpushed || p.git.dirty).length} repos sin sincronizar · ` +
-  (LIVE ? `${pieces.reduce((n, p) => n + (p.npmPending?.length || 0), 0)} paquetes con versión distinta en npm · ` : '') +
+  (LIVE ? `${pieces.reduce((n, p) => n + (p.npmPending?.length || 0), 0)} paquetes con versión distinta en el espejo · ` : '') +
   `${stale} con README/portada/ficha de más de ${RED_DAYS} días · ` +
   `${findingCount} hallazgos de auditoría · ${toAudit} sin auditar o atrasadas`)
 console.log('→ ECOSISTEMA.json + INDICE.md')
