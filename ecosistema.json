@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T18:48:37-0500",
+  "generatedAt": "2026-12-11T20:10:35-0500",
   "date": "2026-12-11",
   "by": "seyacat",
-  "commit": "3a72314",
+  "commit": "d135241",
   "live": false,
   "redDays": 30,
   "auditThreshold": {
@@ -90,13 +90,13 @@
     "dotrino-qrreader": "0.1.0",
     "dotrino-qrshare": "0.2.0",
     "dotrino-recorder": "0.1.0",
-    "@dotrino/remote-agent": "0.56.0",
+    "@dotrino/remote-agent": "0.57.0",
     "dotrino-remote-desktop": "0.18.0",
     "@dotrino/remote-desktop-agent": "0.11.0",
     "@dotrino/reputation": "0.12.6",
     "dotrino-reputation-app": "0.1.0",
     "@dotrino/roadmap": "0.4.104",
-    "@dotrino/sealers": "0.13.0",
+    "@dotrino/sealers": "0.14.0",
     "@dotrino/share": "0.3.2",
     "dotrino-shortener": "0.2.0",
     "dotrino-signer": "0.1.0",
@@ -656,7 +656,7 @@
     },
     {
       "pillar": "@dotrino/remote-agent",
-      "version": "0.56.0",
+      "version": "0.57.0",
       "onNpm": true,
       "repos": [
         "dotrino-accounts",
@@ -1001,7 +1001,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.32.1",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/update",
@@ -1507,7 +1507,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -2594,7 +2594,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/update",
@@ -3701,7 +3701,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -3960,7 +3960,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -4089,7 +4089,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/update",
@@ -5392,7 +5392,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -5668,8 +5668,8 @@
       "subdomain": "index.dotrino.com",
       "package": "dotrino-index",
       "version": null,
-      "commit": "3a72314",
-      "date": "2026-12-10",
+      "commit": "d135241",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [],
       "measured": {
@@ -5681,8 +5681,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-05",
-          "days": 35,
-          "commits": 36,
+          "days": 36,
+          "commits": 37,
           "sinceStart": false,
           "unchecked": null,
           "red": true
@@ -5690,7 +5690,7 @@
         "frontPage": {
           "applies": false,
           "exists": true,
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "days": 0,
           "commits": 0,
           "sinceStart": false,
@@ -5711,8 +5711,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 39,
+          "days": 37,
+          "commits": 40,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9406,8 +9406,8 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/remote-agent",
-      "version": "0.56.0",
-      "commit": "d4b3093",
+      "version": "0.57.0",
+      "commit": "efea264",
       "date": "2026-12-11",
       "catalog": null,
       "deps": [
@@ -9458,7 +9458,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 37,
-          "commits": 37,
+          "commits": 38,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -9625,7 +9625,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/store",
@@ -10032,7 +10032,7 @@
       "subdomain": null,
       "package": "@dotrino/roadmap",
       "version": "0.4.104",
-      "commit": "7f9a38e",
+      "commit": "8bc8d08",
       "date": "2026-12-11",
       "catalog": null,
       "deps": [
@@ -10049,7 +10049,7 @@
           "exists": true,
           "date": "2026-12-10",
           "days": 1,
-          "commits": 7,
+          "commits": 10,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10079,7 +10079,7 @@
           "exists": true,
           "date": "2026-11-04",
           "days": 37,
-          "commits": 195,
+          "commits": 198,
           "sinceStart": false,
           "unchecked": [],
           "red": true
@@ -10139,9 +10139,9 @@
       "platforms": null,
       "subdomain": null,
       "package": "@dotrino/sealers",
-      "version": "0.13.0",
-      "commit": "58fa7af",
-      "date": "2026-12-10",
+      "version": "0.14.0",
+      "commit": "ff008d8",
+      "date": "2026-12-11",
       "catalog": null,
       "deps": [
         "@dotrino/identity",
@@ -10159,8 +10159,8 @@
           "applies": true,
           "exists": true,
           "date": "2026-12-10",
-          "days": 0,
-          "commits": 0,
+          "days": 1,
+          "commits": 1,
           "sinceStart": false,
           "unchecked": null,
           "red": false
@@ -10189,41 +10189,15 @@
           "applies": true,
           "exists": true,
           "date": "2026-11-04",
-          "days": 36,
-          "commits": 5,
+          "days": 37,
+          "commits": 6,
           "sinceStart": false,
           "unchecked": [],
           "red": true
         }
       },
       "missing": [],
-      "drifts": [
-        {
-          "dep": "@dotrino/identity",
-          "requested": "0.143.1",
-          "published": "0.146.2"
-        },
-        {
-          "dep": "@dotrino/proxy-client",
-          "requested": "0.54.0",
-          "published": "0.68.1"
-        },
-        {
-          "dep": "@dotrino/remote-agent",
-          "requested": "0.45.0",
-          "published": "0.56.0"
-        },
-        {
-          "dep": "@dotrino/update",
-          "requested": "0.12.1",
-          "published": "0.18.0"
-        },
-        {
-          "dep": "@dotrino/vault",
-          "requested": "0.124.0",
-          "published": "0.131.0"
-        }
-      ],
+      "drifts": [],
       "broken": [],
       "npmPending": [],
       "live": null,
@@ -10248,7 +10222,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 3
     },
     {
       "repo": "dotrino-share",
@@ -10633,7 +10607,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.45.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/update",
@@ -11663,7 +11637,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.44.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         },
         {
           "dep": "@dotrino/reputation",
@@ -12900,7 +12874,7 @@
         {
           "dep": "@dotrino/remote-agent",
           "requested": "0.24.0",
-          "published": "0.56.0"
+          "published": "0.57.0"
         }
       ],
       "broken": [],
@@ -13281,7 +13255,7 @@
       "subdomain": null,
       "package": "@dotrino/whatsapp",
       "version": "0.1.0",
-      "commit": "4098445",
+      "commit": "7db803e",
       "date": "2026-12-11",
       "catalog": null,
       "deps": [
@@ -13303,7 +13277,7 @@
           "exists": true,
           "date": "2026-12-11",
           "days": 0,
-          "commits": 1,
+          "commits": 2,
           "sinceStart": true,
           "unchecked": null,
           "red": false
@@ -13345,12 +13319,18 @@
           "label": "documentación en el wiki (§9.2)"
         }
       ],
-      "drifts": [],
+      "drifts": [
+        {
+          "dep": "@dotrino/remote-agent",
+          "requested": "0.56.0",
+          "published": "0.57.0"
+        }
+      ],
       "broken": [],
       "npmPending": [],
       "live": null,
       "audit": null,
-      "reds": 2
+      "reds": 3
     },
     {
       "repo": "dotrino-wiki",
