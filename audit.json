@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T12:00:57-0500",
+  "generatedAt": "2026-12-22T14:20:13-0500",
   "rules": [
     "voseo",
     "english",
@@ -331,6 +331,108 @@
       "costUsd": 0.18600509999999998,
       "durationMs": 25916
     },
+    "dotrino-cards": {
+      "commit": "8e2b92b",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "english",
+          "file": "engine/rules/monstruos.json",
+          "line": 89,
+          "quote": "\"guardia\"",
+          "why": "Las palabras clave de las cartas son identificadores que compara la lógica (`has(c, 'guardia')`, línea 366) y están en español: `guardia` y `prisa` (línea 70), repetidas varias veces en el archivo.",
+          "fix": "Renombrarlas a `guard` y `haste`, dejando en español solo los textos visibles."
+        },
+        {
+          "rule": "english",
+          "file": "engine/rules/cuarenta.json",
+          "line": 381,
+          "quote": "\"caida\": \"game.lastCard != null && any(captured, c => c.id == game.lastCard && c.seq == card.seq)\"",
+          "why": "Es un nombre de variable en español, usado después en `\"if\": \"caida\"` (línea 393).",
+          "fix": "Llamar a la variable `isFallCapture` o similar en inglés."
+        },
+        {
+          "rule": "english",
+          "file": "engine/rules/monstruos.json",
+          "line": 3,
+          "quote": "\"id\": \"monstruos\"",
+          "why": "El nombre del archivo y el id del juego están en español, aunque el juego tiene nombre en inglés.",
+          "fix": "Renombrar a `monsters.json` con id `monsters`, actualizando el import de `src/lib/library.js`."
+        },
+        {
+          "rule": "english",
+          "file": "engine/rules/ocho-locos.json",
+          "line": 3,
+          "quote": "\"id\": \"ocho-locos\"",
+          "why": "El nombre del archivo y el id del juego están en español, aunque el juego se llama «Crazy Eights» en inglés.",
+          "fix": "Renombrar a `crazy-eights.json` con id `crazy-eights`, actualizando los imports de `src/lib/library.js` y `src/lib/aiPrompt.js`."
+        },
+        {
+          "rule": "typed",
+          "file": "engine/src/engine.js",
+          "line": 32,
+          "quote": "export function compile (rules) {",
+          "why": "Las funciones exportadas de este archivo declaran parámetros pero no `@returns`: `compile` y al menos 8 más (`initialState`, `availableActions`, `paramOptions`, `applyMove`, `viewFor`, `cardFace`, `playerFace`, `makeEngine`, `seededRng`).",
+          "fix": "Añadir `@returns {…}` con su tipo a cada función exportada."
+        },
+        {
+          "rule": "typed",
+          "file": "engine/src/engine.js",
+          "line": 30,
+          "quote": "* @param {any} rules",
+          "why": "`{any}` se usa decenas de veces en el archivo (reglas, estado, efectos, cartas) sin un comentario que diga por qué.",
+          "fix": "Usar los tipos `Rules`, `State` y `Card` del paquete, o explicar al lado cada `any` que se quede."
+        },
+        {
+          "rule": "typed",
+          "file": "engine/src/expr.js",
+          "line": 231,
+          "quote": "* @param {any} node",
+          "why": "`{any}` sin motivo escrito en el árbol de expresiones, el ámbito y los valores; se repite en todo el archivo.",
+          "fix": "Definir un tipo para los nodos del árbol y usar `unknown` para los valores, o justificar cada `any`."
+        },
+        {
+          "rule": "typed",
+          "file": "engine/src/expr.js",
+          "line": 71,
+          "quote": "export function parse (src) {",
+          "why": "Función exportada sin `@returns`; lo mismo pasa con `truthy` y `same` en este archivo.",
+          "fix": "Añadir `@returns {…}` a las tres."
+        },
+        {
+          "rule": "typed",
+          "file": "src/lib/aiPrompt.js",
+          "line": 10,
+          "quote": "export function aiPrompt (lang, current) {",
+          "why": "Función exportada cuyo JSDoc no dice qué devuelve.",
+          "fix": "Añadir `@returns {string}`."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/components/Editor.vue",
+          "line": 42,
+          "quote": "const n = r.cards.reduce((acc, c) => {",
+          "why": "Vuelve a calcular cuántas cartas salen de `product`, `copies` y el dueño de la zona, la misma regla que aplica `initialState` en `engine/src/engine.js` línea 659.",
+          "fix": "Exportar desde el motor una función que cuente o expanda las cartas y usarla en los dos sitios."
+        }
+      ],
+      "reviewed": 24,
+      "notes": "No hay workflows en el repo y no pude comprobar si la CI de dotrino-forge ejecuta `type-check` (el de la raíz y el de `engine`), así que no lo reporto; de los JSON de reglas solo revisé a fondo lo que salió por búsqueda, salvo el comienzo de `ocho-locos.json`.",
+      "costUsd": 0.4832249,
+      "durationMs": 52108
+    },
     "dotrino-chat": {
       "commit": "6ff09f7",
       "date": "2026-11-04",
@@ -656,6 +758,100 @@
       "notes": "Los envíos de mensajes los hace @dotrino/lobby con getWebSocketProxyClient (lobbyController.js:159); en el repo no hay sendByPubkey/send ni WebSocket propios, así que no valoré sealed/encrypted más allá de eso. No aparece voseo en la copy de usuario, solo en comentarios («acá»). Hay un typo en i18n.js:65 («Turn de» en vez de «Turno de»), pero queda fuera de las seis reglas. No abrí los .vue grandes (CuarentaGame, LobbyView, App) entero, solo grep de atributos.",
       "costUsd": 0.1957902,
       "durationMs": 26012
+    },
+    "dotrino-decisions": {
+      "commit": "5ccebf9",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "typed",
+          "file": "tsconfig.json",
+          "line": 14,
+          "quote": "\"include\": [\"src/**/*.js\"]",
+          "why": "La comprobación solo cubre `src/`: `bin/dotrino-decisions.js` y las unas 660 líneas de script en línea de `web/index.html` (desde la línea 140) no las comprueba nada, ni hay `// @ts-check`.",
+          "fix": "Incluir `bin/**/*.js` y sacar el script de la web a un `.js` con JSDoc que entre en `include`."
+        },
+        {
+          "rule": "typed",
+          "file": "package.json",
+          "line": 18,
+          "quote": "\"type-check\": \"tsc --noEmit\",",
+          "why": "El script existe, pero el repo no tiene ningún workflow en `.github/` que lo ejecute.",
+          "fix": "Añadir un workflow de CI que corra `npm run type-check`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/index.js",
+          "line": 96,
+          "quote": "export function matches (when, s) {",
+          "why": "Función exportada cuyo JSDoc no declara `@returns`; en este archivo pasa 6 veces (`matches`, `expectedFor`, `check`, `count`, `describeDecision`, `graph`).",
+          "fix": "Añadir `@returns {…}` con el tipo a cada una."
+        },
+        {
+          "rule": "typed",
+          "file": "src/server.js",
+          "line": 69,
+          "quote": "export function rulesFile (f) { return path.join(f.dir, 'decisions', `${f.id}.json`) }",
+          "why": "Función exportada cuyo JSDoc declara el parámetro pero no `@returns`.",
+          "fix": "Añadir `@returns {string}`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/elsewhere.js",
+          "line": 38,
+          "quote": "export function scanElsewhere (root, found) {",
+          "why": "Función exportada cuyo JSDoc no declara `@returns`, y devuelve una estructura con `signals`, `uses` y `files`.",
+          "fix": "Añadir `@returns {…}` con la forma del resultado."
+        },
+        {
+          "rule": "typed",
+          "file": "src/server.js",
+          "line": 230,
+          "quote": "const err = /** @type {any} */ (e)",
+          "why": "Escape a `any` sin un comentario que diga por qué.",
+          "fix": "Usar `e instanceof DecisionError` (o un tipo `{ code?: string, message?: string }`), o explicar el motivo al lado."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/server.js",
+          "line": 165,
+          "quote": "from: from ? (Array.isArray(from) ? from : [from]) : [] }",
+          "why": "La normalización de `Field.from` a lista está escrita también en `src/index.js:262` y repetida en `src/server.js:182`.",
+          "fix": "Exportar un `linksOf(field)` desde `src/index.js` y usarlo en los tres sitios."
+        },
+        {
+          "rule": "duplicate",
+          "file": "web/index.html",
+          "line": 496,
+          "quote": "h += Object.entries(leaf.when).map(([k, v]) => `<div>· ${esc(fieldLabel(T.inputs[k], k))} = <b>${esc(",
+          "why": "`judgePanel` reescribe entero el cuerpo de `whenLines`, que ya existe en `web/index.html:477-479`.",
+          "fix": "Usar `h += whenLines(leaf.when, T)`."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/index.js",
+          "line": 359,
+          "quote": "for (const v of vals) { const sub = rs.filter((r) => r.situation[k] === v); h += (sub.length / rs.length) * entropy(sub) }",
+          "why": "El cálculo de la entropía tras partir por una entrada ya es la función `split` de `src/index.js:346-352`, y se vuelve a escribir en las líneas 356-359.",
+          "fix": "En el bucle de reserva, usar `const h = split(k)`, que devuelve `Infinity` si no separa."
+        }
+      ],
+      "reviewed": 7,
+      "notes": "La cabecera propia de `web/index.html:129` (marca, idioma, releer) no se reporta como `pillars` por ser una herramienta local en 127.0.0.1; no se ejecutó `type-check` ni las pruebas.",
+      "costUsd": 0.3709691,
+      "durationMs": 33031
     },
     "dotrino-demo-apple": {
       "commit": "1c9ccd0",
@@ -1109,6 +1305,76 @@
       "notes": "No pude ejecutar Bash. Sin hallazgos en `voseo`, `plain`, `pillars`, `sealed`, `encrypted` ni `duplicate`. Es un Worker relay HTTPS sin UI. La firma usa `verifyDeviceSig` de `@dotrino/identity`. El texto del correo que lee el dueño en español no es copy de usuario, y el perfil y la tarjeta viajan en el `#fragment`. No abrí los tests ni `wrangler.toml`.",
       "costUsd": 0.1486322,
       "durationMs": 17158
+    },
+    "dotrino-forge": {
+      "commit": "ba1c767",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "typed",
+          "file": "infra/router.js",
+          "line": 21,
+          "quote": "async function manifest (site) {",
+          "why": "Nada comprueba el JavaScript propio (infra/router.js, ci/manifest.mjs, ci/sign.mjs): no hay tsconfig/jsconfig con checkJs, ni `// @ts-check`, ni script que corra `tsc --noEmit`.",
+          "fix": "Añadir un jsconfig.json con `checkJs` y `strict`, JSDoc donde haga falta, y un script `typecheck` con `tsc --noEmit` que se ejecute en el CI."
+        },
+        {
+          "rule": "english",
+          "file": "bin/mac-run.sh",
+          "line": 17,
+          "quote": "echo \"mac-run: solo un nombre de ~/archives, no una ruta: $script\" >&2",
+          "why": "Los mensajes de error y de uso van a stderr en español (2 en este archivo, líneas 15 y 17).",
+          "fix": "Escribirlos en inglés, p. ej. `mac-run: only a file name in ~/archives, not a path` y `usage: mac-run.sh <script> [args…]`."
+        },
+        {
+          "rule": "english",
+          "file": "mac/ios-build.sh",
+          "line": 36,
+          "quote": "echo \"ios-build: $repo tiene cambios sin commitear: se construye solo lo commiteado\"",
+          "why": "Los logs y errores del build salen en español (3 en este archivo, líneas 22, 36 y 40).",
+          "fix": "Escribirlos en inglés, p. ej. `ios-build: $repo has uncommitted changes: only committed work is built`."
+        },
+        {
+          "rule": "english",
+          "file": "mac/sync.sh",
+          "line": 8,
+          "quote": "echo \"mac/sync: scripts copiados a dotrino-mac:~/archives\"",
+          "why": "Es una traza de consola de una herramienta de build y está en español.",
+          "fix": "`mac/sync: scripts copied to dotrino-mac:~/archives`."
+        },
+        {
+          "rule": "duplicate",
+          "file": "ci/release.sh",
+          "line": 97,
+          "quote": "aws ssm get-parameter --name \"${FORGE_SIGNERS_PARAM:-/dotrino-forge/allowed-signers}\" --query Parameter.Value",
+          "why": "La lectura de la lista de firmantes (mismo parámetro, valor por defecto y consulta a un temporal) ya está en ci/verify-signature.sh líneas 19-23.",
+          "fix": "Sacar la descarga de la lista a una sola función o script y usarlo desde release.sh y verify-signature.sh."
+        },
+        {
+          "rule": "duplicate",
+          "file": "bin/git-sign-setup.sh",
+          "line": 12,
+          "quote": "VAR=\"GIT_SIGNING_KEY_$(echo \"$HOST\" | tr 'a-z-' 'A-Z_')\"",
+          "why": "La regla que nombra la variable de la llave en el cajón está repetida en bin/dotrino-git-sign línea 21: si cambia solo en un sitio, la firma no encuentra la llave.",
+          "fix": "Definir el nombre en un solo sitio, por ejemplo con un subcomando de dotrino-git-sign que git-sign-setup.sh consulte."
+        }
+      ],
+      "reviewed": 20,
+      "notes": "No abrí README.md, LICENSE ni ci/image/Dockerfile; no encontré package.json ni workflows en el repo, y las descripciones en español de recursos de AWS y de la unidad systemd no las reporté por ser un caso dudoso.",
+      "costUsd": 0.318178,
+      "durationMs": 32500
     },
     "dotrino-geo": {
       "commit": "d907760",
@@ -1733,6 +1999,84 @@
       "costUsd": 0.1865509,
       "durationMs": 21859
     },
+    "dotrino-mcp": {
+      "commit": "c4d490b",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "typed",
+          "file": "package.json",
+          "line": 18,
+          "quote": "\"scripts\": {",
+          "why": "El repo tiene JavaScript propio y nada lo comprueba: no hay tsconfig/jsconfig con checkJs, ni `// @ts-check`, ni script de typecheck, ni workflow de CI.",
+          "fix": "Añadir un tsconfig.json con `checkJs: true` y `strict: true`, un script `typecheck` (`tsc --noEmit`) y un workflow que lo ejecute."
+        },
+        {
+          "rule": "typed",
+          "file": "src/oauth.js",
+          "line": 214,
+          "quote": "clients () {",
+          "why": "Métodos de la clase exportada OAuth sin tipos completos: `clients` no tiene JSDoc, y `register`, `decide`, `redirectFor`, `token`, `issue`, `check` y `revoke` no declaran `@returns` (tampoco `save` ni `gc`).",
+          "fix": "Documentar con `@returns {…}` cada método, incluido `clients`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/server.js",
+          "line": 25,
+          "quote": "/** @param {ServerOptions} opts */",
+          "why": "La función exportada `createServer` no declara el tipo de lo que devuelve.",
+          "fix": "Añadir `@returns {{ server: http.Server, oauth: OAuth }}`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/tools.js",
+          "line": 18,
+          "quote": "/** @param {string} root @param {string} p */",
+          "why": "La función exportada `resolveIn` no declara el tipo de lo que devuelve.",
+          "fix": "Añadir `@returns {string}`."
+        },
+        {
+          "rule": "typed",
+          "file": "bin/cli.js",
+          "line": 32,
+          "quote": "/** Habla con el servidor que corre, por su socket local (no por el túnel). @param {any} msg */",
+          "why": "`{any}` sin un comentario que diga por qué; hay 6 casos en este archivo (líneas 32, 40, 86, 126, 130 y 144).",
+          "fix": "Tipar los mensajes y respuestas del canal de control (y usar `unknown` o `Error` en los catch), o escribir el motivo junto a cada `any`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/server.js",
+          "line": 54,
+          "quote": "/** @param {http.ServerResponse} res @param {number} status @param {any} body @param {Record<string, string>} [h] */",
+          "why": "`{any}` sin motivo escrito; hay 8 casos en este archivo (líneas 54, 71 dos veces, 74, 97, 98, 143 y 195).",
+          "fix": "Tipar el mensaje JSON-RPC y los errores (`unknown`, `OAuthError`), o explicar al lado por qué es `any`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/oauth.js",
+          "line": 67,
+          "quote": "/** RFC 7591. @param {any} body */",
+          "why": "`{any}` sin un comentario que diga por qué.",
+          "fix": "Declarar el tipo del cuerpo de registro (`{ redirect_uris?: unknown, client_name?: unknown }`) o explicar el `any`."
+        }
+      ],
+      "reviewed": 5,
+      "notes": "No son hallazgos firmes, pero conviene revisarlos: por lo visto con Grep en `@dotrino/tunnel`, el contenido de archivos y comandos pasa por el relé sin sellado de extremo a extremo (bin/cli.js:93), y el id de un solo uso del pedido OAuth va en la query de `authorize/wait` (src/server.js:160). No abrí el README ni los tests.",
+      "costUsd": 0.2513361,
+      "durationMs": 33935
+    },
     "dotrino-messenger": {
       "commit": "2f19dd0",
       "date": "2026-11-04",
@@ -1829,6 +2173,84 @@
       "notes": "El repo solo tiene una landing estática (web/index.html) sin código JS propio, así que typed, pillars, sealed, encrypted y duplicate no aplican. No hay voseo ni argot de la lista. «on premise» aparece en la meta description y en la copy; no está en la lista de argot prohibido y lo dejé sin reportar por la regla de ante la duda. No abrí README.md, .github/workflows/deploy.yml ni los archivos del sitio que no son de texto (iconos, sitemap, robots), porque quedan fuera de las reglas.",
       "costUsd": 0.1207049,
       "durationMs": 8390
+    },
+    "dotrino-models": {
+      "commit": "d8791b0",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "english",
+          "file": "desktop/src/main.rs",
+          "line": 491,
+          "quote": "fn el_estado_del_puente_se_lee() {",
+          "why": "Hay 3 nombres de función en español (`el_estado_del_puente_se_lee`, línea 491; `el_gestor_caido_se_lee`, 501; `tamanos`, 508).",
+          "fix": "Renombrarlos en inglés, p. ej. `parses_bridge_status`, `parses_daemon_down` y `formats_sizes`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/install.js",
+          "line": 28,
+          "quote": "const body = Readable.fromWeb(/** @type {any} */ (res.body))",
+          "why": "Es un escape a `any` sin ningún comentario que diga por qué.",
+          "fix": "Usar el tipo de stream web que espera `Readable.fromWeb`, o escribir al lado el motivo del `any`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/server.js",
+          "line": 135,
+          "quote": "if (/** @type {any} */ (e).code === 'already-running') throw e",
+          "why": "Es un escape a `any` sin motivo escrito, cuando el resto del repo tipa estos errores.",
+          "fix": "Tipar `e` como `Error & { code?: string }`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/catalog.js",
+          "line": 47,
+          "quote": "export function platformKey (platform = process.platform, arch = process.arch) {",
+          "why": "Función exportada sin `@param` ni `@returns`; en el mismo archivo, `engineBuild`, `getModel`, `defaultFor` y `codeError` tampoco declaran `@returns`.",
+          "fix": "Añadir JSDoc con los tipos de los parámetros y del retorno."
+        },
+        {
+          "rule": "typed",
+          "file": "src/daemon.js",
+          "line": 42,
+          "quote": "export async function startDetached () {",
+          "why": "Función exportada sin JSDoc de tipos; igual `installService` (línea 63) y `uninstallService` (línea 81).",
+          "fix": "Añadir `@returns {Promise<void>}` o `@returns {Promise<string>}` según corresponda."
+        },
+        {
+          "rule": "typed",
+          "file": "src/service.js",
+          "line": 52,
+          "quote": "async status () {",
+          "why": "Método público de la clase exportada `Models` sin JSDoc de lo que devuelve; `close` (línea 230) tampoco lo tiene.",
+          "fix": "Declarar el `@returns` de cada uno, con un typedef para el estado."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/client.js",
+          "line": 27,
+          "quote": "if (code === 'ENOENT' || code === 'ECONNREFUSED') throw new ModelsError('not-running', `dotrino-models is not running",
+          "why": "La detección de «gestor apagado» y su error están escritos otra vez, casi iguales, en `transcribe` (src/client.js línea 55).",
+          "fix": "Sacar una sola función que traduzca el error de conexión a `not-running` y usarla en `call` y en `transcribe`."
+        }
+      ],
+      "reviewed": 18,
+      "notes": "No revisé `README.md`, los tests ni el parche de `engines/`; `type-check` no corre en el único workflow de GitHub, pero sí en `dotrino.release.check` de package.json, que di por CI válido.",
+      "costUsd": 0.32136929999999997,
+      "durationMs": 35891
     },
     "dotrino-mundial": {
       "commit": "3d83a76",
@@ -2067,6 +2489,76 @@
       "notes": "Repo pequeño (no pasan de 6 archivos propios), sin red, sin copy en español salvo 'Volver'/'Back' (correcto), así que no hay hallazgos de las otras reglas. No abrí src/*.d.ts, test/smoke.mjs ni README. No pude ejecutar tsc porque Bash está deshabilitado.",
       "costUsd": 0.1332263,
       "durationMs": 14192
+    },
+    "dotrino-node": {
+      "commit": "6db1e76",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "pillars",
+          "file": "src/keys.js",
+          "line": 43,
+          "quote": "const s = new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, signKey, new TextEncoder().encode(",
+          "why": "La generación de la llave de firma (línea 30) y la firma del JSON canónico en base64 están hechas a mano, aunque `@dotrino/identity` ya es dependencia y ofrece `makeDeviceKey` y `signWithDevice`.",
+          "fix": "Firmar con `signWithDevice({ privateKey, publickey, data })` y generar la llave con `makeDeviceKey`, conservando el formato actual de `publickey`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/claim.js",
+          "line": 11,
+          "quote": "export const claimUrl = (publickey) => `https://profile.dotrino.com/#node=${Buffer.from(publickey).toString('base64url')}`",
+          "why": "Función exportada cuyo JSDoc no declara lo que devuelve; en este archivo pasa lo mismo con `loadClaim` (línea 14), 2 en total.",
+          "fix": "Añadir `@returns {string}` a `claimUrl` y el `@returns` del claim o `null` a `loadClaim`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/claim.js",
+          "line": 20,
+          "quote": "* @param {any} claim @param {{ dir: string, publickey: string }} o",
+          "why": "Usa `{any}` sin un comentario al lado que explique por qué.",
+          "fix": "Declarar el tipo del claim, o escribir junto al `any` que llega de la red y se valida con `checkNodeClaim`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/node.js",
+          "line": 14,
+          "quote": "export async function startNode ({ keys, dir, url, log = console.log }) {",
+          "why": "El JSDoc de esta función exportada declara los parámetros pero no lo que devuelve.",
+          "fix": "Añadir `@returns {Promise<WebSocketProxyClient>}`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/node.js",
+          "line": 30,
+          "quote": "client.on('message', (/** @type {string} */ _from, /** @type {any} */ payload) => {",
+          "why": "`{any}` sin motivo escrito; hay 4 en este archivo (líneas 27, 28, 30 y 36).",
+          "fix": "Tipar el error y el payload (por ejemplo `{ type?: string, code?: string, claim?: unknown }`) o anotar por qué son `any`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/desktop-bin.js",
+          "line": 29,
+          "quote": "const picked = pickAsset(/** @type {any} */ (latest).assets, match)",
+          "why": "Conversión a `any` sin motivo escrito; hay 2 en este archivo (líneas 29 y 35).",
+          "fix": "Estrechar el tipo del resultado según `ok`, o explicar al lado por qué hace falta el `any`."
+        }
+      ],
+      "reviewed": 9,
+      "notes": "No ejecuté `tsc` ni los tests; no hay `.github/workflows`, y di por cubierta la comprobación de tipos porque `dotrino.release.check` en `package.json` ejecuta `npm run type-check`, sin verificar que la forja lo corra.",
+      "costUsd": 0.1878589,
+      "durationMs": 32609
     },
     "dotrino-notes": {
       "commit": "1f30102",
@@ -3319,6 +3811,148 @@
       "costUsd": 0.1764118,
       "durationMs": 24018
     },
+    "dotrino-songbook": {
+      "commit": "16695f7",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "typed",
+          "file": "package.json",
+          "line": 8,
+          "quote": "\"scripts\": {",
+          "why": "Nada comprueba el JavaScript del repo: no hay `tsconfig.json`/`jsconfig.json` con `checkJs` ni `// @ts-check`, no hay script `typecheck` y no existe `.github/workflows/`.",
+          "fix": "Añadir `jsconfig.json` con `checkJs` y `strict`, un script `typecheck` con `tsc --noEmit` y un workflow de CI que lo ejecute."
+        },
+        {
+          "rule": "typed",
+          "file": "src/state.js",
+          "line": 73,
+          "quote": "export async function boot () {",
+          "why": "Función exportada sin JSDoc de tipos; en este archivo hay más exportadas a las que les falta `@returns` (p. ej. `patchSong`, línea 119).",
+          "fix": "Añadir `@returns {Promise<void>}` y completar el `@returns` de las demás."
+        },
+        {
+          "rule": "typed",
+          "file": "src/services/share.js",
+          "line": 61,
+          "quote": "export function closeLink () {",
+          "why": "Exportada sin JSDoc de tipos; `myCard` (línea 73) y `readCard` (línea 83) tampoco declaran `@returns`.",
+          "fix": "Añadir `@returns` a las tres."
+        },
+        {
+          "rule": "typed",
+          "file": "src/lib/chords.js",
+          "line": 58,
+          "quote": "export function isChord (s) {",
+          "why": "Exportada sin `@returns`; igual en otras 4 del archivo (`noteName`, `formatChord`, `prefersFlats`, `transposeChord`).",
+          "fix": "Declarar `@returns {…}` en cada una."
+        },
+        {
+          "rule": "typed",
+          "file": "src/lib/song.js",
+          "line": 42,
+          "quote": "export function isChordLine (line) {",
+          "why": "Exportada sin `@returns`; igual en al menos otras 4 del archivo (`normalize`, `transposer`, `displayKey`, `fixChordNames`).",
+          "fix": "Declarar `@returns {…}` en cada una."
+        },
+        {
+          "rule": "typed",
+          "file": "src/lib/repo.js",
+          "line": 109,
+          "quote": "export async function saveSong (draft) {",
+          "why": "Exportada sin `@returns`; igual en `saveMany`, `removeList` y `removeSong`.",
+          "fix": "Declarar `@returns {Promise<…>}` en cada una."
+        },
+        {
+          "rule": "typed",
+          "file": "src/i18n.js",
+          "line": 479,
+          "quote": "/** @type {any} */",
+          "why": "`any` sin un comentario que diga por qué; hay otro igual en la línea 489.",
+          "fix": "Tipar el recorrido del diccionario con `unknown` o un tipo recursivo, o explicar el motivo al lado."
+        },
+        {
+          "rule": "typed",
+          "file": "src/services/share.js",
+          "line": 57,
+          "quote": "await client.identifyAs({ publickey, sign: (/** @type {any} */ d) => id.signData(d) })",
+          "why": "`any` sin motivo escrito; hay otro en la línea 97 (`meta`).",
+          "fix": "Usar los tipos de `@dotrino/proxy-client` y `@dotrino/identity`, o explicar el porqué."
+        },
+        {
+          "rule": "typed",
+          "file": "src/lib/sources.js",
+          "line": 84,
+          "quote": "/** @type {any[]} */",
+          "why": "`any` sin motivo escrito para los resultados de un sitio ajeno; hay otro en la línea 129.",
+          "fix": "Declarar la forma esperada del resultado o explicar al lado que se valida a mano."
+        },
+        {
+          "rule": "typed",
+          "file": "src/components/SongView.vue",
+          "line": 31,
+          "quote": "/** @param {keyof SongChanges} k @param {any} v */",
+          "why": "`any` sin motivo escrito; hay otro en la línea 34.",
+          "fix": "Tipar `v` como `SongChanges[keyof SongChanges]`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/App.vue",
+          "line": 19,
+          "quote": "/** @type {import('vue').Ref<any>} */",
+          "why": "`any` sin motivo escrito; hay otro en la línea 90.",
+          "fix": "Tipar el elemento `<dotrino-topbar>` y el evento de la bóveda."
+        },
+        {
+          "rule": "typed",
+          "file": "src/components/Share.vue",
+          "line": 25,
+          "quote": "/** @type {import('vue').Ref<any>} */",
+          "why": "El escáner se tipa como `any` sin motivo escrito.",
+          "fix": "Declarar el tipo del elemento (`{ open: boolean }`) o el de `@dotrino/qr`."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/components/autoStart.js",
+          "line": 30,
+          "quote": "stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false,",
+          "why": "Abrir el micrófono (mismas restricciones, mismo mapeo de errores a `denied`/`failed`, AudioContext y analizador) está copiado en `src/components/Tuner.vue` línea 61.",
+          "fix": "Sacar a `src/lib/` una sola función que abra el micrófono y clasifique el error, y usarla en los dos."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/components/Share.vue",
+          "line": 84,
+          "quote": "try { nick = (await id.currentProfile())?.name || id.me?.nickname || '' } catch (err) {",
+          "why": "La obtención del nombre del perfil, con el mismo respaldo y el mismo aviso, ya está en `src/services/share.js` línea 78.",
+          "fix": "Exportar un `profileName()` desde `services/share.js` y usarlo en los dos sitios."
+        },
+        {
+          "rule": "duplicate",
+          "file": "src/state.js",
+          "line": 383,
+          "quote": "const fold = (s) => s.normalize('NFD').replace(/\\p{M}/gu, '').toLowerCase()",
+          "why": "Es la misma normalización sin acentos ni mayúsculas que `listKey` en `src/lib/share.js` línea 107.",
+          "fix": "Exportar una sola función de normalización y que `listKey` le añada el `trim()`."
+        }
+      ],
+      "reviewed": 17,
+      "notes": "Fuera de las reglas: `src/i18n.js` repite la clave `share` en es y en (líneas 155/177 y 380/401), así que se pierde `share.onlyUrl` y se vería la clave en crudo, y `privacy.html` lee `dotrino-lang` en vez de `dotrino.lang`; no revisé el código nativo de `android/` ni `ios/`.",
+      "costUsd": 0.508807,
+      "durationMs": 67017
+    },
     "dotrino-sso": {
       "commit": "6a63da8",
       "date": "2026-11-04",
@@ -3426,6 +4060,60 @@
       "notes": "No pude abrir store/index.html a fondo: solo busqué voseo con Grep y no encontré nada. No revisé store/core.js más allá de un Grep, ni test/ (los tests están fuera de las reglas). store/vendor/identity/sync.js es una copia vendorizada por vendor.mjs, así que no lo audité. Rutas de la bóveda y firma de peticiones: este repo manda todo por postMessage al iframe y por identity.vaultStore, que cifra, así que no hay hallazgos de sealed ni de encrypted.",
       "costUsd": 0.26807670000000006,
       "durationMs": 25832
+    },
+    "dotrino-subtitles": {
+      "commit": "f7e2092",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "english",
+          "file": "src/audio.rs",
+          "line": 63,
+          "quote": "fn la_lista_de_pactl() {",
+          "why": "Hay un nombre de función en español (un test) en este archivo, y los identificadores van en inglés.",
+          "fix": "Renombrar a algo como `parses_pactl_list`."
+        },
+        {
+          "rule": "english",
+          "file": "src/pipeline.rs",
+          "line": 143,
+          "quote": "fn se_queda_el_ultimo_parcial() {",
+          "why": "Hay 2 nombres de función en español en este archivo (líneas 143 y 149), y los identificadores van en inglés.",
+          "fix": "Renombrar a algo como `keeps_only_last_partial` y `keeps_every_final`."
+        },
+        {
+          "rule": "english",
+          "file": "src/models.rs",
+          "line": 202,
+          "quote": "fn respuesta_con_longitud() {",
+          "why": "Hay 4 nombres de función en español en este archivo (líneas 202, 209, 216 y 221), y los identificadores van en inglés.",
+          "fix": "Renombrar a algo como `response_with_content_length`, `chunked_response`, `malformed_response` y `manager_status`."
+        },
+        {
+          "rule": "english",
+          "file": "src/segment.rs",
+          "line": 143,
+          "quote": "fn silencio_no_da_nada() {",
+          "why": "Hay 5 nombres de función en español en este archivo (líneas 143, 149, 162, 170 y 178), y los identificadores van en inglés.",
+          "fix": "Renombrar a algo como `silence_yields_nothing`, `sentence_yields_partials_and_final`, `thump_is_not_a_sentence`, `nonstop_speech_cuts_at_8s` y `wav_header`."
+        }
+      ],
+      "reviewed": 9,
+      "notes": "Es una app nativa en Rust sin JavaScript, así que `typed` no aplica, y su única comunicación con el gestor va por un socket UNIX local; no abrí el README ni los assets y dejé fuera `target/`.",
+      "costUsd": 0.2593765,
+      "durationMs": 18324
     },
     "dotrino-sudoku": {
       "commit": "38989b9",
@@ -3557,6 +4245,27 @@
       "costUsd": 0.18441849999999999,
       "durationMs": 19452
     },
+    "dotrino-temp": {
+      "commit": "813e5c5",
+      "date": "2026-11-20",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [],
+      "reviewed": 10,
+      "notes": "No abrí public/sw.js ni src/style.css ni tsconfig.sw.json (solo comprobé que existe). room.js cifra todo con requireSealed + sendSealedTo, sin hallazgo. Hay varios `{any}` en room.js (p. ej. línea 38) con poca justificación; no los reporté por ser dudosos.",
+      "costUsd": 0.1689634,
+      "durationMs": 12760
+    },
     "dotrino-terminal": {
       "commit": "b7f4543",
       "date": "2026-11-04",
@@ -3679,6 +4388,92 @@
       "costUsd": 0.0840593,
       "durationMs": 8482
     },
+    "dotrino-tiktok-live": {
+      "commit": "b3f49b9",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "typed",
+          "file": "bin/cli.js",
+          "line": 34,
+          "quote": "* @param {any} link",
+          "why": "`{any}` sin un comentario que diga por qué; hay 2 en este archivo (líneas 34 y 91).",
+          "fix": "Tipar `link` con el tipo que devuelve `loadLink` y `payload`/`meta` con su forma, o escribir al lado por qué deben ser `any`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/live.js",
+          "line": 15,
+          "quote": "/** @param {any} u @returns {LiveUser | null} */",
+          "why": "`{any}` sin un comentario que diga por qué; hay 4 en este archivo (líneas 15, 26, 52 y 63).",
+          "fix": "Usar `unknown` o el tipo de la librería, o escribir al lado que son datos externos que se validan a mano."
+        },
+        {
+          "rule": "typed",
+          "file": "src/request.js",
+          "line": 10,
+          "quote": "* @returns {(req: any, op: string, fromPub: string) => Promise<import('./hub.js').Checked>}",
+          "why": "`req: any` en la firma exportada sin un comentario que diga por qué.",
+          "fix": "Usar `unknown` o un tipo de la petición firmada, o escribir el motivo al lado."
+        },
+        {
+          "rule": "typed",
+          "file": "src/hub.js",
+          "line": 63,
+          "quote": "/** @param {string} from @param {any} payload */",
+          "why": "`{any}` en el mensaje entrante sin un comentario que diga por qué.",
+          "fix": "Tipar el mensaje (`type`, `req`) o usar `unknown`, o escribir el motivo al lado."
+        },
+        {
+          "rule": "typed",
+          "file": "src/live.js",
+          "line": 51,
+          "quote": "export function watchLive ({ streamer, onEvent, onStatus, log = console.log, retryMs = 60_000 }) {",
+          "why": "La función exportada no declara con `@returns` el tipo de lo que devuelve.",
+          "fix": "Añadir `@returns {{ stop: () => void }}`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/hub.js",
+          "line": 35,
+          "quote": "export function createHub ({ streamer, myProfile, book, send, checkRequest, registry, signReceipt, now = Date.now, log = console.log",
+          "why": "La función exportada no declara con `@returns` el tipo del objeto que devuelve.",
+          "fix": "Añadir un `@returns` con `onMessage`, `onLiveEvent`, `setConnected`, `_pending` y `_subscribers`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/config.js",
+          "line": 7,
+          "quote": "export function readStreamer (env, args) {",
+          "why": "El JSDoc de la función exportada declara los `@param` pero no el `@returns`.",
+          "fix": "Añadir `@returns {string}`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/protocol.js",
+          "line": 55,
+          "quote": "export const audienceOf = (agentPub) => 'dotrino-tiktok-live:' + agentPub",
+          "why": "El JSDoc de la función exportada declara el `@param` pero no el `@returns`.",
+          "fix": "Añadir `@returns {string}`."
+        }
+      ],
+      "reviewed": 10,
+      "notes": "No hay `.github/workflows/`; no lo reporto porque `dotrino.build` en package.json ejecuta `type-check`, pero no pude comprobar que algo lance ese paso; no ejecuté el comprobador ni revisé los tests.",
+      "costUsd": 0.17791970000000001,
+      "durationMs": 25956
+    },
     "dotrino-topbar": {
       "commit": "5da4cc8",
       "date": "2026-11-04",
@@ -3724,6 +4519,27 @@
       "notes": "Abrí 4 archivos: src/index.js (leído hasta la línea ~925 de 1212, y el resto solo con Grep), package.json, tsconfig.json y release.yml. No miré src/index.d.ts, test/*.html ni el README. En src/index.js no encontré voseo en la copy, logs en español, WebSocket/crypto propios, sendByPubkey, http:// ni ws://. El modal de red usa «Proxy», «WebRTC» y «TURN» en la copy de usuario (líneas 156 y 161-164). Es un panel de diagnóstico, así que no lo reporté como `plain`, pero conviene revisarlo.",
       "costUsd": 0.2486656,
       "durationMs": 22937
+    },
+    "dotrino-tray": {
+      "commit": "aaae5e3",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [],
+      "reviewed": 3,
+      "notes": "El repo es solo Rust (sin JavaScript ni comunicación por red) y los textos del icono y del menú los pone quien usa la librería, así que esa copy no se puede auditar aquí.",
+      "costUsd": 0.0912344,
+      "durationMs": 6531
     },
     "dotrino-trivia": {
       "commit": "d81c45f",
@@ -4239,6 +5055,52 @@
       "costUsd": 0.0953372,
       "durationMs": 11358
     },
+    "dotrino-whatsapp": {
+      "commit": "0c4d3ae",
+      "date": "2026-12-22",
+      "by": "seyacat",
+      "model": "sonnet",
+      "rules": [
+        "voseo",
+        "english",
+        "plain",
+        "pillars",
+        "sealed",
+        "encrypted",
+        "typed",
+        "duplicate"
+      ],
+      "findings": [
+        {
+          "rule": "typed",
+          "file": "package.json",
+          "line": 14,
+          "quote": "\"type-check\": \"tsc --noEmit\"",
+          "why": "El script existe, pero el repo no tiene ningún workflow en `.github/workflows/` que lo ejecute en CI; solo lo nombra el campo propio `dotrino.build` (línea 20).",
+          "fix": "Añadir un workflow de CI que ejecute `npm ci`, `npm run type-check` y `npm test`."
+        },
+        {
+          "rule": "typed",
+          "file": "src/cloud.js",
+          "line": 30,
+          "quote": "/** @type {any} */",
+          "why": "Usa `any` para la respuesta de la Graph API sin un comentario que diga por qué; también está en `Promise<any>` (línea 27).",
+          "fix": "Tipar la forma de la respuesta que se usa, o escribir junto al `any` el motivo y dónde se valida."
+        },
+        {
+          "rule": "typed",
+          "file": "src/webhook.js",
+          "line": 43,
+          "quote": "@param {any} m @returns {{ text: string, media: Media | null, answerable: boolean }}",
+          "why": "Usa `any` sin un motivo escrito al lado; hay otros 3 casos en el archivo (líneas 60, dos veces, y 87), además del `body` de la línea 69.",
+          "fix": "Definir un typedef con los campos de Meta que se leen, o anotar junto al `any` por qué se acepta."
+        }
+      ],
+      "reviewed": 13,
+      "notes": "No revisé el interior de las dependencias que hacen el envío al messenger (`sendOwn` de `@dotrino/remote-agent`), así que su sellado no está comprobado aquí; no pude confirmar si algo fuera del repo ejecuta `dotrino.build`, y si lo hace como CI, el primer hallazgo no aplica.",
+      "costUsd": 0.21612789999999998,
+      "durationMs": 29179
+    },
     "dotrino-wiki": {
       "commit": "f3aa28f",
       "date": "2026-11-04",
@@ -4259,27 +5121,6 @@
       "notes": "El repo es un wiki en Markdown con un único script de build (build.mjs, que trato como configuración y no como código de app). No hay voseo en content/es, ni http:// ni ws:// salvo los namespaces XML. Solo he abierto 4 archivos: el resto lo revisé con Grep y la regla 'plain' no se aplica a la documentación. Hay dudas que no reporto: build.mjs no tiene JSDoc, tsconfig ni script typecheck, y exporta md() sin tipos; y 'dale' aparece en apps/dotrino.md:34, herramientas/terminal.md:121 y apps/factura",
       "costUsd": 0.1048634,
       "durationMs": 15520
-    },
-    "dotrino-temp": {
-      "commit": "813e5c5",
-      "date": "2026-11-20",
-      "by": "seyacat",
-      "model": "sonnet",
-      "rules": [
-        "voseo",
-        "english",
-        "plain",
-        "pillars",
-        "sealed",
-        "encrypted",
-        "typed",
-        "duplicate"
-      ],
-      "findings": [],
-      "reviewed": 10,
-      "notes": "No abrí public/sw.js ni src/style.css ni tsconfig.sw.json (solo comprobé que existe). room.js cifra todo con requireSealed + sendSealedTo, sin hallazgo. Hay varios `{any}` en room.js (p. ej. línea 38) con poca justificación; no los reporté por ser dudosos.",
-      "costUsd": 0.1689634,
-      "durationMs": 12760
     }
   }
 }
