@@ -631,8 +631,8 @@ function analyze (name, catalog) {
     ...[...text.matchAll(/['"]dotrino-topbar['"]\s*,\s*\{[\s\S]{0,1200}?\}/g)].map(m => m[0])
   ].join('\n')
   // App interna (§7): no se indexa, así que no le corresponden sitemap ni OG.
-  const ROBOTS = ['landing/robots.txt', 'public/robots.txt', 'robots.txt', 'web/public/robots.txt', 'web/robots.txt']
-  const SITEMAP = ['landing/sitemap.xml', 'public/sitemap.xml', 'sitemap.xml', 'web/public/sitemap.xml', 'web/sitemap.xml']
+  const ROBOTS = ['landing/robots.txt', 'public/robots.txt', 'static/robots.txt', 'robots.txt', 'web/public/robots.txt', 'web/robots.txt']
+  const SITEMAP = ['landing/sitemap.xml', 'public/sitemap.xml', 'static/sitemap.xml', 'sitemap.xml', 'web/public/sitemap.xml', 'web/sitemap.xml']
   const robots = read(join(dir, which(dir, ...ROBOTS) || 'no-existe')) || ''
   // Una pieza puede tener las dos cosas: una UI que corre en la máquina del
   // usuario y NO se indexa, y una landing pública que sí. Si hay landing, manda
@@ -680,8 +680,8 @@ function analyze (name, catalog) {
     // §6: la moneda va DENTRO del topbar (support-*) o suelta como componente
     support: /\bsupport-repo\b/.test(label) || /<dotrino-support/.test(text) || Boolean(deps['@dotrino/support']),
     // §3: con VitePWA el sw y el manifest los genera el build, no son archivos
-    pwa: has(dir, 'public/manifest.webmanifest', 'manifest.webmanifest', 'web/public/manifest.webmanifest') || Boolean(deps['vite-plugin-pwa']),
-    sw: has(dir, 'public/sw.js', 'sw.js', 'web/public/sw.js') || Boolean(deps['vite-plugin-pwa']),
+    pwa: has(dir, 'public/manifest.webmanifest', 'static/manifest.webmanifest', 'manifest.webmanifest', 'web/public/manifest.webmanifest') || Boolean(deps['vite-plugin-pwa']),
+    sw: has(dir, 'public/sw.js', 'static/sw.js', 'sw.js', 'web/public/sw.js') || Boolean(deps['vite-plugin-pwa']),
     // §3: el meta puede venir del HTML, de un plugin del build (Vite) o del propio
     // workflow, que lo estampa con `sed` al desplegar. Ese último caso no se veía
     // —`frontText` no entra en `.github/`— y daba por incumplidoras a cuatro
@@ -693,7 +693,7 @@ function analyze (name, catalog) {
     // §7: una app INTERNA cumple con `noindex` + robots `Disallow: /` y NO debe
     // llevar sitemap ni OG. Exigírselos era acusarla de incumplir por cumplir.
     seo: internal ? has(dir, ...ROBOTS) : has(dir, ...ROBOTS) && has(dir, ...SITEMAP),
-    og: has(dir, 'public/og.jpg', 'og.jpg', 'web/public/og.jpg', 'web/og.jpg', 'landing/og.jpg'),
+    og: has(dir, 'public/og.jpg', 'static/og.jpg', 'og.jpg', 'web/public/og.jpg', 'web/og.jpg', 'landing/og.jpg'),
     // Cualquier workflow sirve: qrshare lo llama `deploy-pages.yml`. Exigir el
     // nombre exacto `deploy.yml` lo reportaba sin deploy teniéndolo.
     // §11: desde 2026-12-05 despliega la forja, y lo que lo declara es `dotrino.site`. El
