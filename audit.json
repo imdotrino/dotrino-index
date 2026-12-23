@@ -525,27 +525,6 @@
       "costUsd": 0.19621929999999999,
       "durationMs": 28223
     },
-    "dotrino-company": {
-      "commit": "a364921",
-      "date": "2026-11-04",
-      "by": "seyacat",
-      "model": "sonnet",
-      "rules": [
-        "voseo",
-        "english",
-        "plain",
-        "pillars",
-        "sealed",
-        "encrypted",
-        "typed",
-        "duplicate"
-      ],
-      "findings": [],
-      "reviewed": 1,
-      "notes": "El repo solo tiene documentos (PDF, XLS) y un README, sin código JavaScript, i18n ni copy de usuario. Las ocho reglas no aplican. Solo abrí el índice de archivos, no los PDF ni el README.",
-      "costUsd": 0.0675522,
-      "durationMs": 3323
-    },
     "dotrino-compat": {
       "commit": "4d22bc7",
       "date": "2026-11-04",

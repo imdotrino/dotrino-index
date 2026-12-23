@@ -19,8 +19,8 @@
     "typed": "tipado flojo o sin comprobar (JSDoc + checkJs strict)",
     "duplicate": "código o funcionalidad duplicada en el repo (regla principal)"
   },
-  "hidden": 1,
-  "measuredNow": 106,
+  "hidden": 2,
+  "measuredNow": 105,
   "inherited": 0,
   "pillars": {
     "@dotrino/accounts-server": "0.8.0",
@@ -2353,78 +2353,6 @@
         ]
       },
       "reds": 19
-    },
-    {
-      "repo": "dotrino-company",
-      "kind": "other",
-      "internal": false,
-      "stack": "—",
-      "platforms": null,
-      "subdomain": null,
-      "package": null,
-      "version": null,
-      "commit": "a364921",
-      "date": "2026-10-22",
-      "catalog": null,
-      "deps": [],
-      "measured": {
-        "date": "2026-12-14",
-        "by": "seyacat"
-      },
-      "freshness": {
-        "readme": {
-          "applies": true,
-          "exists": true,
-          "date": "2026-10-22",
-          "days": 0,
-          "commits": 0,
-          "sinceStart": false,
-          "unchecked": null,
-          "red": false
-        },
-        "frontPage": {
-          "applies": false,
-          "exists": false,
-          "date": null,
-          "days": null,
-          "commits": null,
-          "sinceStart": false,
-          "unchecked": null,
-          "red": false
-        },
-        "catalog": {
-          "applies": false,
-          "exists": false,
-          "date": null,
-          "days": null,
-          "commits": null,
-          "sinceStart": false,
-          "unchecked": null,
-          "red": false
-        },
-        "audit": {
-          "applies": true,
-          "exists": true,
-          "date": "2026-11-04",
-          "days": 0,
-          "commits": 0,
-          "sinceStart": false,
-          "unchecked": [],
-          "red": false
-        }
-      },
-      "missing": [],
-      "drifts": [],
-      "broken": [],
-      "npmPending": [],
-      "live": null,
-      "audit": {
-        "by": "seyacat",
-        "model": "sonnet",
-        "notes": "El repo solo tiene documentos (PDF, XLS) y un README, sin código JavaScript, i18n ni copy de usuario. Las ocho reglas no aplican. Solo abrí el índice de archivos, no los PDF ni el README.",
-        "findings": []
-      },
-      "reds": 0
     },
     {
       "repo": "dotrino-compat",

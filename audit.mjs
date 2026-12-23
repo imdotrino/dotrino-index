@@ -568,6 +568,8 @@ const kept = PRUNE
   : { ...(previous.repos || {}) }
 
 const merged = { ...kept, ...results }
+// Una entrada de cuando un repo todavía no era privado no se vuelve a publicar.
+for (const r of PRIVATE_REPOS) delete merged[r]
 writeFileSync(OUT, JSON.stringify({
   generatedAt: sh('date', ['+%Y-%m-%dT%H:%M:%S%z']),
   rules: RULE_IDS,
