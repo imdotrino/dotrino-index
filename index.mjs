@@ -356,7 +356,7 @@ function readCatalog () {
       url: field('url'),
       cat: field('cat'),
       sub: field('sub') || null,
-      wip: /\bwip:\s*true/.test(block)
+      wip: field('wip') === 'design' ? 'design' : /\bwip:\s*true/.test(block)
     }
   }
   return byRepo

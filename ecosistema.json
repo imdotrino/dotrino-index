@@ -1917,7 +1917,7 @@
         "url": "https://cards.dotrino.com/",
         "cat": "juegos",
         "sub": "config",
-        "wip": false
+        "wip": true
       },
       "deps": [
         "@dotrino/cards",
@@ -1959,8 +1959,8 @@
         "catalog": {
           "applies": true,
           "exists": true,
-          "date": "2026-12-04",
-          "days": 6,
+          "date": "2026-12-24",
+          "days": 0,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
@@ -6384,7 +6384,7 @@
         "url": "https://middlebot.dotrino.com/",
         "cat": "developers",
         "sub": null,
-        "wip": false
+        "wip": "design"
       },
       "deps": [],
       "measured": {
@@ -6415,12 +6415,12 @@
         "catalog": {
           "applies": true,
           "exists": true,
-          "date": "2026-07-31",
-          "days": 127,
+          "date": "2026-12-24",
+          "days": 0,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "audit": {
           "applies": true,
@@ -6447,7 +6447,7 @@
         "notes": "El repo solo tiene una landing estática (web/index.html) sin código JS propio, así que typed, pillars, sealed, encrypted y duplicate no aplican. No hay voseo ni argot de la lista. «on premise» aparece en la meta description y en la copy; no está en la lista de argot prohibido y lo dejé sin reportar por la regla de ante la duda. No abrí README.md, .github/workflows/deploy.yml ni los archivos del sitio que no son de texto (iconos, sitemap, robots), porque quedan fuera de las reglas.",
         "findings": []
       },
-      "reds": 3
+      "reds": 2
     },
     {
       "repo": "dotrino-models",
@@ -6843,7 +6843,7 @@
         "url": "https://names.dotrino.com/",
         "cat": "apps",
         "sub": null,
-        "wip": false
+        "wip": true
       },
       "deps": [
         "@dotrino/identity"
@@ -6876,12 +6876,12 @@
         "catalog": {
           "applies": true,
           "exists": true,
-          "date": "2026-10-15",
-          "days": 56,
+          "date": "2026-12-24",
+          "days": 0,
           "commits": null,
           "sinceStart": false,
           "unchecked": null,
-          "red": true
+          "red": false
         },
         "audit": {
           "applies": true,
@@ -6929,7 +6929,7 @@
           }
         ]
       },
-      "reds": 8
+      "reds": 7
     },
     {
       "repo": "dotrino-native",

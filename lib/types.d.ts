@@ -82,7 +82,8 @@ export interface CatalogCard {
   url?: string
   cat?: string
   sub: string | null
-  wip: boolean
+  /** En desarrollo. `'design'`: solo existe la idea y su página, no hay nada que usar. */
+  wip: boolean | 'design'
 }
 
 export type Kind = 'app' | 'package' | 'service' | 'landing' | 'report' | 'other'
