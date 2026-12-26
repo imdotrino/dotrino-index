@@ -1,8 +1,28 @@
 {
+  "dotrino-cards": {
+    "since": "2026-12-26",
+    "commit": "07f5c11",
+    "check": "Juega Cuarenta entre dos y mira en Monstruos que se lean los nombres largos de las cartas."
+  },
   "dotrino-diamonds": {
     "since": "2026-12-25",
     "commit": "aa34ca6",
     "check": "Juega un nivel, abre la app sin conexión e invita a alguien: la recompensa y el aviso tienen que llegar."
+  },
+  "dotrino-facturero": {
+    "since": "2026-12-26",
+    "commit": "5f3762c",
+    "check": "Abre las seis pestañas, comprueba que se tocan bien y que Ajustes muestra la versión."
+  },
+  "dotrino-favicon-generator": {
+    "since": "2026-12-26",
+    "commit": "0353a71",
+    "check": "Sube una foto, descarga el zip y el .ico y comprueba que quedan en Descargas."
+  },
+  "dotrino-gymbro": {
+    "since": "2026-12-26",
+    "commit": "df3d755",
+    "check": "Empieza un timer y comprueba los avisos sonoros, la vibración y que la pantalla no se apague."
   },
   "dotrino-here": {
     "since": "2026-12-25",
