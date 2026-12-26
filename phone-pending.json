@@ -1,0 +1,32 @@
+{
+  "dotrino-diamonds": {
+    "since": "2026-12-25",
+    "commit": "aa34ca6",
+    "check": "Juega un nivel, abre la app sin conexión e invita a alguien: la recompensa y el aviso tienen que llegar."
+  },
+  "dotrino-here": {
+    "since": "2026-12-25",
+    "commit": "c3c1276",
+    "check": "Crea un círculo de prueba, genera su configuración, ábrela en OwnTracks y comprueba que el teléfono manda su ubicación."
+  },
+  "dotrino-home": {
+    "since": "2026-12-24",
+    "commit": "141dbe7",
+    "check": "Recorre el pueblo en 3D con los dedos, mira si va fluido y pasa a «Ver como lista». Pruébalo también en Safari."
+  },
+  "dotrino-qrgenerator": {
+    "since": "2026-12-25",
+    "commit": "5bbab31",
+    "check": "Crea un código, descárgalo, cópialo e imprímelo: en Android la ventana de impresión podría cerrarse sola."
+  },
+  "dotrino-sudoku": {
+    "since": "2026-12-25",
+    "commit": "0e1fc9a",
+    "check": "Pon números arrastrando con el dedo, cierra la app y comprueba que la partida sigue guardada."
+  },
+  "dotrino-trivia": {
+    "since": "2026-12-25",
+    "commit": "bcd4d9e",
+    "check": "Crea una trivia con una imagen, juégala entera, cierra la app y comprueba que sigue guardada."
+  }
+}

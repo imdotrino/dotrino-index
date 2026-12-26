@@ -49,8 +49,26 @@ estaba. Comprobado — medir solo dos repos da **exactamente los mismos datos**
 que la pasada completa, salvo la fecha de medición de esos dos.
 
 Generar no instala nada: el generador no tiene dependencias. Para tocar su código,
-`npm ci && npm run type-check` (JSDoc con `checkJs` y `strict`; los tipos de los datos
-están en `lib/types.d.ts`). El CI lo corre en cada push.
+`npm ci && npm run type-check && npm test` (JSDoc con `checkJs` y `strict`; los tipos de los datos
+están en `lib/types.d.ts`). El CI corre el `type-check` en cada push.
+
+## Por probar en un teléfono real
+
+Una app se puede publicar comprobada solo en el navegador de la computadora. `phone-pending.json`
+anota cuáles faltan por mirar en un teléfono: qué hay que mirar (`check`), desde cuándo (`since`) y
+qué commit está publicado (`commit`). La página lo enseña en ámbar, en la fila de la app y al final
+de **Por problema**. No es un fallo y no suma a los rojos.
+
+```bash
+node dotrino-index/phone.mjs                # lista lo que falta
+node dotrino-index/phone.mjs done here      # ya la probaste: quita la marca
+node dotrino-index/phone.mjs add here c3c1276 "Qué hay que mirar"   # pone o cambia una marca
+```
+
+`add` usa la fecha de hoy, o la que le pases al final (`2026-12-25`). Si la app no existe, el comando
+lo dice y no cambia nada. `done` y `add` rehacen `index.html` sin medir ningún repo; para publicarlo,
+commit y push. `index.mjs` lee las marcas y nunca las escribe, así que una pasada parcial las
+conserva todas. La página es pública: en `check` no van nombres de personas ni datos de nadie.
 
 ## La auditoría de convenciones (por IA)
 

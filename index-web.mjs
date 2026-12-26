@@ -17,9 +17,10 @@ const embedded = (o) => JSON.stringify(o).replace(/</g, '\\u003c')
 /**
  * La página entera, con los datos embebidos.
  * @param {import('./lib/types.js').WebData} data
+ * @param {import('./lib/types.js').PhonePending} phonePending lo que falta probar en un teléfono (`phone.mjs`)
  * @returns {string}
  */
-export function webPage (data) {
+export function webPage (data, phonePending) {
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Índice del ecosistema Dotrino</title>
@@ -97,6 +98,7 @@ td.repo .medido{display:block;font-size:.72rem;color:var(--suave);opacity:.75}
   padding:.8rem 1rem;margin:0 0 .7rem}
 .grupo h3{margin:0 0 .35rem;font-size:.98rem}
 .grupo .cuantos{color:var(--suave);font-weight:400}
+.grupo .chip{white-space:normal;overflow-wrap:anywhere}
 [hidden]{display:none!important}
 @media(max-width:640px){td.repo .links{display:none}}
 </style>
@@ -125,6 +127,9 @@ td.repo .medido{display:block;font-size:.72rem;color:var(--suave);opacity:.75}
   <b>suma</b>: actualiza sus filas y deja intactas las demás, con la fecha y el nombre
   de quien las midió la última vez. Por eso una fila puede ser de hoy y la de al lado
   de la semana pasada — lo dice debajo del nombre.</p>
+  <p class="sub">En ámbar, <b>por probar en teléfono</b>: la app está publicada y funciona en el
+  navegador de la computadora, pero nadie la ha mirado en un teléfono real. No es un fallo ni suma
+  a los rojos. Se quita con <code>node phone.mjs done &lt;app&gt;</code>.</p>
 
   <section class="cifras" id="cifras"></section>
 
@@ -144,6 +149,7 @@ td.repo .medido{display:block;font-size:.72rem;color:var(--suave);opacity:.75}
       <button data-filtro="package">Paquetes</button>
       <button data-filtro="service">Servicios</button>
       <button data-filtro="landing">Landings</button>
+      <button data-filtro="phone">Por probar en teléfono</button>
     </div>
     <div class="envoltorio">
       <table id="tabla">
@@ -169,8 +175,10 @@ td.repo .medido{display:block;font-size:.72rem;color:var(--suave);opacity:.75}
 </main>
 
 <script type="application/json" id="datos">${embedded(data)}</script>
+<script type="application/json" id="phone-pending">${embedded(phonePending)}</script>
 <script>
 const D = JSON.parse(document.getElementById('datos').textContent)
+const PHONE = JSON.parse(document.getElementById('phone-pending').textContent)
 const $ = (s) => document.querySelector(s)
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 
@@ -200,7 +208,8 @@ $('#cifras').innerHTML = [
   ['mal', stale.length, 'con README/portada/ficha de +' + D.redDays + ' d'],
   ['mal', D.pieces.reduce((n, p) => n + (p.audit ? p.audit.findings.length : 0), 0),
     'hallazgos de auditoría'],
-  ['', D.pieces.filter(p => p.audit).length + '/' + D.pieces.length, 'piezas auditadas']
+  ['', D.pieces.filter(p => p.audit).length + '/' + D.pieces.length, 'piezas auditadas'],
+  ['', Object.keys(PHONE).length, 'por probar en teléfono']
 ].map(([c, n, t]) => '<div class="cifra ' + c + '"><b>' + n + '</b><span>' + t + '</span></div>').join('')
 
 /* ── vista "por repo" ───────────────────────────────────────────────────── */
@@ -249,6 +258,7 @@ let text = ''
 function rows () {
   let xs = D.pieces
   if (filter === 'reds') xs = xs.filter(p => p.reds > 0)
+  else if (filter === 'phone') xs = xs.filter(p => PHONE[p.repo])
   else if (filter !== 'all') xs = xs.filter(p => p.kind === filter)
   if (text) xs = xs.filter(p => p.repo.includes(text))
   const key = {
@@ -281,10 +291,12 @@ function render () {
       ? '<span class="medido">medido el ' + esc(p.measured.date) +
         (p.measured.by ? ' por ' + esc(p.measured.by) : '') + '</span>'
       : (p.measured ? '' : '<span class="medido">sin fecha de medición</span>')
+    const phone = PHONE[p.repo]
+      ? '<div><span class="chip ojo" title="' + esc(PHONE[p.repo].check) + '">por probar en teléfono</span></div>' : ''
     return '<tr>' +
       '<td class="repo"><b>' + esc(p.repo) + '</b>' +
       (p.reds ? '<span class="cuenta">' + p.reds + '</span>' : '') +
-      '<span class="links"><a href="' + gh + '">github</a>' + dom + '</span>' + measuredNow + '</td>' +
+      '<span class="links"><a href="' + gh + '">github</a>' + dom + '</span>' + measuredNow + phone + '</td>' +
       '<td>' + (KIND[p.kind] || p.kind) + (p.internal ? '<br><span class="na">interna</span>' : '') + '</td>' +
       '<td>' + chips(p.missing.map(f => f.label), 'mal') + pub + '</td>' +
       '<td>' + chips(brokenOf(p).map(u => u.dep.replace('@dotrino/', '') + ' ' + (u.version || '?') + ' ROTA' +
@@ -375,9 +387,16 @@ function groups () {
   }
   return g
 }
-$('#vista-problemas').innerHTML = groups().map(([t, repos]) =>
+// Lo que falta probar en un teléfono no es un problema: va al final, y con qué mirar a la vista.
+const phoneMarks = Object.entries(PHONE)
+const phoneGroup = phoneMarks.length
+  ? '<div class="grupo" id="grupo-phone"><h3>Por probar en un teléfono real <span class="cuantos">— ' + phoneMarks.length + '</span></h3>' +
+    phoneMarks.map(([repo, m]) => '<p class="nota"><span class="chip ojo">' + esc(repo) + '</span> ' + esc(m.check) +
+      ' <span class="na">desde ' + esc(m.since) + ' (' + esc(m.commit) + ')</span></p>').join('') + '</div>'
+  : ''
+$('#vista-problemas').innerHTML = (groups().map(([t, repos]) =>
   '<div class="grupo"><h3>' + esc(t) + ' <span class="cuantos">— ' + repos.length + '</span></h3>' +
-  repos.map(r => '<span class="chip">' + esc(r) + '</span>').join('') + '</div>').join('') ||
+  repos.map(r => '<span class="chip">' + esc(r) + '</span>').join('') + '</div>').join('') + phoneGroup) ||
   '<p class="nota">Nada que repartir.</p>'
 
 /* ── vista "pilares" ────────────────────────────────────────────────────── */

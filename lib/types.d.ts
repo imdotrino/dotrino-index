@@ -41,6 +41,8 @@ export interface PackageJson {
   bin?: string | Record<string, string>
   dependencies?: Record<string, string>
   devDependencies?: Record<string, string>
+  optionalDependencies?: Record<string, string>
+  peerDependencies?: Record<string, string>
   dotrino?: { kind?: string, platforms?: string[], versionFrom?: string, site?: string, dist?: string, build?: string, env?: Record<string, string> }
 }
 
@@ -195,6 +197,16 @@ export interface WebPiece {
   audit: { by: string | null, model: string | null, notes: string, findings: AuditFinding[] } | null
   reds: number
 }
+
+/** Lo que falta probar en un teléfono real, por repo (`phone-pending.json`). */
+export type PhonePending = Record<string, {
+  /** Desde cuándo está publicada sin probar (`YYYY-MM-DD`). */
+  since: string
+  /** El commit publicado que hay que probar. */
+  commit: string
+  /** Qué hay que mirar. Sale en la página, que es pública. */
+  check: string
+}>
 
 /** Lo que `index.mjs --web` le pasa a `webPage()` y escribe en `ecosistema.json`. */
 export interface WebData {

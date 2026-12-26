@@ -32,6 +32,7 @@ import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs'
 import { join, dirname, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { webPage } from './index-web.mjs'
+import { readPhonePending } from './lib/phone.mjs'
 import { KIND_LABEL, STATE_LABEL } from './lib/labels.mjs'
 import { daysBetween, PLUMBING, PRIVATE_REPOS, sh, git, readJson, compareVersions, versionParts, ecosystemRepos } from './lib/common.mjs'
 
@@ -1064,7 +1065,7 @@ const isDeclaredDeviation = (repo, h) =>
  * @param {Piece} p
  * @returns {ConvKey[]}
  */
-const applies = (p) => [
+const applies = (p) => /** @type {ConvKey[]} */ ([
   // §15: AVISAR DE QUE HAY VERSIÓN NUEVA. No cuelga del tipo sino de si la pieza CORRE
   // en la máquina de alguien: un daemon que lleva meses levantado y un comando que se
   // invoca cien veces al día tienen el mismo agujero, y una PWA no lo tiene (su service
@@ -1087,7 +1088,7 @@ const applies = (p) => [
   // La escalera completa: a TODO lo que habla por el transporte (la comprobación da por
   // cumplido lo que no usa `@dotrino/proxy-client`).
   'ladder'
-].filter((k, i, a) => a.indexOf(k) === i).filter(k =>
+]).filter((k, i, a) => a.indexOf(k) === i).filter(k =>
   !(p.internal && (k === 'og' || k === 'catalog')) &&
   !(k === 'catalog' && (p.repo === CATALOG_REPO || !HAS_CATALOG)) &&
   !EXCEPTIONS[p.repo]?.[k])
@@ -1776,7 +1777,8 @@ writeFileSync(join(ROOT, 'INDICE.md'), report(pieces, pillars, onNpm) + '\n')
 
 if (WEB) {
   const data = webData()
-  writeFileSync(join(HERE, 'index.html'), webPage(data))
+  // Las marcas del teléfono no se miden: se leen enteras, también las de repos que no están aquí.
+  writeFileSync(join(HERE, 'index.html'), webPage(data, readPhonePending(HERE)))
   writeFileSync(join(HERE, 'ecosistema.json'), JSON.stringify(data, null, 2) + '\n')
   console.log(`→ ${REPO_WEB}/index.html · ${data.pieces.length} piezas: ` +
     `${data.measuredNow} medidas ahora, ${data.inherited} heredadas` +

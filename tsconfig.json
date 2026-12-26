@@ -12,6 +12,6 @@
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["*.mjs", "lib/**/*.mjs", "types/**/*.d.ts"],
+  "include": ["*.mjs", "lib/**/*.mjs", "test/**/*.mjs", "types/**/*.d.ts"],
   "exclude": ["node_modules"]
 }
